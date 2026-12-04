@@ -27,6 +27,9 @@ type Place = {
   map: string;
   locales: Record<Locale, PlaceText>;
   related?: string;
+  zone?: string;
+  operatorUrl?: string;
+  publicAuthority?: boolean;
 };
 
 export const places: Place[] = data;

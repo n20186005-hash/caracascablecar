@@ -1,0 +1,2048 @@
+{
+  "caracas-sacred-art-museum": {
+    "es": {
+      "about": "El cementerio catedralicio, la antigua cárcel eclesiástica y la escuela episcopal dejaron huellas en un mismo inmueble. En el museo actual se pueden leer esas capas junto a objetos de uso litúrgico.",
+      "advice": "Visita primero el patio si te interesa la arqueología y reserva las salas para cuando el sol caiga de lleno en la plaza.",
+      "observation": "Busca los cambios de material entre los muros antiguos y los corredores que ordenan la visita.",
+      "route": [
+        "Ubica la puerta del museo junto a la catedral.",
+        "Recorre el patio y detente ante los vestigios funerarios accesibles.",
+        "Termina en las vitrinas de orfebrería y vestiduras."
+      ],
+      "faq": [
+        {
+          "question": "¿Se entra por la catedral?",
+          "answer": "Busca la entrada propia del museo en el lado de la plaza próximo a la esquina de la Torre."
+        },
+        {
+          "question": "¿Cómo organizo una visita guiada?",
+          "answer": "Escribe al correo del museo antes de ir, especialmente si viajas con un grupo."
+        }
+      ]
+    },
+    "en": {
+      "about": "The cathedral cemetery, ecclesiastical jail and episcopal school all left traces in the same building. Today you can read those layers alongside the objects traditionally used in church services.",
+      "advice": "Go through the courtyard first if you are here for the archaeology. Spend the brightest part of the day inside the galleries.",
+      "observation": "Look for the changes in material between the older masonry and the passages that now guide visitors through the museum.",
+      "route": [
+        "Find the museum door beside the cathedral.",
+        "Follow the courtyard and pause at the funerary remains open to visitors.",
+        "Finish with the metalwork and vestments in the display cases."
+      ],
+      "faq": [
+        {
+          "question": "Do I enter through the cathedral?",
+          "answer": "Look for the museum’s own entrance on the square near Esquina de la Torre."
+        },
+        {
+          "question": "How do I arrange a guided visit?",
+          "answer": "Email the museum in advance, particularly for a group."
+        }
+      ]
+    },
+    "zh": {
+      "about": "座堂墓园、旧教会监狱和主教学校先后在同一栋建筑里留下痕迹。如今，昔日礼拜所用的器物也陈列在馆内，可以和建筑遗迹对照着看。",
+      "advice": "对考古感兴趣就先进庭院，正午广场日照最强时再看室内展厅。",
+      "observation": "看旧墙与参观回廊的交接处，两者的用料和表面质感各有特点。",
+      "route": [
+        "在主教座堂旁找到博物馆入口。",
+        "沿庭院走一圈，在可参观的墓葬遗迹前停留。",
+        "最后细看展柜里的金银器和礼仪服饰。"
+      ],
+      "faq": [
+        {
+          "question": "要从主教座堂里面进吗？",
+          "answer": "博物馆有独立入口，在广场靠近 Esquina de la Torre 的一侧。"
+        },
+        {
+          "question": "怎样约讲解？",
+          "answer": "出发前给博物馆发邮件，团体参观尤其适合提前约。"
+        }
+      ]
+    }
+  },
+  "casa-amarilla-caracas": {
+    "es": {
+      "about": "La esquina albergó una cárcel real antes de integrarse a la casa de gobierno. Las sucesivas reformas, entre ellas las vinculadas a Juan Hurtado Manrique en el siglo XIX, explican la fachada ordenada que hoy mira a la plaza.",
+      "advice": "Trae el paseo de la plaza hasta este extremo antes de entrar a los museos. Así puedes leer el conjunto de fachadas desde el espacio abierto.",
+      "observation": "Alinea la esquina y los balcones con el borde de la plaza. Desde ahí se ve cómo el edificio cierra dos calles.",
+      "route": [
+        "Empieza ante el costado noroeste de la plaza.",
+        "Desplázate unos pasos por el borde norte para encuadrar la esquina.",
+        "Regresa por el centro de la plaza hacia la catedral."
+      ],
+      "faq": [
+        {
+          "question": "¿Puedo entrar al patio durante un paseo?",
+          "answer": "Organiza el paseo en torno al exterior. Para entrar, busca una actividad convocada por la Cancillería."
+        },
+        {
+          "question": "¿Dónde se ve la fachada completa?",
+          "answer": "Desde el espacio abierto de la plaza, retrocede hacia el centro hasta abarcar la fachada y la esquina sin invadir la calle."
+        }
+      ]
+    },
+    "en": {
+      "about": "The corner housed a royal jail before it became part of the government house. Successive alterations, including those associated with Juan Hurtado Manrique in the nineteenth century, account for the orderly façade now facing the square.",
+      "advice": "Include this corner in your plaza walk before going indoors. The open square lets you read the buildings as a group.",
+      "observation": "Line up the corner and balconies with the edge of the square. From there you can see how the building turns along two streets.",
+      "route": [
+        "Start at the northwest side of the square.",
+        "Move along its north edge to frame the corner.",
+        "Cut back through the centre of the square towards the cathedral."
+      ],
+      "faq": [
+        {
+          "question": "Can I see the courtyard on a casual visit?",
+          "answer": "Plan around the exterior. To go inside, look for a public event announced by the foreign ministry."
+        },
+        {
+          "question": "Where can I see the complete façade?",
+          "answer": "Step towards the middle of the square until the façade and corner fit into view from pedestrian space."
+        }
+      ]
+    },
+    "zh": {
+      "about": "这处街角曾是王家监狱所在地，后来并入政府办公建筑。19 世纪胡安·乌尔塔多·曼里克参与的改造与随后的多次调整，逐渐形成了今天面向广场的规整立面。",
+      "advice": "进博物馆前可以先散步到这个街角，从开阔的广场看一圈周围建筑。",
+      "observation": "站在广场边，让转角和阳台沿广场边缘进入视线，就能看清楼体怎样转向相邻两条街。",
+      "route": [
+        "从广场西北侧开始。",
+        "沿北侧往前走几步，换一个能看清转角的视角。",
+        "再穿过广场中央，走向主教座堂。"
+      ],
+      "faq": [
+        {
+          "question": "逛广场时能顺便进庭院吗？",
+          "answer": "日常行程可以安排外观参观。想入内时可留意外交部发布的公开活动。"
+        },
+        {
+          "question": "在哪里能看到完整正面？",
+          "answer": "在人行区往广场中央退几步，让整个立面及转角进入视野。"
+        }
+      ]
+    }
+  },
+  "basilica-santa-teresa": {
+    "es": {
+      "about": "La iglesia se reconoce por sus dos fachadas, dedicadas a Santa Ana y Santa Teresa en un mismo conjunto. Así se entiende por qué un paseo entre La Palma y Santa Teresa muestra dos frentes de un solo edificio religioso.",
+      "advice": "En Semana Santa, consulta el paso de la procesión y deja margen para el tránsito de los fieles antes de intentar ver ambas fachadas.",
+      "observation": "Mira dónde cambia la orientación de las portadas en las dos esquinas; esa vuelta es la mejor forma de entender la planta desde la calle.",
+      "route": [
+        "Llega a la esquina de Santa Teresa y mira la primera portada.",
+        "Rodea la manzana por la acera hasta el frente de La Palma.",
+        "Entra únicamente por la puerta de culto señalada y observa desde un lateral."
+      ],
+      "faq": [
+        {
+          "question": "¿Hay dos iglesias para visitar?",
+          "answer": "Las dos portadas identifican un solo conjunto religioso. Recorre ambas desde la calle."
+        },
+        {
+          "question": "¿Cuándo se celebra la devoción del Nazareno?",
+          "answer": "El Miércoles Santo concentra la devoción. Consulta el itinerario y el horario publicados por la parroquia para ese año."
+        }
+      ]
+    },
+    "en": {
+      "about": "Two fronts, dedicated to Saint Anne and Saint Teresa, belong to the same basilica. A walk between La Palma and Santa Teresa shows why a single church has two different street faces.",
+      "advice": "During Holy Week, look up the procession route and allow room for the congregation as you walk around the building.",
+      "observation": "Watch how the doorways change orientation between the two corners. The turn makes it easier to understand the church plan from the street.",
+      "route": [
+        "Start at the Santa Teresa corner and look across at the first portal.",
+        "Follow the pavement around to the La Palma frontage.",
+        "Use the door marked for worship and observe quietly from one side."
+      ],
+      "faq": [
+        {
+          "question": "Are these two churches to visit?",
+          "answer": "The two portals identify one building. View them both from the street."
+        },
+        {
+          "question": "When does the Nazarene devotion take place?",
+          "answer": "Holy Wednesday is the main day. Check the route and schedule published by the parish for that year."
+        }
+      ]
+    },
+    "zh": {
+      "about": "圣安娜和圣特雷莎两个立面都属于同一座圣殿。从拉帕尔马街角走到圣特雷莎街角，就会看到同一座教堂朝向不同街道的两个入口。",
+      "advice": "圣周期间先查巡游经过的路线，绕行建筑时给信众和队伍留出空间。",
+      "observation": "观察两个街角的门廊分别朝向哪里。沿街转一次弯，教堂的平面布局就更容易读懂。",
+      "route": [
+        "在圣特雷莎街角停下，从对面看第一座门廊。",
+        "沿人行道绕到拉帕尔马一侧。",
+        "从礼拜指定入口进入，在侧边安静观看。"
+      ],
+      "faq": [
+        {
+          "question": "要参观两座教堂吗？",
+          "answer": "两处门廊都属于同一建筑，从街上就可以分别看。"
+        },
+        {
+          "question": "什么时候有拿撒勒人像的礼仪？",
+          "answer": "圣周星期三是主要纪念日，路线和时段请看堂区当年发布的安排。"
+        }
+      ]
+    }
+  },
+  "santa-capilla-caracas": {
+    "es": {
+      "about": "El neogótico aparece en la verticalidad de la aguja, en las formas apuntadas de los vanos y en la repetición de elementos en el lateral. El templo reconstruido tras el sismo de 1967 conserva esa lectura desde Urdaneta.",
+      "advice": "Si tu paseo coincide con un culto, dedica la parada al exterior y sigue por el bulevar hacia el Panteón.",
+      "observation": "Busca los remates recortados contra el cielo desde un sitio donde puedas mantenerte en la acera.",
+      "route": [
+        "Acércate a la esquina de Santa Capilla por la acera.",
+        "Camina por el lateral de la avenida para comparar ventanas y portadas.",
+        "Si hay acceso, observa el interior desde atrás y continúa hacia el bulevar."
+      ],
+      "faq": [
+        {
+          "question": "¿Vale la pena parar si la puerta está cerrada?",
+          "answer": "Sí. Los arcos apuntados, la aguja y el lateral se aprecian desde el espacio público."
+        },
+        {
+          "question": "¿Qué debo mirar para reconocer el estilo?",
+          "answer": "Compara la punta de los arcos con las líneas verticales que suben hasta los remates de la torre."
+        }
+      ]
+    },
+    "en": {
+      "about": "The Gothic Revival design is visible in the rising spire, pointed openings and repeated details along the side. The rebuilding after the 1967 earthquake retained that street-level character along Avenida Urdaneta.",
+      "advice": "If a service is taking place, make the exterior your stop and continue up the boulevard towards the Pantheon.",
+      "observation": "Find a point on the pavement where the tips of the pinnacles stand out against open sky.",
+      "route": [
+        "Approach the Santa Capilla corner along the pavement.",
+        "Walk the avenue side and compare the window and doorway shapes.",
+        "If the church is receiving visitors, look from the back of the interior before continuing towards the boulevard."
+      ],
+      "faq": [
+        {
+          "question": "Is it worth stopping when the door is shut?",
+          "answer": "Yes. The pointed arches, spire and side wall can all be seen from public space."
+        },
+        {
+          "question": "What reveals the architectural style?",
+          "answer": "Compare the pointed openings with the lines of the pinnacles rising towards the top of the tower."
+        }
+      ]
+    },
+    "zh": {
+      "about": "教堂的尖塔、尖形窗洞和侧面成排的装饰，都是新哥特式设计可辨认的细节。1967 年地震后重建的部分，仍延续着从乌达内塔大道看过去的风格。",
+      "advice": "如果正在做礼拜，可以专看外观，再沿步行街继续去国家万神殿。",
+      "observation": "在人行道上换个角度，让尖饰上方留出天空，更容易看清轮廓。",
+      "route": [
+        "沿人行道走近圣礼拜堂街角。",
+        "沿大道一侧走一段，对照窗洞和门廊的形状。",
+        "若当天接待访客，可从室内后排观看，再继续前往步行街。"
+      ],
+      "faq": [
+        {
+          "question": "大门关闭时还值得停一下吗？",
+          "answer": "值得。尖拱、塔尖和侧面的构造都能从公共街道看到。"
+        },
+        {
+          "question": "哪些细节能认出新哥特式？",
+          "answer": "看尖形拱洞，再对照一路向上延伸到塔尖的竖向装饰线条。"
+        }
+      ]
+    }
+  },
+  "cuartel-san-carlos": {
+    "es": {
+      "about": "El cuartel de finales del siglo XVIII se construyó con un patio central que organizaba la circulación. Su reutilización como cárcel y, después, como espacio cultural dejó capas que se pueden explorar en las actividades patrimoniales.",
+      "advice": "Antes de subir desde el casco histórico, revisa si la actividad del día comienza en el portón o en un punto de reunión indicado en la cartelera.",
+      "observation": "Desde la calle, la longitud continua del muro ayuda a captar la escala del recinto antes de acercarte al portón.",
+      "route": [
+        "Identifica el acceso en Avenida Norte 4.",
+        "Revisa la relación del portón con la pared larga desde el espacio público.",
+        "Continúa hacia el patio si hay actividad o vuelve al Panteón por el itinerario previsto."
+      ],
+      "faq": [
+        {
+          "question": "¿Se puede recorrer el antiguo presidio por libre?",
+          "answer": "Organiza el acceso interior a través de las actividades anunciadas y sigue el itinerario del personal."
+        },
+        {
+          "question": "¿Qué se alcanza a ver desde la vía?",
+          "answer": "Desde la acera se entiende la extensión del muro y la posición del portón en la fachada."
+        }
+      ]
+    },
+    "en": {
+      "about": "The late eighteenth-century barracks were built around a courtyard that organised circulation through the building. Reuse as a prison and later as a cultural venue added layers explored during heritage events.",
+      "advice": "Before coming up from the historic centre, check whether that day’s event starts at the gate or at a separate meeting point.",
+      "observation": "From the street, the long run of wall gives you a sense of the site’s scale before you approach the gate.",
+      "route": [
+        "Find the entry on Avenida Norte 4.",
+        "Look at how the gate sits in the long wall from public space.",
+        "Continue to the courtyard during a listed event or return to the Pantheon on your planned route."
+      ],
+      "faq": [
+        {
+          "question": "Can I explore the former prison independently?",
+          "answer": "Use an announced event for interior access and follow the route marked by staff."
+        },
+        {
+          "question": "What can I see from the street?",
+          "answer": "The pavement gives a view of the length of the wall and the gate’s position in the building’s frontage."
+        }
+      ]
+    },
+    "zh": {
+      "about": "这座 18 世纪末的兵营围绕中央庭院布置，各处空间由庭院串联。后来改作监狱和文化场地的历史，可以在遗产活动中继续了解。",
+      "advice": "从老城走上来前，先看当天活动是在兵营大门集合，还是另有会合地点。",
+      "observation": "远看沿街延伸的整片墙面，再走近门口，更容易把握兵营的尺度。",
+      "route": [
+        "在北四大道找到兵营出入口。",
+        "在人行区域观察大门位于长墙的哪一段。",
+        "当天有活动就按指引进入庭院，也可以沿计划路线返回国家万神殿。"
+      ],
+      "faq": [
+        {
+          "question": "能自行进入旧监狱参观吗？",
+          "answer": "室内参观可参加公告中的活动，并按工作人员指引走。"
+        },
+        {
+          "question": "从街上可以看到什么？",
+          "answer": "在人行道上可以看清围墙延伸的长度，以及大门在立面上的位置。"
+        }
+      ]
+    }
+  },
+  "plaza-oleary": {
+    "es": {
+      "about": "El diseño de El Silencio lleva las arcadas de los bloques de vivienda hasta el borde de la plaza. Las fuentes escultóricas de Narváez crean dos puntos de referencia en un espacio donde convergen varias avenidas.",
+      "advice": "Pasa por la plaza de día y deja la arcada occidental para el final, cuando quieras seguir a cubierto hacia las calles de El Silencio.",
+      "observation": "Compara una vista frontal de la fuente con la diagonal desde la arcada. La segunda incorpora al encuadre la escala de los bloques residenciales.",
+      "route": [
+        "Desde el paso peatonal del extremo de Avenida Bolívar, entra en la plaza.",
+        "Acércate a ambas fuentes y compara el sentido de sus figuras.",
+        "Termina en la arcada occidental y retoma la ruta hacia el centro."
+      ],
+      "faq": [
+        {
+          "question": "¿Dónde están las esculturas de las Toninas?",
+          "answer": "Las dos fuentes están dentro de la plaza. Desde el borde peatonal puedes ver primero su relación con los bloques de El Silencio."
+        },
+        {
+          "question": "¿La plaza es la misma que plaza Bolívar?",
+          "answer": "Son dos paradas distintas. O’Leary está en El Silencio, al extremo occidental de Avenida Bolívar."
+        }
+      ]
+    },
+    "en": {
+      "about": "The design of El Silencio carries the housing arcades right to the edge of the square. Narváez’s twin sculptural fountains provide landmarks where several avenues converge.",
+      "advice": "See the square in daylight and save the western arcade for last, when you want covered walking space towards the streets of El Silencio.",
+      "observation": "Compare a straight view of a fountain with a diagonal view from the arcade. The second puts the scale of the housing blocks into the picture.",
+      "route": [
+        "Enter from the crossing at the end of Avenida Bolívar.",
+        "Walk up to both fountains and compare the direction of the figures.",
+        "Finish at the western arcade and continue towards the historic centre."
+      ],
+      "faq": [
+        {
+          "question": "Where are the Las Toninas sculptures?",
+          "answer": "Both fountains stand within the square. Start at a pedestrian edge to see them in relation to the El Silencio blocks."
+        },
+        {
+          "question": "Is this Plaza Bolívar?",
+          "answer": "They are two separate stops. O’Leary is in El Silencio at the western end of Avenida Bolívar."
+        }
+      ]
+    },
+    "zh": {
+      "about": "埃尔西伦西奥的住宅拱廊延伸到广场边。几条大道在这一带汇集，纳尔瓦埃斯的两座雕塑喷泉给行人提供了容易辨认的地标。",
+      "advice": "白天穿过广场，最后再走西侧拱廊，往埃尔西伦西奥街区继续走时有遮蔽。",
+      "observation": "先正面看喷泉，再从西侧拱廊斜看一次，第二个视角能同时看出喷泉与住宅楼群的尺度。",
+      "route": [
+        "从玻利瓦尔大道西端的人行横道进入广场。",
+        "分别走近两座喷泉，比较人物面向的方向。",
+        "在西侧拱廊收尾，再沿原定路线走向老城。"
+      ],
+      "faq": [
+        {
+          "question": "在哪里能看到拉斯托尼纳斯雕塑？",
+          "answer": "两座喷泉都在奥利里广场内，先从人行区边缘看喷泉与埃尔西伦西奥住宅的关系。"
+        },
+        {
+          "question": "这是玻利瓦尔广场吗？",
+          "answer": "两个广场各有独立位置。奥利里广场在埃尔西伦西奥街区的玻利瓦尔大道西端。"
+        }
+      ]
+    }
+  },
+  "villa-santa-ines": {
+    "es": {
+      "about": "La villa nació en la década de 1880 como residencia de Joaquín Crespo. Su volumen de vivienda ajardinada contrasta con la arquitectura institucional del centro y hoy acoge la labor del Instituto del Patrimonio Cultural.",
+      "advice": "Si vienes desde El Calvario, usa la ruta peatonal del mapa y deja margen para los desniveles entre el paseo y Caño Amarillo.",
+      "observation": "Mira la distancia entre el borde de la calle y el cuerpo de la casa; el espacio exterior forma parte de su carácter residencial.",
+      "route": [
+        "Sal de Caño Amarillo hacia la avenida principal.",
+        "Localiza el letrero del instituto y contempla la fachada desde la vía pública.",
+        "Continúa hacia una actividad anunciada o vuelve al metro por la avenida."
+      ],
+      "faq": [
+        {
+          "question": "¿Es una casa museo con acceso diario?",
+          "answer": "La villa aloja un instituto. Para conocer espacios interiores, busca una apertura o exposición anunciada."
+        },
+        {
+          "question": "¿Vale la pena combinarla con El Calvario?",
+          "answer": "Sí. La villa y el paseo ofrecen dos lecturas distintas del sector. Consulta el tramo peatonal y la pendiente en el mapa."
+        }
+      ]
+    },
+    "en": {
+      "about": "The villa originated in the 1880s as Joaquín Crespo’s residence. Its garden-house form contrasts with the institutional architecture downtown, and the building now houses the Cultural Heritage Institute.",
+      "advice": "If coming from El Calvario, use the map’s walking route and allow extra time for the change in elevation towards Caño Amarillo.",
+      "observation": "Notice how far the body of the house sits back from the street edge. The area around it is part of its residential character.",
+      "route": [
+        "Leave Caño Amarillo station for the main avenue.",
+        "Find the institute sign and take in the façade from public space.",
+        "Continue to an announced event or return to the metro along the avenue."
+      ],
+      "faq": [
+        {
+          "question": "Is it a house museum with daily entry?",
+          "answer": "The villa houses an institute. Look for an announced opening or exhibition to go inside."
+        },
+        {
+          "question": "Does it pair well with El Calvario?",
+          "answer": "Yes. The villa and promenade show different sides of the district. Check the walking connection and gradient on your map."
+        }
+      ]
+    },
+    "zh": {
+      "about": "这座别墅建于 19 世纪 80 年代，原本是华金·克雷斯波的住宅。带花园的住宅布局与市中心的办公建筑风格不同，如今这里是文化遗产研究所驻地。",
+      "advice": "从埃尔卡尔瓦里奥过来时，可以沿地图上的步行线路走，给通往卡尼奥阿马里约的坡路留足时间。",
+      "observation": "留意别墅主体和街道之间留出的距离，房子周围的空间也是住宅布局的一部分。",
+      "route": [
+        "从 Caño Amarillo 站走向主大道。",
+        "找到研究所标识，在公共街道上看别墅立面。",
+        "有公告活动时按指定入口进入，结束后可沿主大道回地铁站。"
+      ],
+      "faq": [
+        {
+          "question": "是每天都能参观的故居博物馆吗？",
+          "answer": "别墅是研究所驻地。想入内，可查看研究所推出的开放活动或展览。"
+        },
+        {
+          "question": "适合和埃尔卡尔瓦里奥一起走吗？",
+          "answer": "适合。别墅和山坡步道各有看点，连走前可在地图上查看步行线路和坡度。"
+        }
+      ]
+    }
+  },
+  "casa-primeras-letras": {
+    "es": {
+      "about": "Simón Rodríguez enseñó primeras letras en la Caracas de fines del siglo XVIII. En este lugar se recuerda aquella educación pública en habitaciones que dan a un patio, una escala muy distinta de la monumentalidad del cercano Panteón.",
+      "advice": "Si vas con niños, empieza por el patio y pídele a cada uno que encuentre por dónde se accedía a las habitaciones antes de entrar en la exposición.",
+      "observation": "Desde el umbral hacia el patio, mira cómo la luz del jardín alcanza los corredores que sirven a los salones.",
+      "route": [
+        "Entra desde el bulevar entre Veroes y Jesuitas.",
+        "Detente en el patio y localiza los corredores de acceso.",
+        "Busca las salas abiertas y regresa al bulevar para seguir al Panteón."
+      ],
+      "faq": [
+        {
+          "question": "¿Qué conexión existe con Bolívar?",
+          "answer": "El joven Bolívar estudió con Simón Rodríguez, nombre que lleva el espacio cultural."
+        },
+        {
+          "question": "¿Por dónde sigo hacia el Panteón?",
+          "answer": "Vuelve al Bulevar Panteón por la puerta de entrada y continúa por el paseo hacia el recinto monumental."
+        }
+      ]
+    },
+    "en": {
+      "about": "Simón Rodríguez taught basic literacy in late eighteenth-century Caracas. Rooms around a small courtyard recall this form of public education on a very different scale from the Pantheon nearby.",
+      "advice": "With children, start in the courtyard and ask them to trace the entrances to the rooms before you go into the exhibition.",
+      "observation": "Look from the entrance towards the courtyard to see how garden light reaches the passage outside the rooms.",
+      "route": [
+        "Enter from the boulevard between Veroes and Jesuitas.",
+        "Pause in the courtyard to locate the passages that lead to the rooms.",
+        "See the open rooms and return to the boulevard to continue towards the Pantheon."
+      ],
+      "faq": [
+        {
+          "question": "How is the house connected to Bolívar?",
+          "answer": "The young Bolívar was taught by Simón Rodríguez, for whom the cultural venue is named."
+        },
+        {
+          "question": "How do I continue towards the Pantheon?",
+          "answer": "Return to Bulevar Panteón through the entrance and keep walking along the boulevard to the monument."
+        }
+      ]
+    },
+    "zh": {
+      "about": "西蒙·罗德里格斯在 18 世纪末的加拉加斯教授启蒙课程。这里以围绕小庭院的房间呈现当时的公共教育空间，尺度和附近宏大的国家万神殿很不一样。",
+      "advice": "带孩子参观时可以先到庭院，请孩子找出通向每间房的走廊，再进展厅。",
+      "observation": "从门槛朝庭院看，留意庭院里的光怎样照进连接各室的廊道。",
+      "route": [
+        "从 Veroes 与 Jesuitas 两个街角之间的步行街入口进入。",
+        "在庭院停一停，辨认通向各个房间的廊道。",
+        "看完开放的展厅后返回步行街，继续往国家万神殿走。"
+      ],
+      "faq": [
+        {
+          "question": "这里与玻利瓦尔有什么关系？",
+          "answer": "少年玻利瓦尔曾师从西蒙·罗德里格斯，如今的文化场馆就以这位老师命名。"
+        },
+        {
+          "question": "参观后怎么走去国家万神殿？",
+          "answer": "从入口回到万神殿步行街，沿步行街继续前往纪念建筑。"
+        }
+      ]
+    }
+  },
+  "candelaria-church-caracas": {
+    "es": {
+      "about": "La devoción canaria a Nuestra Señora de la Candelaria y la memoria del médico José Gregorio Hernández coinciden en un mismo templo. La plaza ayuda a separar el tránsito cotidiano del espacio de oración que se abre tras la puerta.",
+      "advice": "Si llegas el 2 de febrero, da prioridad a la programación parroquial de la festividad. El entorno de la plaza tiene más tránsito de fieles que un día ordinario.",
+      "observation": "Desde la mitad de la plaza, encuadra la portada y deja algo de espacio delante para mostrar la llegada de la gente al templo.",
+      "route": [
+        "Cruza la plaza hacia la fachada del santuario.",
+        "Sigue el acceso indicado y recorre con calma la nave.",
+        "Acércate a la tumba si está habilitada y sal hacia la plaza por el recorrido marcado."
+      ],
+      "faq": [
+        {
+          "question": "¿Es lo mismo que la Santa Capilla?",
+          "answer": "Son templos distintos. Este santuario está en la plaza La Candelaria."
+        },
+        {
+          "question": "¿Puedo cruzar al recinto de la tumba durante misa?",
+          "answer": "Sigue los avisos del santuario y espera la indicación del personal antes de unirte a la fila de la tumba."
+        }
+      ]
+    },
+    "en": {
+      "about": "The Canary Island devotion to Our Lady of Candelaria and remembrance of José Gregorio Hernández meet in the same church. The square marks the transition from the neighbourhood street to the space of prayer behind the doors.",
+      "advice": "On 2 February, organise your visit around the parish feast programme. More worshippers use the square than on an ordinary day.",
+      "observation": "From midway across the square, frame the church portal with enough space in front to show people arriving from the plaza.",
+      "route": [
+        "Cross Plaza La Candelaria towards the church front.",
+        "Use the entrance indicated by the parish and walk quietly into the nave.",
+        "Approach the tomb if its access is open and follow the marked way out to the square."
+      ],
+      "faq": [
+        {
+          "question": "Is this the same as Santa Capilla?",
+          "answer": "They are separate churches. The shrine here faces Plaza La Candelaria."
+        },
+        {
+          "question": "Can I go to the tomb area during Mass?",
+          "answer": "Follow the shrine notices and wait for a member of staff to direct you before joining the tomb queue."
+        }
+      ]
+    },
+    "zh": {
+      "about": "源自加那利群岛的坎德拉里亚圣母敬礼，与对何塞·格雷戈里奥·埃尔南德斯医生的纪念，都在这座教堂延续。广场连着街区，过了教堂大门便是礼拜空间。",
+      "advice": "2 月 2 日到访时，可按堂区节庆日程安排。当天穿过广场参加仪式的信众比平日多。",
+      "observation": "从广场中央拍门廊，画面前方留些空间，把信众从广场走向教堂的路径也拍进去。",
+      "route": [
+        "从坎德拉里亚广场走向教堂正面。",
+        "依照堂区指示入内，安静地沿中殿参观。",
+        "墓室开放时随队走近，之后沿标示的路线回广场。"
+      ],
+      "faq": [
+        {
+          "question": "这和圣礼拜堂是同一座吗？",
+          "answer": "两处是不同的教堂，这座圣所面对坎德拉里亚广场。"
+        },
+        {
+          "question": "弥撒期间可以走到墓室吗？",
+          "answer": "按圣所的告示走，等工作人员指引后再加入墓室参观队伍。"
+        }
+      ]
+    }
+  },
+  "museo-bolivariano-caracas": {
+    "es": {
+      "about": "La historia de la independencia se cuenta aquí a través de objetos, textos y exposiciones. Frente al enfoque doméstico de la casa natal, esta colección plantea cómo pasaron a recordarse figuras y campañas a escala nacional.",
+      "advice": "Si haces las dos visitas seguidas, lee primero las fechas y el contexto familiar en la casa natal y reserva el museo para relacionar documentos y campañas.",
+      "observation": "Mira cómo cambia la escala al pasar de las casas del borde de la plaza a vitrinas que piden acercarse a una pieza por vez.",
+      "route": [
+        "Identifica el edificio por su rótulo entre San Jacinto y Traposos.",
+        "En la exposición empieza por un rótulo cronológico y elige las piezas que completan esa historia.",
+        "Vuelve a la plaza y ubica la casa natal desde fuera antes de cambiar de parada."
+      ],
+      "faq": [
+        {
+          "question": "¿Mi entrada a la casa natal abre el museo?",
+          "answer": "Cada recinto tiene su acceso. Consulta en la entrada del museo las condiciones de la actividad del día."
+        },
+        {
+          "question": "¿Es adecuado para una visita escolar?",
+          "answer": "El ministerio documenta recorridos con estudiantes. Para un grupo, solicita instrucciones al museo antes de ir."
+        }
+      ]
+    },
+    "en": {
+      "about": "Objects, texts and exhibitions tell the story of independence here. Where the birthplace focuses on family life, this collection asks how national figures and campaigns came to be remembered.",
+      "advice": "If visiting both, get your bearings on the dates and family context at the birthplace first, then use the museum to connect documents with campaigns.",
+      "observation": "Notice the change in scale from the buildings around the square to museum cases that invite a close look at one object at a time.",
+      "route": [
+        "Identify the building by its sign between San Jacinto and Traposos.",
+        "In the exhibition, begin with a timeline label and choose objects that fill out that part of the story.",
+        "Return to the square and locate the birthplace from outside before moving on."
+      ],
+      "faq": [
+        {
+          "question": "Does visiting the birthplace give me entry to this museum?",
+          "answer": "Each venue has its own entrance. Ask at the museum door about the terms for that day’s activity."
+        },
+        {
+          "question": "Does it receive school visits?",
+          "answer": "The ministry documents tours with students. For a group, contact the museum before arriving to arrange access."
+        }
+      ]
+    },
+    "zh": {
+      "about": "博物馆通过实物、文字和展览讲述独立运动。相邻的故居侧重家庭生活，这里的藏品则让人追溯各地怎样纪念那些人物和战役。",
+      "advice": "两处连着逛时，可以先在故居读年表和家庭背景，再到博物馆对照文献与战役。",
+      "observation": "从广场边成排的房屋走进展室，视线转向可以逐件靠近观察的玻璃展柜，观看尺度也随之改变。",
+      "route": [
+        "在圣哈辛托与特拉波索斯之间认出标有馆名的建筑。",
+        "进展厅先看一则时间说明，再找能补充那段故事的实物。",
+        "回到广场辨认故居外观，再继续前往下一站。"
+      ],
+      "faq": [
+        {
+          "question": "去过玻利瓦尔故居就能直接进这家馆吗？",
+          "answer": "两处场馆各有入口，当天展览或导览的入场安排请在博物馆门口询问。"
+        },
+        {
+          "question": "适合学校团体参观吗？",
+          "answer": "文化部公布过学生导览活动。团体出发前可以先联系博物馆安排。"
+        }
+      ]
+    }
+  },
+  "plaza-el-venezolano": {
+    "es": {
+      "about": "El topónimo San Jacinto recuerda el convento y el mercado que ocuparon esta zona. El nombre El Venezolano llegó más tarde y conserva la memoria del periódico de Antonio Leocadio Guzmán.",
+      "advice": "Busca un momento de sol si quieres estudiar la sombra del reloj, y elige horarios de los museos por separado si vas a entrar después.",
+      "observation": "Desde una esquina, observa cómo las casas bajas definen un borde continuo que se distingue del espacio central abierto.",
+      "route": [
+        "Entra por la esquina de San Jacinto.",
+        "Acércate al reloj solar desde el espacio abierto y busca la sombra sobre la superficie.",
+        "Rodea la plaza por los frentes históricos antes de seguir hacia la casa natal o el museo."
+      ],
+      "faq": [
+        {
+          "question": "¿Sigue habiendo un mercado histórico?",
+          "answer": "El antiguo mercado es parte de la historia del lugar. La visita de hoy se centra en la plaza, el reloj solar y los edificios del borde."
+        },
+        {
+          "question": "¿Hace falta comprar entrada para ver el reloj?",
+          "answer": "El reloj se ve desde el espacio público de la plaza. Las entradas a los museos se consultan aparte."
+        }
+      ]
+    },
+    "en": {
+      "about": "The name San Jacinto recalls the convent and market that occupied this area. El Venezolano came later and commemorates Antonio Leocadio Guzmán’s newspaper.",
+      "advice": "Choose a sunny period if you want to read the dial’s shadow, and look up museum opening times separately for any indoor stops afterwards.",
+      "observation": "From a corner, look at how the low houses form a continuous edge against the open centre.",
+      "route": [
+        "Enter from the San Jacinto corner.",
+        "Approach the sundial from the open part of the square and look for the shadow on its face.",
+        "Walk the historic frontage before continuing to the birthplace or museum."
+      ],
+      "faq": [
+        {
+          "question": "Is there still a historic market to visit?",
+          "answer": "The old market is part of the story of the site. A visit today takes in the square, sundial and buildings along its edge."
+        },
+        {
+          "question": "Do I need a ticket to see the sundial?",
+          "answer": "It is visible in the public square. Check any museum admission separately."
+        }
+      ]
+    },
+    "zh": {
+      "about": "圣哈辛托这个旧名，来自曾经位于这一带的修道院和市场。之后换用的埃尔韦内索拉诺一名，纪念安东尼奥·莱奥卡迪奥·古斯曼创办的报纸。",
+      "advice": "想看日晷上的投影，就挑有阳光时到广场。行程里若还要进博物馆，记得分别查开放时间。",
+      "observation": "站在一角观察成排的矮房围住一侧，与中央的开敞空间形成清楚的边界。",
+      "route": [
+        "从圣哈辛托街角走进广场。",
+        "从开阔处靠近日晷，找晷面上的影子。",
+        "沿广场边看历史建筑，再前往玻利瓦尔故居或博物馆。"
+      ],
+      "faq": [
+        {
+          "question": "现在还有历史市场可以逛吗？",
+          "answer": "旧市场属于广场的历史。今天可看的主要是广场、日晷和周围的老建筑。"
+        },
+        {
+          "question": "看日晷需要购票吗？",
+          "answer": "日晷就在公共广场上，周边博物馆各自安排入场。"
+        }
+      ]
+    }
+  },
+  "bulevar-de-sabana-grande": {
+    "es": {
+      "about": "El antiguo eje comercial de El Recreo conserva edificios de distintas décadas. Durante la rehabilitación, el adoquinado y los ajustes de las calles transversales dieron continuidad al recorrido entre las fachadas y las zonas de estancia.",
+      "advice": "Si vas a combinarlo con el teleférico, úsalo para almorzar después de bajar. Quedas en un corredor con varias opciones de metro para continuar.",
+      "observation": "En el cruce con El Recreo, compara el ancho de la calle lateral con el espacio libre del bulevar. Busca dónde se conserva el paso continuo de peatones.",
+      "route": [
+        "Sal de la estación Sabana Grande hacia el bulevar.",
+        "Sigue el eje hasta la intersección con la calle El Recreo y observa el cambio de pavimento en el cruce.",
+        "Continúa hasta la calle Unión y decide si vuelves al metro o haces una pausa en un local."
+      ],
+      "faq": [
+        {
+          "question": "¿Puedo hacer un tramo corto?",
+          "answer": "Sí. Entra y sal por la estación Sabana Grande y concentra el paseo en las transversales cercanas."
+        },
+        {
+          "question": "¿Dónde conviene parar si llueve?",
+          "answer": "Usa la calle El Recreo para enlazar con el centro comercial de la avenida Casanova o elige un café en el propio bulevar."
+        }
+      ]
+    },
+    "en": {
+      "about": "El Recreo’s old shopping corridor preserves buildings from several decades. New paving and changes to the side streets during its renewal linked storefronts with places for pedestrians to pause.",
+      "advice": "If you are combining it with the cable car, come here for lunch after descending. You can carry on from a corridor with several metro options.",
+      "observation": "At Calle El Recreo, compare the width of the side street with the boulevard’s open space. Look at where pedestrians can continue in a straight line.",
+      "route": [
+        "Exit Sabana Grande station toward the boulevard.",
+        "Follow the corridor to Calle El Recreo and look at how the pavement changes at the crossing.",
+        "Continue to Calle Unión and decide whether to return to the metro or stop for something to eat."
+      ],
+      "faq": [
+        {
+          "question": "Can I walk only a short section?",
+          "answer": "Yes. Enter and leave through Sabana Grande station and concentrate on the nearest cross streets."
+        },
+        {
+          "question": "Where can I stop if it rains?",
+          "answer": "Follow Calle El Recreo to the shopping centre on Avenida Casanova or pick a café on the boulevard itself."
+        }
+      ]
+    },
+    "zh": {
+      "about": "埃尔雷克雷奥的旧商业主街保留了不同时期的楼房。更新工程铺设步行砖、调整横街，把沿街店面和行人可以停留的空间连了起来。",
+      "advice": "若和缆车排在同一天，可以下山后到这里午餐。吃完能从附近多个地铁站继续行程。",
+      "observation": "走到埃尔雷克雷奥街，比较横街的宽度和步行街的开敞空间，看看哪一侧让行人保持直线通行。",
+      "route": [
+        "从萨瓦纳格兰德地铁站往步行街方向出站。",
+        "沿主街走到埃尔雷克雷奥街交叉口，留意过街处的铺装变化。",
+        "走到联合街，再决定回地铁还是进店休息。"
+      ],
+      "faq": [
+        {
+          "question": "只走一小段可以吗？",
+          "answer": "可以，从萨瓦纳格兰德站进出，把时间留给附近几条横街。"
+        },
+        {
+          "question": "下雨时在哪里停一下？",
+          "answer": "沿埃尔雷克雷奥街转进卡萨诺瓦大道的购物中心，也可以直接在步行街找咖啡馆。"
+        }
+      ]
+    }
+  },
+  "iglesia-de-chiquinquira": {
+    "es": {
+      "about": "La iglesia consagrada en 1958 ocupa parte del antiguo terreno del Club La Florida. La torre de 47 metros organiza una composición de ladrillo y arcos de medio punto propia de su lenguaje neorrománico.",
+      "advice": "Si llegas justo antes de misa, empieza por el exterior y deja la nave para el momento en que la parroquia permita el paso de visitantes.",
+      "observation": "Mira la torre y la nave desde un ángulo lateral. La diferencia de altura se aprecia mejor cuando los dos volúmenes aparecen juntos.",
+      "route": [
+        "Sitúate en la avenida Andrés Bello para reconocer el campanario.",
+        "Desde un punto de la acera en que se vea el conjunto, sigue con la vista los arcos de la fachada.",
+        "Acércate al acceso de la nave y consulta si hay un momento de visita."
+      ],
+      "faq": [
+        {
+          "question": "¿A qué iglesia debo mandar al conductor?",
+          "answer": "Di «Chiquinquirá, La Florida, avenida Andrés Bello» para distinguir esta iglesia caraqueña de otros templos con la misma advocación."
+        },
+        {
+          "question": "¿Qué puedo ver aunque la nave esté cerrada?",
+          "answer": "La torre, los arcos de medio punto y la relación de altura entre el campanario y el cuerpo de la iglesia se aprecian desde la acera."
+        }
+      ]
+    },
+    "en": {
+      "about": "The church was consecrated in 1958 on part of the former Club La Florida site. Its 47-metre tower anchors a Romanesque Revival composition of brickwork and round arches.",
+      "advice": "If you arrive just before Mass, start outside and save the nave for a time when the parish allows visitors in.",
+      "observation": "Look at the tower and nave from the side. The difference in height becomes clearer when both volumes are in view.",
+      "route": [
+        "Find a spot on Avenida Andrés Bello from which to identify the bell tower.",
+        "Follow the façade’s arches from a sidewalk position with the whole church in view.",
+        "Approach the nave entrance and ask when visitors can enter."
+      ],
+      "faq": [
+        {
+          "question": "Which church should I name to my driver?",
+          "answer": "Say “Chiquinquirá, La Florida, Avenida Andrés Bello” to identify this Caracas church among others with the same dedication."
+        },
+        {
+          "question": "What can I see if the nave is closed?",
+          "answer": "The tower, rounded arches and height difference between the bell tower and body of the church are visible from the sidewalk."
+        }
+      ]
+    },
+    "zh": {
+      "about": "教堂于 1958 年祝圣，占用了一部分原拉佛罗里达俱乐部的地块。47 米高的钟楼立于砖砌教堂一侧，与半圆拱共同形成新罗马式外观。",
+      "advice": "如果抵达时碰上弥撒即将开始，可以先看外部，等堂区开放参观时再进入中殿。",
+      "observation": "从街侧斜看钟楼和中殿。把两部分同时纳入视野，更容易比较高度差。",
+      "route": [
+        "在安德烈斯·贝略大道认出钟楼。",
+        "找一处看得到全貌的人行道位置，观察正面的半圆拱。",
+        "走到中殿入口，问当天何时可以入内。"
+      ],
+      "faq": [
+        {
+          "question": "打车怎么说明是哪一座教堂？",
+          "answer": "告诉司机是安德烈斯·贝略大道、拉佛罗里达区的奇金基拉圣母堂，区分其他奉同一圣母名号的教堂。"
+        },
+        {
+          "question": "中殿关门时可以看什么？",
+          "answer": "在人行道上能看到钟楼、半圆拱，以及钟楼和主体之间的高度差。"
+        }
+      ]
+    }
+  },
+  "centro-comercial-el-recreo": {
+    "es": {
+      "about": "El conjunto se completó en 1999 según el proyecto de Benacerraf y Gómez. La base comercial conecta un terreno con tres frentes y las dos torres de oficinas prolongan el conjunto en vertical.",
+      "advice": "Si el centro es una parada en medio del paseo, consulta el directorio y fija un punto de encuentro en el mismo nivel de entrada antes de que el grupo se separe.",
+      "observation": "En la esquina de Casanova con El Recreo, mira cómo el cuerpo comercial se encuentra con la acera y cómo cambian las proporciones al alzar la vista hacia las torres.",
+      "route": [
+        "Entra desde la avenida Casanova.",
+        "Identifica los niveles y el local que buscas en el directorio.",
+        "Sal por el lado que mejor enlace con tu vuelta al bulevar o con la recogida en taxi."
+      ],
+      "faq": [
+        {
+          "question": "¿Cómo combino el centro con el bulevar?",
+          "answer": "Entra por la calle El Recreo desde el corredor peatonal y localiza la salida a Casanova para retomar el camino."
+        },
+        {
+          "question": "¿Qué puedo hacer además de comprar?",
+          "answer": "Usa el centro como pausa para comer o consulta la cartelera del cine si quieres alargar la parada."
+        }
+      ]
+    },
+    "en": {
+      "about": "Benacerraf y Gómez designed the complex, completed in 1999. The shopping base connects a site fronting three streets, while two office towers extend the development upwards.",
+      "advice": "If this is a mid-walk stop, check the directory and choose a meeting point on your entry level before the group splits up.",
+      "observation": "At Casanova and Calle El Recreo, see how the shopping base meets the sidewalk, then look up and notice the change in proportion at the towers.",
+      "route": [
+        "Enter from Avenida Casanova.",
+        "Find the levels and your destination on the directory.",
+        "Leave by the side that works best for your return to the boulevard or your taxi pickup."
+      ],
+      "faq": [
+        {
+          "question": "How do I combine it with the boulevard?",
+          "answer": "Approach from the pedestrian corridor via Calle El Recreo and find the Casanova exit if it suits your onward route."
+        },
+        {
+          "question": "What else can I do besides shop?",
+          "answer": "Stop for a meal or check the cinema programme if you want a longer indoor break."
+        }
+      ]
+    },
+    "zh": {
+      "about": "建筑群由贝纳塞拉夫与戈麦斯事务所设计，于 1999 年完工。商业裙房衔接三面临街的用地，两座写字楼塔楼向上延伸。",
+      "advice": "如果只是途中进来休息，进门先看导览。同行人分开行动前，可以约好在入口那层哪里见面。",
+      "observation": "站在卡萨诺瓦大道和埃尔雷克雷奥街的交叉口，看商业裙房怎样接到人行道，再抬头比较塔楼比例。",
+      "route": [
+        "从卡萨诺瓦大道进楼。",
+        "在楼层导览上确认要去的楼层和门店。",
+        "按之后要回步行街还是搭车，选方便的一侧离开。"
+      ],
+      "faq": [
+        {
+          "question": "怎么把商场和步行街排在一起？",
+          "answer": "从步行街沿埃尔雷克雷奥街过来，再按下一站的位置选择是否从卡萨诺瓦大道出口离开。"
+        },
+        {
+          "question": "除了购物，还能做什么？",
+          "answer": "可以在这里用餐；想多呆一会儿，可先看影院的当天排片。"
+        }
+      ]
+    }
+  },
+  "biblioteca-nacional-de-venezuela": {
+    "es": {
+      "about": "La institución nació por decreto en 1833. El Foro Libertador reúne la sede de la Biblioteca Nacional y el Archivo General de la Nación, dos instituciones distintas que resguardan documentos y publicaciones.",
+      "advice": "Si buscas un documento, anota el nombre, autor y fecha aproximada antes de usar los servicios en línea. Así podrás formular una consulta concreta sin depender de entrar al edificio.",
+      "observation": "Desde la avenida Panteón, retrocede hasta abarcar el volumen principal. La escala del conjunto se entiende mejor al compararlo con la calle de llegada.",
+      "route": [
+        "Sube por la avenida Panteón hasta el Foro Libertador.",
+        "Identifica el edificio de la biblioteca y observa cómo se relaciona con el resto del conjunto desde un punto público.",
+        "Si vas a investigar, continúa con los servicios digitales que anuncia la Biblioteca Nacional."
+      ],
+      "faq": [
+        {
+          "question": "¿Puedo recorrer las salas durante las obras?",
+          "answer": "Consulta el aviso vigente de la Biblioteca Nacional antes de viajar. La consulta en línea es otra forma de acceder a sus servicios."
+        },
+        {
+          "question": "¿Es el archivo que está en el mismo Foro?",
+          "answer": "Biblioteca y Archivo General comparten el complejo, pero funcionan como instituciones distintas. Busca el servicio que corresponda al documento."
+        }
+      ]
+    },
+    "en": {
+      "about": "The institution began by decree in 1833. Foro Libertador houses the National Library and the National Archives, two separate institutions responsible for publications and documents.",
+      "advice": "If you need a particular item, note its title, author and approximate date before using the online services. That gives you a concrete enquiry while the building is being restored.",
+      "observation": "Step back on Avenida Panteón until you can see the main block. The approach street provides a reference for the scale of the complex.",
+      "route": [
+        "Follow Avenida Panteón up to Foro Libertador.",
+        "Identify the library building and look at how it relates to the complex from an open public point.",
+        "If you are doing research, continue with the digital services listed by the National Library."
+      ],
+      "faq": [
+        {
+          "question": "Can I visit the reading rooms during the works?",
+          "answer": "Check the library’s latest access notice before travelling. Its online services offer another way to use the institution."
+        },
+        {
+          "question": "Is this the archives at the same Foro?",
+          "answer": "The library and National Archives share the complex but operate as distinct institutions. Choose the service relevant to your document."
+        }
+      ]
+    },
+    "zh": {
+      "about": "国家图书馆于 1833 年依法创立。图书馆及国家总档案馆同处自由广场建筑群，两家机构分别负责保存出版物与档案。",
+      "advice": "要找特定文献，先记下题名、作者和大概的出版年份，再使用线上服务，馆舍修复期间也可提出具体的查询。",
+      "observation": "在先贤祠大道上退到能看到主要楼体的位置。把来时的街道作为参照，更容易读出建筑群的尺度。",
+      "route": [
+        "沿先贤祠大道走到自由广场建筑群。",
+        "在开放的公共地点辨认图书馆楼体，观察它与周边建筑的关系。",
+        "若有研究需求，再使用国家图书馆公布的线上服务。"
+      ],
+      "faq": [
+        {
+          "question": "修复期间可以参观阅览室吗？",
+          "answer": "出发前先查看国家图书馆最新入馆公告。馆方也提供线上服务。"
+        },
+        {
+          "question": "这里是同一建筑群里的档案馆吗？",
+          "answer": "图书馆和国家总档案馆共用一个建筑群，属两家机构。按要找的文献选择相应服务。"
+        }
+      ]
+    }
+  },
+  "museo-estampa-diseno-carlos-cruz-diez": {
+    "es": {
+      "about": "El museo abrió en 1997 para estudiar y exhibir la gráfica y el diseño. Sus salas en varios niveles permiten reunir objetos de escalas distintas, desde una estampa de pequeño formato hasta piezas de comunicación visual.",
+      "advice": "Reserva primero tiempo para la muestra temporal. Si ves una actividad de taller en cartelera, pregunta si se reserva aparte antes de empezar la visita.",
+      "observation": "Detente en una transición entre salas y compara la luz del espacio de paso con la de exposición. Después mira cómo cambia la lectura de una pieza al acercarte al papel.",
+      "route": [
+        "Busca el acceso sobre la avenida Bolívar y revisa la muestra anunciada.",
+        "Compara dos obras en una misma sala atendiendo a la matriz, el soporte o la repetición de la imagen.",
+        "Antes de salir, consulta si hay mediación o talleres ligados a la exposición."
+      ],
+      "faq": [
+        {
+          "question": "¿Qué puedo mirar si no conozco la estampa?",
+          "answer": "Lee la técnica en la ficha y compara el borde, el soporte y el color en dos obras de esa sala."
+        },
+        {
+          "question": "¿Es un recorrido por un solo artista?",
+          "answer": "Lleva el nombre de Carlos Cruz-Diez, pero la programación abarca a distintos creadores y disciplinas de la gráfica y el diseño."
+        }
+      ]
+    },
+    "en": {
+      "about": "The museum opened in 1997 to study and exhibit graphic art and design. Its galleries on several levels make room for work at different scales, from small prints to pieces of visual communication.",
+      "advice": "Allow time for the temporary show first. If a workshop is listed, ask whether it needs a separate booking before starting your visit.",
+      "observation": "Pause between galleries and compare the light in the passage with the light in the exhibition area. See how your reading of a piece changes as you approach the paper.",
+      "route": [
+        "Find the Avenida Bolívar entrance and check the exhibition board.",
+        "Compare two works in one gallery, looking at the matrix, support or repetition of the image.",
+        "Before leaving, ask whether the exhibition has a guided session or workshop."
+      ],
+      "faq": [
+        {
+          "question": "What can I look for if I am new to printmaking?",
+          "answer": "Read the technique on the label and compare the edges, surface and colours of two works in the same room."
+        },
+        {
+          "question": "Is this a tour of a single artist?",
+          "answer": "It is named for Carlos Cruz-Diez, and the programme includes many artists and areas of graphic art and design."
+        }
+      ]
+    },
+    "zh": {
+      "about": "馆舍于 1997 年开幕，专门研究和展示平面艺术及设计。分布在多层的展厅容纳不同尺度的作品，从小幅版画到视觉传播设计都可纳入展览。",
+      "advice": "先给临时展览留出时间。如果公告上有工作坊，入场前先问是否需要单独预约。",
+      "observation": "在展厅之间的过渡空间停一下，比较过道和展厅的光线。再靠近一件纸本作品，看观看距离怎样改变对画面的理解。",
+      "route": [
+        "在玻利瓦尔大道一侧找到入口，并查看当期展览公告。",
+        "挑同一展厅的两件作品，比较版材、承印材料或图像重复的方式。",
+        "离开前查看有没有配套讲解或工作坊。"
+      ],
+      "faq": [
+        {
+          "question": "不懂版画也能看吗？",
+          "answer": "可以。读完展签上的工艺说明，再比较同一展厅两件作品的边缘、材料和颜色。"
+        },
+        {
+          "question": "馆内只展出一位艺术家的作品吗？",
+          "answer": "馆名纪念卡洛斯·克鲁斯-迭斯，展览涵盖不同创作者和平面艺术、设计领域。"
+        }
+      ]
+    }
+  },
+  "museo-de-los-ninos": {
+    "es": {
+      "about": "El museo abrió en 1982 con un planteamiento de divulgación que propone aprender haciendo. Su sede de Parque Central reúne instalaciones permanentes y programación especial para trabajar preguntas científicas en familia.",
+      "advice": "Antes de ir a un taller o a una actividad anunciada para vacaciones, pregunta si está incluida en la visita regular. Elige una sala con el niño y deja tiempo para repetir una prueba.",
+      "observation": "En un módulo interactivo, observa dónde se coloca la instrucción y qué parte del montaje responde a la acción del niño. Relaciona esa respuesta con la explicación de la sala.",
+      "route": [
+        "Ubica la entrada propia del museo en Parque Central y pregunta el orden de salas para tu grupo.",
+        "Empieza por un módulo que todos puedan probar y compara qué ocurre al cambiar una acción.",
+        "Escoge una segunda área o vuelve a la primera si el niño quiere repetir el experimento."
+      ],
+      "faq": [
+        {
+          "question": "¿Conviene reservar toda una mañana con niños pequeños?",
+          "answer": "Con niños pequeños da prioridad a una o dos áreas y añade tiempo para pausas. Consulta si el museo tiene una ruta o sesión por edades."
+        },
+        {
+          "question": "¿Hay que comprar entrada para una actividad de vacaciones?",
+          "answer": "Comprueba en taquilla si se incluye en la admisión general o si tiene inscripción, horario o precio propios."
+        }
+      ]
+    },
+    "en": {
+      "about": "The museum opened in 1982 with a learn-by-doing approach to science. The Parque Central site combines permanent installations and special programming where families can explore scientific questions together.",
+      "advice": "Before a workshop or school-holiday activity, ask whether it is part of the standard visit. Let your child choose a room and allow time to repeat a test.",
+      "observation": "At a hands-on station, spot the instructions and see which part of the exhibit responds to the child’s action. Connect that response to the room’s explanation.",
+      "route": [
+        "Find the museum’s own entrance in Parque Central and ask about the room order for your group.",
+        "Begin with a station everyone can try and compare the result after changing one action.",
+        "Choose a second area or return to the first if your child wants to repeat the experiment."
+      ],
+      "faq": [
+        {
+          "question": "Should I set aside a whole morning with young children?",
+          "answer": "With younger children, prioritise one or two areas and add time for breaks. Ask whether the museum offers an age-based route or session."
+        },
+        {
+          "question": "Do school-holiday activities need a ticket?",
+          "answer": "Ask the ticket desk whether the activity is part of general admission or has a separate booking, time or price."
+        }
+      ]
+    },
+    "zh": {
+      "about": "博物馆于 1982 年开馆，以动手操作来讲科学。在中央公园馆舍里，可以从常设互动展项入手，也可以按当期节目参加专门活动。",
+      "advice": "想参加工作坊或假期活动，先问是否包含在普通参观内。让孩子选一间展厅，留出时间把同一个实验再做一遍。",
+      "observation": "做互动实验时，先看说明写在哪里，再找装置哪一部分对孩子的操作有反应，并把结果与展厅说明联系起来。",
+      "route": [
+        "在中央公园找到儿童博物馆的独立入口，问适合同行人的看展顺序。",
+        "选一个全家都能试的展项，改变一个操作后比较结果。",
+        "转去第二个展区，或按孩子的兴趣回头再做一次。"
+      ],
+      "faq": [
+        {
+          "question": "带低龄孩子需要留一整个上午吗？",
+          "answer": "优先看一两个展区，中间留出休息时间。也可以问馆方有没有按年龄安排的路线或场次。"
+        },
+        {
+          "question": "假期活动是否要另外购票？",
+          "answer": "向售票处询问活动是否包含在通票内，以及有没有独立的报名、时段和票价。"
+        }
+      ]
+    }
+  },
+  "nuevo-circo-de-caracas": {
+    "es": {
+      "about": "Alejandro Chataing y Luis Muñoz Tébar proyectaron la arena inaugurada en 1919. Su frente neomudéjar transmite una intención monumental que contrasta con la planta circular de las gradas.",
+      "advice": "Si el grupo solo quiere ver arquitectura, enlaza la parada exterior con una visita separada a un museo de la avenida Bolívar. Guarda el recorrido interior para una jornada con programación.",
+      "observation": "Desde un lateral del frente, observa la sucesión desde el gran arco a las torres menores. Mirando desde el centro se distingue mejor la simetría.",
+      "route": [
+        "En la salida de Nuevo Circo localiza la avenida Lecuna.",
+        "Colócate donde puedas ver el conjunto sin interrumpir peatones y compara la altura de sus torres.",
+        "Si hay un acto con entrada, revisa la puerta del programa antes de acercarte."
+      ],
+      "faq": [
+        {
+          "question": "¿Puedo ver el interior cualquier día?",
+          "answer": "El recorrido interior depende de la actividad programada. La fachada se puede ver desde los espacios públicos de Lecuna."
+        },
+        {
+          "question": "¿Qué tiene que ver el nombre con el edificio?",
+          "answer": "El nombre identifica la plaza de toros histórica de planta circular, visible como arena cuando se abre para una visita o función."
+        }
+      ]
+    },
+    "en": {
+      "about": "Alejandro Chataing and Luis Muñoz Tébar designed the arena that opened in 1919. Its monumental Neo-Mudéjar frontage contrasts with the circular layout of the seating.",
+      "advice": "If your group mainly wants to see the architecture, pair the exterior with a separate museum visit on Avenida Bolívar. Save the interior for a day with a scheduled activity.",
+      "observation": "From one side of the frontage, follow the sequence from the main arch to the smaller towers. From the centre, the symmetry is easier to read.",
+      "route": [
+        "On leaving Nuevo Circo station, locate Avenida Lecuna.",
+        "Find a clear sidewalk viewpoint and compare the heights of the towers.",
+        "For a ticketed event, check the programme for the correct door before approaching the building."
+      ],
+      "faq": [
+        {
+          "question": "Can I see the interior on any day?",
+          "answer": "Interior visits depend on the venue programme. The front can be viewed from public space along Lecuna."
+        },
+        {
+          "question": "How does the name relate to the building?",
+          "answer": "The name identifies the historic circular bullring. Its arena becomes visible during an interior visit or event."
+        }
+      ]
+    },
+    "zh": {
+      "about": "亚历杭德罗·查泰因与路易斯·穆尼奥斯·特瓦尔设计了这座 1919 年启用的竞技场。庄重的新穆德哈尔式正面，与内部环绕竞技场的圆形看台形成对照。",
+      "advice": "同行人主要想看建筑时，可以把外部参观和玻利瓦尔大道的一家博物馆连起来。等有活动时再安排进场。",
+      "observation": "从正面侧边观察中央高拱到两侧小塔的变化，再移到中轴附近看对称关系。",
+      "route": [
+        "从新斗牛场站出来后，找到莱库纳大道。",
+        "在人行道上选一处不挡行人的位置，比较两侧塔楼的高度。",
+        "要参加购票活动时，先按节目公告找到该场入口。"
+      ],
+      "faq": [
+        {
+          "question": "每天都能进去看吗？",
+          "answer": "入内依当期活动安排。莱库纳大道的公共空间可以看建筑正面。"
+        },
+        {
+          "question": "为什么叫新斗牛场？",
+          "answer": "这个名称指原先使用的圆形斗牛场馆。获准入内或参加演出时，可以看到内部圆形场地。"
+        }
+      ]
+    }
+  },
+  "parque-carabobo": {
+    "es": {
+      "about": "La plaza de fines del siglo XIX cambió varias veces antes del rediseño de Villanueva en 1934. La incorporación de la fuente de Narváez permitió unir escultura y recorrido en una plaza abierta al barrio.",
+      "advice": "Dedica unos minutos a rodear la fuente y sigue hacia el museo MEDI solo después de localizar el cruce correcto hacia la avenida Bolívar.",
+      "observation": "Ve cómo los distintos grupos humanos se ofrecen a quien camina por el perímetro. La fuente conserva su papel de centro visual incluso sin agua.",
+      "route": [
+        "Desde el metro busca el borde de la plaza junto a la avenida México.",
+        "Cruza por una caminería hasta ver de cerca el anillo de la fuente.",
+        "Completa una vuelta para comparar las figuras y vuelve al borde al pie del Liceo Andrés Bello."
+      ],
+      "faq": [
+        {
+          "question": "¿La plaza es la misma parada que el metro?",
+          "answer": "La estación lleva su nombre. Sal a la superficie por avenida México y busca la plaza y su fuente central."
+        },
+        {
+          "question": "¿Se aprecia la obra sin que funcione la fuente?",
+          "answer": "Sí. Los grupos escultóricos y su emplazamiento circular se aprecian desde el borde del vaso."
+        }
+      ]
+    },
+    "en": {
+      "about": "The late-nineteenth-century square went through several changes before Villanueva’s 1934 redesign. With Narváez’s fountain it tied public sculpture to the paths through an open neighbourhood square.",
+      "advice": "Take a few minutes to circle the fountain. If you are continuing to MEDI, locate the correct crossing toward Avenida Bolívar before leaving the square.",
+      "observation": "See how different groups of figures face people walking around the edge. The fountain remains the visual centre even when there is no water running.",
+      "route": [
+        "From the metro, find the square’s Avenida México edge.",
+        "Follow a path until you can see the fountain’s rim closely.",
+        "Walk a full circuit to compare the figures and return to the edge near Liceo Andrés Bello."
+      ],
+      "faq": [
+        {
+          "question": "Is the square the same stop as the metro?",
+          "answer": "The station takes its name from the square. Come up at Avenida México and look for the plaza and its central fountain."
+        },
+        {
+          "question": "Can I appreciate the work when the fountain is off?",
+          "answer": "Yes. The groups of figures and their circular arrangement can be seen from the basin’s edge."
+        }
+      ]
+    },
+    "zh": {
+      "about": "这座广场在十九世纪末形成，数次改造后，于 1934 年由比利亚努埃瓦重新规划。纳尔瓦埃斯的喷泉让公共雕塑融入街坊日常经过的步道。",
+      "advice": "给绕喷泉多留几分钟。如果下一站是版画与设计博物馆，可先找好通往玻利瓦尔大道的过街点再离开。",
+      "observation": "沿泉池外圈走，不同的人物组像会轮流进入视线。即使没有喷水，喷泉仍是广场的视觉中心。",
+      "route": [
+        "从地铁出来，找到广场靠墨西哥大道的一侧。",
+        "沿步道走到能看清圆形水池外缘的位置。",
+        "绕一圈比较各组人物，然后回到安德烈斯·贝略中学一侧的广场边缘。"
+      ],
+      "faq": [
+        {
+          "question": "广场和地铁站是同一处吗？",
+          "answer": "地铁站用广场的名字命名。从墨西哥大道上到地面，就可以找广场及中央喷泉。"
+        },
+        {
+          "question": "喷泉停水时还能看雕塑吗？",
+          "answer": "可以，沿水池边就能看到各组人物和它们的环形布局。"
+        }
+      ]
+    }
+  },
+  "estadio-olimpico-ucv": {
+    "es": {
+      "about": "Inaugurado en 1951 para los Juegos Deportivos Bolivarianos, el estadio formaba parte del plan de Villanueva para la Ciudad Universitaria. El Atleta de Francisco Narváez y los murales del ingreso integraron arte venezolano en el conjunto deportivo.",
+      "advice": "En día de fútbol, revisa la puerta y la hora en el boleto. Reserva la visita arquitectónica para otro momento si el flujo hacia la tribuna impide parar en los accesos.",
+      "observation": "A un lado de la tribuna se distingue mejor el voladizo de la cubierta. Si el acceso está habilitado, busca cómo aparecen los murales entre las costillas estructurales.",
+      "route": [
+        "Desde el acceso del campus, localiza el estadio de fútbol para diferenciarlo del de béisbol.",
+        "Sigue una ruta peatonal abierta y observa de perfil la tribuna.",
+        "Si tu entrada incluye acceso, presta atención a El Atleta o a los murales señalizados sin bloquear la circulación."
+      ],
+      "faq": [
+        {
+          "question": "¿Se trata del estadio de béisbol de la UCV?",
+          "answer": "Son recintos distintos. Busca Estadio Olímpico y la pista de atletismo que rodea el campo."
+        },
+        {
+          "question": "¿Dónde se integra arte al estadio?",
+          "answer": "El Atleta se colocó en la entrada principal y hay murales en las circulaciones de la tribuna techada. Mira los elementos visibles desde los espacios habilitados."
+        }
+      ]
+    },
+    "en": {
+      "about": "Opened in 1951 for the Bolivarian Games, the stadium formed part of Villanueva’s plan for University City. Francisco Narváez’s El Atleta and murals at the entrance brought Venezuelan art into the sports precinct.",
+      "advice": "On a football day, check the gate and time on your ticket. Save the architecture visit for another time if the grandstand crowds make it difficult to stop at the entrances.",
+      "observation": "From the side of the stand, the canopy’s cantilever is easier to see. If the entrance is open, look at how murals appear between the structural ribs.",
+      "route": [
+        "From the campus entrance, locate the football stadium to distinguish it from the baseball venue.",
+        "Follow an open pedestrian route to view the grandstand in profile.",
+        "If your ticket includes access, look for El Atleta or marked murals while keeping the route clear."
+      ],
+      "faq": [
+        {
+          "question": "Is this the UCV baseball stadium?",
+          "answer": "They are separate venues. Look for Estadio Olímpico and the athletics track around the field."
+        },
+        {
+          "question": "Where is art integrated into the stadium?",
+          "answer": "El Atleta was placed at the main entrance, and murals are found in the covered grandstand’s circulation areas. Look for elements visible from the public route."
+        }
+      ]
+    },
+    "zh": {
+      "about": "体育场为 1951 年玻利瓦尔运动会启用，是比利亚努埃瓦大学城规划的一部分。纳尔瓦埃斯雕塑《运动员》和入口区域的壁画，把委内瑞拉艺术带进体育建筑。",
+      "advice": "足球比赛日先看门票上的场次和入口。如果进场人多、通道难以停留，可另找时间细看建筑。",
+      "observation": "站到看台侧面，顶篷的悬挑最明显。入口开放时，还可以看壁画怎样嵌在结构肋之间。",
+      "route": [
+        "从校门进入后，先辨认足球场，和旁边的棒球场区分开。",
+        "走开放的人行路径，从侧面观察主看台。",
+        "若持票获准入内，可以顺道找《运动员》或有标识的壁画，给人流留出通道。"
+      ],
+      "faq": [
+        {
+          "question": "这是中央大学的棒球场吗？",
+          "answer": "两座场馆是独立的。找 Estadio Olímpico 指引，以及环绕足球场的田径跑道。"
+        },
+        {
+          "question": "体育场把艺术放在什么位置？",
+          "answer": "《运动员》布置在主入口，有顶看台的通道区域设有壁画。可在公开路线内观察看得见的部分。"
+        }
+      ]
+    }
+  },
+  "parque-aristides-rojas": {
+    "es": {
+      "about": "Diseñado por Luis Jiménez Damas a comienzos de la década de 1960, el parque ocupa el encuentro de dos avenidas. El teatro y la biblioteca forman parte de un diseño de barrio que combina recreación y cultura.",
+      "advice": "Si la visita precede a la subida en teleférico, termina en el cruce con Andrés Bello y organiza allí el tramo pendiente hasta la estación.",
+      "observation": "Mira cómo el arbolado y el trazado del sendero separan el interior de las avenidas. Desde la esquina se entiende mejor el papel del parque en el barrio.",
+      "route": [
+        "Ubica el parque en el cruce de Andrés Bello y la Principal de Maripérez.",
+        "Usa un acceso abierto y sigue la caminería que conecta los equipamientos.",
+        "Vuelve al cruce o busca el acceso del teatro si tienes una función prevista."
+      ],
+      "faq": [
+        {
+          "question": "¿Queda al lado de la taquilla del teleférico?",
+          "answer": "El parque está en la parte baja de la avenida Principal. La taquilla está más arriba, al final de la subida."
+        },
+        {
+          "question": "¿La entrada al parque incluye el Teatro Tilingo?",
+          "answer": "Son dos planes distintos. Revisa la programación del teatro si piensas asistir a un espectáculo."
+        }
+      ]
+    },
+    "en": {
+      "about": "Designed by Luis Jiménez Damas in the early 1960s, the park occupies the junction of two avenues. Its theatre and library belong to a neighbourhood design combining recreation and culture.",
+      "advice": "If you are visiting before taking the cable car, finish at Andrés Bello and plan the remaining uphill transfer from there.",
+      "observation": "See how trees and the path layout separate the interior from the streets. From the corner you can read how the park fits into the neighbourhood.",
+      "route": [
+        "Find the park where Andrés Bello meets Avenida Principal de Maripérez.",
+        "Use an open entrance and follow the path linking the neighbourhood facilities.",
+        "Return to the junction or find the theatre entrance if you have a performance planned."
+      ],
+      "faq": [
+        {
+          "question": "Is the park beside the cable-car ticket hall?",
+          "answer": "The park is lower down on Avenida Principal. The ticket hall is farther uphill at the end of the climb."
+        },
+        {
+          "question": "Does access to the park include Teatro Tilingo?",
+          "answer": "They are separate visits. Check the theatre programme if you intend to attend a performance."
+        }
+      ]
+    },
+    "zh": {
+      "about": "这座公园由路易斯·希梅内斯·达马斯在 1960 年代初设计，位于两条大道交会处。剧场和图书馆与公园同处一个社区空间，方便街坊同时使用文娱设施和户外场地。",
+      "advice": "若打算接着搭缆车，可以回到安德烈斯·贝略大道路口，再安排剩余的上坡接驳。",
+      "observation": "看看树木和步道如何把园内空间与周围大道分隔开。从街角往里看，更容易理解公园在社区中的位置。",
+      "route": [
+        "在安德烈斯·贝略大道与马里佩雷斯主大道的交叉口找公园。",
+        "从开放入口进去，沿步道看沿线社区设施。",
+        "回到路口，若安排看戏则找剧场入口。"
+      ],
+      "faq": [
+        {
+          "question": "公园就在缆车售票处旁边吗？",
+          "answer": "公园位于主大道下段，缆车售票处还要继续上坡，到大道尽头。"
+        },
+        {
+          "question": "进公园就可以进蒂林戈剧场吗？",
+          "answer": "公园和剧场可分开安排。有看演出的计划时，先查看剧场节目。"
+        }
+      ]
+    }
+  },
+  "sinagoga-tiferet-israel": {
+    "es": {
+      "about": "La comunidad levantó el edificio actual después de perder su sede de El Conde durante la apertura de la avenida Bolívar. La fachada combina concreto visto y una pantalla perforada, recursos de la modernidad caraqueña de mediados del siglo XX.",
+      "advice": "Para una vuelta por Maripérez, organiza esta parada como vista exterior y continúa por el barrio. Si tu interés es el interior, llama primero a la Asociación Israelita de Venezuela.",
+      "observation": "Desde la acera, compara las sombras en los huecos con los paños sólidos de concreto. Con luz oblicua se distingue mejor el relieve de la pantalla.",
+      "route": [
+        "Ubica la sinagoga en el sector Puente Canoa.",
+        "Sigue por la acera pública hasta ver la pantalla de bloques sin ocupar la entrada.",
+        "Continúa hacia el punto de recogida o la siguiente parada en Maripérez."
+      ],
+      "faq": [
+        {
+          "question": "¿Es el mismo recinto que el de Los Palos Grandes?",
+          "answer": "Son sedes distintas. Para esta visita usa Gran Sinagoga Tiféret Israel de Maripérez y Puente Canoa en el mapa."
+        },
+        {
+          "question": "¿Puedo llegar y hacer una visita guiada?",
+          "answer": "La parada propuesta se hace por fuera. Consulta a la Asociación Israelita de Venezuela para acordar cualquier visita interior."
+        }
+      ]
+    },
+    "en": {
+      "about": "The community built its present premises after losing its El Conde location during the development of Avenida Bolívar. Exposed concrete and a perforated screen give the frontage its mid-century Caracas character.",
+      "advice": "On a Maripérez walk, plan this as an exterior stop and continue through the neighbourhood. If you are interested in the interior, first contact the Asociación Israelita de Venezuela.",
+      "observation": "From the sidewalk, compare the shadows in the openings with the solid concrete surfaces. Side light makes the depth of the screen easier to see.",
+      "route": [
+        "Locate the synagogue in the Puente Canoa area.",
+        "Follow the public sidewalk until you can see the openwork screen without occupying the entrance.",
+        "Continue to your pickup point or the next Maripérez stop."
+      ],
+      "faq": [
+        {
+          "question": "Is this the venue in Los Palos Grandes?",
+          "answer": "They are separate venues. Use Great Tiféret Israel Synagogue in Maripérez and Puente Canoa on the map for this stop."
+        },
+        {
+          "question": "Can I turn up for a guided tour?",
+          "answer": "The proposed stop is outside. Contact the Asociación Israelita de Venezuela to arrange any indoor visit."
+        }
+      ]
+    },
+    "zh": {
+      "about": "修筑玻利瓦尔大道使会众搬离埃尔孔德区旧址，后来在这里建设现有馆舍。清水混凝土和镂空屏墙的搭配，体现二十世纪中叶加拉加斯现代建筑做法。",
+      "advice": "将这处景点作为马里佩雷斯步行路线的外观停留点。如果想了解室内，先与委内瑞拉以色列人协会联系。",
+      "observation": "在人行道上比较镂空孔洞里的阴影与整块混凝土墙面。斜侧光下，屏墙的厚度更容易看清。",
+      "route": [
+        "在卡诺阿桥一带定位会堂。",
+        "沿公共人行道走到能看到镂空砌墙的位置，把门口留给进出的人。",
+        "继续前往约车地点或马里佩雷斯的下一站。"
+      ],
+      "faq": [
+        {
+          "question": "这里就是洛斯帕洛斯格兰德斯的会堂吗？",
+          "answer": "两处各有地点。在地图上搜索马里佩雷斯蒂费雷特以色列大犹太会堂，并加上卡诺阿桥地名。"
+        },
+        {
+          "question": "到了可以直接参加导览吗？",
+          "answer": "这一路线是在室外看建筑。若希望参观室内，可先联系委内瑞拉以色列人协会安排。"
+        }
+      ]
+    }
+  },
+  "parque-los-chorros": {
+    "zh": {
+      "about": "河水塑造了这座公园的高低两层。托科梅河从瓦莱拉雷帕诺山坡进入老庄园用地，过去用于引水的水渠遗迹仍留在步道一带，1971 年开放后，这片河谷成了加拉加斯居民的郊游地。",
+      "advice": "把桥和主瀑布排在前半程。走到湿石阶前先认清回到入口的路。",
+      "observation": "从桥上看河床如何逐级下落，再看石阶和水渠残迹怎样顺坡布置。",
+      "route": [
+        "进门先看开放区域图，记住门口的返程接送点。",
+        "沿铺砌步道走向开放的跨河桥，从桥上看两岸。",
+        "到开放的瀑布观赏区停留，顺原路上坡回来。"
+      ],
+      "faq": [
+        {
+          "question": "带孩子来只走哪一段？",
+          "answer": "从入口走到第一处开放的桥和观水点，保留足够的体力爬回入口。"
+        },
+        {
+          "question": "能把这里当缆车站的山脚入口吗？",
+          "answer": "两处各有入口。公园在洛斯乔罗斯街区，乘缆车则前往马里佩雷斯。"
+        }
+      ]
+    },
+    "en": {
+      "about": "The Tocome River cuts through the former estate on the foothills of Waraira Repano. Traces of the old water channels survive beside the paths, and the steep grounds became a public recreation park in 1971.",
+      "advice": "Put the bridge and main cascade first. Before descending wet steps, find the route that takes you back to the gate.",
+      "observation": "Watch how the stream drops over successive levels, then look at how the paths and old channels follow the grade.",
+      "route": [
+        "Read the access map at the gate and note where your return ride can collect you.",
+        "Follow the paved path to an open bridge and look up and down the river.",
+        "Pause in the open waterfall viewing area and retrace the path uphill."
+      ],
+      "faq": [
+        {
+          "question": "Which section should I choose with children?",
+          "answer": "Walk to the first open bridge or viewing spot and save enough energy for the climb back."
+        },
+        {
+          "question": "Is this the lower cable-car entrance?",
+          "answer": "They have separate entrances. The park is in Los Chorros and the cable car starts in Maripérez."
+        }
+      ]
+    },
+    "es": {
+      "about": "El río Tocome atraviesa los terrenos de la antigua hacienda al pie del Waraira Repano. Junto a las caminerías sobreviven restos de canales y el terreno en pendiente abrió al público como parque de recreación en 1971.",
+      "advice": "Prioriza el puente y la cascada principal. Antes de bajar por escalones húmedos, localiza el regreso a la entrada.",
+      "observation": "Mira cómo se escalona el cauce y cómo las caminerías y antiguos canales acompañan la pendiente.",
+      "route": [
+        "Consulta el plano de acceso y fija el punto de recogida junto a la entrada.",
+        "Sigue el camino empedrado hasta un puente abierto y mira el río en ambas direcciones.",
+        "Detente en el mirador abierto de la cascada y regresa cuesta arriba por el mismo camino."
+      ],
+      "faq": [
+        {
+          "question": "¿Qué tramo conviene con niños?",
+          "answer": "Elige el primer puente o punto de observación abierto y guarda energía para la subida de regreso."
+        },
+        {
+          "question": "¿Esta es la entrada inferior del teleférico?",
+          "answer": "Cada sitio tiene su acceso. El parque queda en Los Chorros y el teleférico sale de Maripérez."
+        }
+      ]
+    }
+  },
+  "hacienda-la-trinidad": {
+    "zh": {
+      "about": "这座庄园留存的建筑把三种作物的加工历史摆在眼前。辅助屋曾处理和储存咖啡，制糖屋围绕旧的榨汁装置遗迹而建，干燥房曾用来处理烟叶。",
+      "advice": "先在入口找当期展厅的分布，再沿庭园逐栋逛，减少在不同展间来回折返。",
+      "observation": "从干燥房一排屋檐看重复的建筑单元，再把它们和用途不同的制糖屋作比较。",
+      "route": [
+        "进入后先看庭园与主屋之间的步道，找当天开放的活动。",
+        "到干燥房一侧对照门牌与活动时间，只进当日开放的房间。",
+        "离开前在庭园回看几类建筑的尺度和间距。"
+      ],
+      "faq": [
+        {
+          "question": "Secaderos 指的是什么？",
+          "answer": "指当年处理烟叶的干燥房。现在到访时按门牌辨认不同的文化空间。"
+        },
+        {
+          "question": "能把工作坊临时插进行程吗？",
+          "answer": "先查活动的预约方式和开始时间。到访当天可按开放展览调整路线。"
+        }
+      ]
+    },
+    "en": {
+      "about": "Three former crops still explain the site plan. The auxiliary house stored and processed coffee, the trapiche house grew up around surviving sugarcane machinery, and the sheds were used for curing tobacco leaves.",
+      "advice": "Check the day's exhibition locations at the gate, then go building by building through the gardens to avoid backtracking.",
+      "observation": "Read the repeating rooflines of the tobacco sheds alongside the different form of the sugar mill house.",
+      "route": [
+        "Start on the path between the garden and the main house and find the day's public activities.",
+        "Read the door signs and opening times along the sheds and enter the rooms currently open.",
+        "Look back from the garden to compare the scale and spacing of the buildings."
+      ],
+      "faq": [
+        {
+          "question": "What are the Secaderos?",
+          "answer": "They are the former curing sheds for tobacco leaves. Their signs now identify the separate cultural spaces."
+        },
+        {
+          "question": "Can I add a workshop at the last minute?",
+          "answer": "Check the booking terms and start time first. On the day, you can organise the rest of the visit around open exhibitions."
+        }
+      ]
+    },
+    "es": {
+      "about": "Tres cultivos explican lo que queda de la hacienda. En la Casa Auxiliar se almacenaba y procesaba café, la Casa del Trapiche se levantó alrededor de restos de maquinaria cañera y los secaderos servían para curar tabaco.",
+      "advice": "Consulta primero la ubicación de las exposiciones del día y recorre el jardín de edificio en edificio.",
+      "observation": "Compara los aleros repetidos de los secaderos con la forma distinta de la Casa del Trapiche.",
+      "route": [
+        "Empieza por la caminería entre el jardín y la casa principal para ubicar las actividades del día.",
+        "Lee los carteles y horarios de los secaderos y entra en las salas abiertas.",
+        "Antes de salir, mira desde el jardín la escala y distancia entre edificios."
+      ],
+      "faq": [
+        {
+          "question": "¿Qué son los secaderos?",
+          "answer": "Son las antiguas construcciones donde se curaban las hojas de tabaco. Sus carteles ahora identifican distintos espacios culturales."
+        },
+        {
+          "question": "¿Puedo añadir un taller a última hora?",
+          "answer": "Consulta primero la inscripción y la hora de inicio. El resto del paseo se puede ajustar a las exposiciones abiertas."
+        }
+      ]
+    }
+  },
+  "centro-de-arte-la-estancia": {
+    "zh": {
+      "about": "拉埃斯坦西亚的旧宅与庭园形成连续的步行空间。这里可以从近处观察一层庄园建筑怎样面向花园，也可以从街道一侧看到拉弗洛雷斯塔现代城区怎样围住旧宅。",
+      "advice": "如果当天以看展为主，先过花园到庄园房屋找活动入口，出来再停喷泉。",
+      "observation": "站到花园小径转折处，沿轴线看树木、庭园与低屋檐之间的层次。",
+      "route": [
+        "从圣安娜大道找艺术中心大门。",
+        "沿庭园开放小径走到喷泉旁，回看正面的屋檐。",
+        "查看庄园房屋的当期节目，参加活动或循原路出园。"
+      ],
+      "faq": [
+        {
+          "question": "有活动时能直接按花园路线走吗？",
+          "answer": "先看门口当天指引，按开放路线走。有专场活动时，参观动线会围绕该活动调整。"
+        },
+        {
+          "question": "如何把这里排进阿尔塔米拉半日？",
+          "answer": "将本中心的活动时段定下来，然后从 Altamira 站串联艺术中心与广场。"
+        }
+      ]
+    },
+    "en": {
+      "about": "The former estate house and its gardens make one continuous walk. Look close to see the low house opening towards its grounds, then step back to the street side to see how modern La Floresta surrounds the old compound.",
+      "advice": "If an exhibition is your main reason for coming, find the house entrance first and save the fountain for the walk back.",
+      "observation": "From a bend in the garden path, look along the axis through the trees towards the low roofline.",
+      "route": [
+        "Find the centre gate on Avenida Santa Ana.",
+        "Follow the open garden path towards the fountain and look back at the house.",
+        "Check the programme at the house, then join an activity or return along the same path."
+      ],
+      "faq": [
+        {
+          "question": "Does the garden route stay the same during events?",
+          "answer": "Check the entrance notice and use the open route. Event layouts can change the way visitors move through the site."
+        },
+        {
+          "question": "How can I fit it into a half day in Altamira?",
+          "answer": "Anchor the outing around the centre's programme, then use Altamira station for the square and the centre."
+        }
+      ]
+    },
+    "es": {
+      "about": "La casona de La Estancia y su jardín forman un recorrido continuo. Acércate para ver cómo la casa baja se abre al jardín y retrocede hasta el lado de la calle para ver cómo la rodea la Floresta actual.",
+      "advice": "Si vienes por una exposición, localiza primero el acceso de la casona y deja la fuente para el regreso.",
+      "observation": "En un giro de la caminería, mira por el eje de los árboles hacia el alero bajo de la casona.",
+      "route": [
+        "Localiza la entrada sobre la avenida Santa Ana.",
+        "Sigue la caminería abierta hacia la fuente y mira atrás hacia la casona.",
+        "Consulta el programa en la casa y entra al acto o regresa por el mismo camino."
+      ],
+      "faq": [
+        {
+          "question": "¿El jardín se recorre igual durante un evento?",
+          "answer": "Mira el aviso de la entrada y usa el recorrido abierto. Un acto especial puede cambiar la circulación."
+        },
+        {
+          "question": "¿Cómo la combino con Altamira en medio día?",
+          "answer": "Fija primero la hora de la actividad y usa la estación Altamira para enlazar el centro de arte con la plaza."
+        }
+      ]
+    }
+  },
+  "plaza-los-palos-grandes": {
+    "zh": {
+      "about": "2010 年投入使用的广场将硬质铺地、台阶和图书馆纳入一块社区开放用地。居民曾参与讨论场地的使用方式，从街巷走到阅读空间的路径就是这次设计留下的日常体验。",
+      "advice": "如果想安静坐一会，从远离路口的平台找面向内侧的停留点。",
+      "observation": "看台阶、栏杆和图书馆立面怎样一起处理街道与广场的高差。",
+      "route": [
+        "在三号大道与二号横街路口找到广场。",
+        "从临街边缘观察层级，再走向公共平台。",
+        "沿图书馆外侧步行回街道，若要入馆则先看入口公告。"
+      ],
+      "faq": [
+        {
+          "question": "冒雨时能直接把计划改成进馆吗？",
+          "answer": "先查图书馆当日开放，有开放场次就从广场沿通道到入口。"
+        },
+        {
+          "question": "带推车从哪边看布局？",
+          "answer": "先走平台与街道一侧的通道，再按现场无障碍标识选择进入中央的路线。"
+        }
+      ]
+    },
+    "en": {
+      "about": "Opened in 2010, the square brings paved terraces, steps and a library onto one neighbourhood site. Residents helped discuss rules for its use, and the way from a residential street to a reading room is part of the design's everyday purpose.",
+      "advice": "For a quiet pause, look for a spot facing inward on a terrace away from the intersection.",
+      "observation": "Notice how the stairs, rails and library frontage work together to bridge the change in level from the street.",
+      "route": [
+        "Find the square at 3rd Avenue and 2nd Cross Street.",
+        "Look at the levels from the pavement before moving to a public terrace.",
+        "Follow the library frontage back to the street, checking the entrance notice if you want to go inside."
+      ],
+      "faq": [
+        {
+          "question": "Can I switch to a library visit if it rains?",
+          "answer": "Check whether it is open that day, then follow the route from the square to the library entrance."
+        },
+        {
+          "question": "Which approach works with a stroller?",
+          "answer": "Start along the street-side route to the terrace and follow the marked step-free access towards the centre."
+        }
+      ]
+    },
+    "es": {
+      "about": "La plaza abierta en 2010 reúne superficies pavimentadas, desniveles y biblioteca en una manzana vecinal. Los vecinos participaron en discutir cómo usar el lugar, y el paso de una calle residencial a un espacio de lectura forma parte del diseño diario.",
+      "advice": "Para una pausa tranquila, busca una terraza orientada hacia el interior, lejos del cruce.",
+      "observation": "Observa cómo gradas, barandas y fachada de la biblioteca resuelven el desnivel desde la calle.",
+      "route": [
+        "Localiza la plaza en el cruce de la 3.ª Avenida y la 2.ª Transversal.",
+        "Mira los desniveles desde la acera y sube hasta una terraza pública.",
+        "Bordea la biblioteca para volver a la calle, o consulta el aviso si vas a entrar."
+      ],
+      "faq": [
+        {
+          "question": "¿Puedo cambiar el paseo por una visita a la biblioteca si llueve?",
+          "answer": "Mira primero si abre ese día y sigue el recorrido desde la plaza hasta su puerta."
+        },
+        {
+          "question": "¿Por dónde empiezo con un coche de bebé?",
+          "answer": "Toma el recorrido junto a la calle hacia la terraza y sigue las señales del acceso sin escalones."
+        }
+      ]
+    }
+  },
+  "iglesia-san-jose-chacao": {
+    "zh": {
+      "about": "圣若瑟堂区在 1769 年设立。今天这座教堂与玻利瓦尔广场仍保持紧密的街区关系：中间的主入口面对人群聚集的广场，钟楼偏在一侧，提供了很容易辨认的轮廓。",
+      "advice": "把室内参观留给礼仪之外的时间，教堂关门时仍可从广场一侧细看正面。",
+      "observation": "从远处先看钟楼与主入口的比例，走近才看三个门洞所形成的横向节奏。",
+      "route": [
+        "在广场对面找一个可看清整座教堂的点。",
+        "沿公共人行道走到正面，再向钟楼一侧移动。",
+        "教堂开放参观时，从中殿入口向主祭坛看，把通道留给礼拜的人。"
+      ],
+      "faq": [
+        {
+          "question": "到访时只开侧门怎么办？",
+          "answer": "根据堂区现场指引使用开放入口。若正举行仪式，把外观作为这一站的重点。"
+        },
+        {
+          "question": "哪边能看清钟楼？",
+          "answer": "从广场斜向教堂站位，后退到公共步道上便可把钟楼与主门同时纳入视野。"
+        }
+      ]
+    },
+    "en": {
+      "about": "The parish of San José dates to 1769. The present church still faces the gathering space of Plaza Bolívar, with its main door at the centre and the bell tower set to one side as a recognisable marker.",
+      "advice": "Save an indoor visit for outside service times. If the doors are shut, take in the front from the square.",
+      "observation": "Read the tower against the main entrance from a distance, then move closer to see the rhythm of the three doorways.",
+      "route": [
+        "Find a position across the square where the whole church is visible.",
+        "Follow the public pavement to the front, then move towards the bell-tower side.",
+        "If the nave is open for visits, look towards the main altar and keep the aisle clear."
+      ],
+      "faq": [
+        {
+          "question": "What if a side door is the only one open?",
+          "answer": "Use whichever entrance the parish marks for visitors. If a service is under way, make the outside your main stop."
+        },
+        {
+          "question": "Where is the best place to see the bell tower?",
+          "answer": "Stand on the public path diagonally across the square to see the tower and central door together."
+        }
+      ]
+    },
+    "es": {
+      "about": "La parroquia de San José data de 1769. El templo actual sigue mirando hacia el espacio de encuentro de la plaza Bolívar, con un portón central y el campanario a un lado como referencia reconocible.",
+      "advice": "Reserva el interior para fuera del culto. Si los portones están cerrados, dedica el tiempo a mirar la fachada desde la plaza.",
+      "observation": "Desde lejos compara el campanario con la entrada principal y, al acercarte, mira el ritmo de los tres vanos.",
+      "route": [
+        "Busca al otro lado de la plaza un punto desde donde se vea el templo entero.",
+        "Sigue la acera pública hasta el frente y desplázate luego hacia el campanario.",
+        "Si la nave está abierta a visitas, mira hacia el altar mayor y mantén libre el pasillo."
+      ],
+      "faq": [
+        {
+          "question": "¿Qué hago si solo está abierta una puerta lateral?",
+          "answer": "Usa el acceso indicado por la parroquia. Si hay ceremonia, deja el exterior como parada principal."
+        },
+        {
+          "question": "¿Desde qué lado se aprecia mejor el campanario?",
+          "answer": "Desde la acera pública en diagonal al otro lado de la plaza entran juntos la torre y el portón."
+        }
+      ]
+    }
+  },
+  "plaza-bolivar-chacao": {
+    "zh": {
+      "about": "旧查考建镇后，广场与圣若瑟堂一直相邻。历史上的广场中央曾有男孩抱鱼的喷泉，后来的改造也更换过纪念像的基座。沿边走一圈，能看清教堂与几条老街依然在这里交汇。",
+      "advice": "优先从一角穿到另一角，再转去看教堂，避开在中心折返。",
+      "observation": "隔着树荫看街道通向纪念像的视线，再从另一侧看教堂在广场中的位置。",
+      "route": [
+        "从老街一角进入，沿树荫里的路径走向纪念像。",
+        "绕到教堂一边，看相邻人行道如何接进广场。",
+        "从另一条街走出广场，体会老街的走向。"
+      ],
+      "faq": [
+        {
+          "question": "地图上该搜哪个名称？",
+          "answer": "搜 Plaza Bolívar de Chacao，落点应在圣若瑟堂旁的查考老城区。"
+        },
+        {
+          "question": "附近适合连看什么？",
+          "answer": "先看广场公共空间，再走到相邻的圣若瑟堂正面。室内参观依堂区开放安排。"
+        }
+      ]
+    },
+    "en": {
+      "about": "The square and San José church have shared a block since the early years of Chacao. A fountain once showed a boy holding a fish, and later alterations changed the monuments and bases. Walk the edge to see how the church and old streets still meet here.",
+      "advice": "Cross from one corner to the other before approaching the church. It makes a short visit easier to follow without doubling back.",
+      "observation": "Look through the trees at how the streets lead towards the statue, then check the church's position from the far edge.",
+      "route": [
+        "Enter from an old street corner and follow the shaded route towards the monument.",
+        "Go around to the church edge and see where the surrounding pavements join the square.",
+        "Leave by a different street to see how the old roads fit together."
+      ],
+      "faq": [
+        {
+          "question": "What name should I type in the map?",
+          "answer": "Search for Plaza Bolívar de Chacao. The marker belongs beside San José church in the historic centre of Chacao."
+        },
+        {
+          "question": "Which nearby stop works with the square?",
+          "answer": "Walk the public square, then see the front of San José church. Indoor visits follow the parish timetable."
+        }
+      ]
+    },
+    "es": {
+      "about": "La plaza y la iglesia comparten una manzana desde los primeros años de Chacao. En el centro hubo una fuente con un niño y un pez, y reformas posteriores cambiaron monumentos y pedestales. Camina por el borde para entender cómo se juntan allí la iglesia y las calles antiguas.",
+      "advice": "Cruza de una esquina a otra antes de acercarte a la iglesia. Así el recorrido corto queda completo sin repetir el camino.",
+      "observation": "Entre los árboles, mira hacia el monumento por el eje de una calle y después fíjate en la posición de la iglesia desde el borde opuesto.",
+      "route": [
+        "Entra desde una esquina del casco y sigue el paso con sombra hacia el monumento.",
+        "Rodea al lado del templo y observa cómo empalman las aceras con la plaza.",
+        "Sal por una calle distinta para reconocer el trazado del casco."
+      ],
+      "faq": [
+        {
+          "question": "¿Qué nombre busco en el mapa?",
+          "answer": "Busca Plaza Bolívar de Chacao. El punto debe quedar junto a la iglesia San José del casco central."
+        },
+        {
+          "question": "¿Qué parada cercana combina bien?",
+          "answer": "Recorre la plaza y acércate después a la fachada de San José. La visita interior sigue el horario parroquial."
+        }
+      ]
+    }
+  },
+  "museo-del-transporte-caracas": {
+    "zh": {
+      "about": "博物馆保存了旧式铁路、汽车和航空展品。铁路区的车站场景让人看清站台与车厢的关系，老加拉加斯的模型又把这些出行工具放回城市街道。",
+      "advice": "带孩子的话先看实物尺度更醒目的机车，再把较需要阅读的模型留到后半程。",
+      "observation": "站在开放站台上，从机车头沿铁轨向后看车厢，比较模型中的城市与实物尺度。",
+      "route": [
+        "从圣塞西利亚一侧的独立馆门入场，先看开放展区。",
+        "到铁路区沿允许通行的站台看机车和车厢。",
+        "按场内安排加看汽车、航空或城景模型，再回同一馆门。"
+      ],
+      "faq": [
+        {
+          "question": "怎样把博物馆和东部公园排在一天？",
+          "answer": "先确认博物馆当天时段并把它放在第一站，再从单独开放的公园门入园。"
+        },
+        {
+          "question": "展馆什么内容适合孩子先看？",
+          "answer": "先用机车和车厢辨认车轮、车头和站台，再用模型找这些交通设施在城里的位置。"
+        }
+      ]
+    },
+    "en": {
+      "about": "The museum keeps railway, road and aviation exhibits. Its railway station scene shows the relationship between platform and carriage, while models of old Caracas put those modes of travel back into their urban setting.",
+      "advice": "With children, start with the full-size locomotive and save the model displays, which reward slower reading, for later.",
+      "observation": "From the open platform, follow the rails from the locomotive to the carriages, then compare the full-size display with the scale of the city models.",
+      "route": [
+        "Enter through the separate Santa Cecilia museum gate and check which displays are open.",
+        "Use the public platform to look at the locomotive and carriages.",
+        "Go on to the cars, aircraft or city models according to the day's access, then return to the same gate."
+      ],
+      "faq": [
+        {
+          "question": "How can I combine the museum and East Park in one day?",
+          "answer": "Confirm the museum's session and make it your first stop, then go into the park by a separately open entrance."
+        },
+        {
+          "question": "What is the first thing children should see?",
+          "answer": "Use the locomotive and carriage to spot the wheels, engine and platform, then locate those elements on the city models."
+        }
+      ]
+    },
+    "es": {
+      "about": "El museo reúne ferrocarril, carretera y aviación. Una estación recreada permite ver la relación entre andén y vagón, y las maquetas de la Caracas antigua devuelven esos medios de viaje a su contexto urbano.",
+      "advice": "Con niños, empieza por la locomotora a tamaño real y deja para después la lectura más pausada de las maquetas.",
+      "observation": "Desde el andén abierto, sigue la vía desde la locomotora hasta los vagones y compara esas proporciones con las de las maquetas.",
+      "route": [
+        "Entra por la puerta propia del museo en Santa Cecilia y consulta qué exhibiciones están abiertas.",
+        "Desde el andén público, mira la locomotora y los vagones.",
+        "Sigue a la colección de autos, aeronaves o maquetas según la jornada y regresa a la misma puerta."
+      ],
+      "faq": [
+        {
+          "question": "¿Cómo combino el museo con el Parque del Este?",
+          "answer": "Confirma la jornada del museo y visítalo primero. Después entra al parque por uno de sus accesos abiertos."
+        },
+        {
+          "question": "¿Qué conviene empezar a ver con niños?",
+          "answer": "Busca ruedas, locomotora y andén en el ferrocarril y localiza después esos elementos en las maquetas."
+        }
+      ]
+    }
+  },
+  "centro-cultural-el-hatillo": {
+    "zh": {
+      "about": "利桑德罗·法贡德斯于 1890 年兴建这座老宅。房屋原有过道、走廊和庭院，后来成为居民组织课程和活动的场地，把老镇传统民居的进深格局保存下来。",
+      "advice": "如果活动需要报名，把开始时间和入口写在一处，免得在广场绕错门。",
+      "observation": "从广场看街墙、门和低屋檐的水平线，在开放时观察入口过道怎样通向屋内。",
+      "route": [
+        "在广场拉帕斯街一侧认出一层老宅。",
+        "到门口查看当天活动及入场说明。",
+        "有开放活动时按指引进入，离开后从广场另一侧步行去教堂。"
+      ],
+      "faq": [
+        {
+          "question": "活动安排与教堂参观冲突怎么办？",
+          "answer": "优先遵循预约活动的时段，教堂外观与广场可在前后自由串联。"
+        },
+        {
+          "question": "只看外观时还有什么可看？",
+          "answer": "从广场对面比较住宅立面和街区尺度，再沿拉帕斯街看老宅入口的高度。"
+        }
+      ]
+    },
+    "en": {
+      "about": "Lisandro Fagúndez built this house in 1890. Its recessed plan, with entrance passage, corridor and courtyard, gave residents a place for classes and events while retaining the depth of an old town home.",
+      "advice": "If a session takes registration, save its start time and venue entrance together so you can head straight from the square.",
+      "observation": "Read the low roofline and street openings from the square, then follow the line of the entrance passage indoors during an open event.",
+      "route": [
+        "Find the single-storey house on the Calle La Paz side of the square.",
+        "Read the programme and admission notice at the entrance.",
+        "For public activities follow the entrance directions, then cross the square to the church after leaving."
+      ],
+      "faq": [
+        {
+          "question": "What if a session overlaps with a church visit?",
+          "answer": "Keep the time for your booked session. The square and exterior of the church can fit either side of it."
+        },
+        {
+          "question": "What should I look at if I stay outside?",
+          "answer": "Compare the house proportions with the rest of the square, then come closer along La Paz to look at the entrance height."
+        }
+      ]
+    },
+    "es": {
+      "about": "Lisandro Fagúndez levantó la casa en 1890. Su trazado con zaguán, corredor y patio dio cabida a cursos y encuentros vecinales sin perder la profundidad de una vivienda del casco.",
+      "advice": "Si el acto requiere inscripción, guarda juntos la hora de inicio y el acceso para llegar directamente desde la plaza.",
+      "observation": "Desde la plaza mira la horizontal de los aleros y los vanos. En una actividad abierta, sigue la perspectiva del zaguán hacia el interior.",
+      "route": [
+        "Reconoce la casa de un piso en el lado de la calle La Paz.",
+        "Lee el programa y las indicaciones de ingreso en la puerta.",
+        "En una actividad pública, sigue el acceso indicado y, al salir, cruza la plaza hacia la iglesia."
+      ],
+      "faq": [
+        {
+          "question": "¿Qué hago si coincide una actividad con el horario de iglesia?",
+          "answer": "Respeta la hora de tu actividad reservada. Acomoda la plaza y el exterior del templo antes o después."
+        },
+        {
+          "question": "¿Qué puedo mirar desde fuera?",
+          "answer": "Compara la proporción de la fachada con el resto de la plaza y acércate luego por La Paz para mirar la altura del vano."
+        }
+      ]
+    }
+  },
+  "iglesia-santa-rosalia-el-hatillo": {
+    "zh": {
+      "about": "广场旁这座教堂的形态与老镇街道连成一体。格拉西亚诺·加斯帕里尼主持的修复在 1968 年完成，今天仍可从正面和侧面同时观察教堂如何落在街角。",
+      "advice": "先看堂区公告，再走到广场对面留足观看距离。",
+      "observation": "对照正面的三角山墙与侧面较长的墙体，转过街角就能看清建筑进深。",
+      "route": [
+        "从玻利瓦尔广场有公共步道的一边看教堂全貌。",
+        "顺人行道走到入口，按堂区安排决定室内或外观游线。",
+        "沿圣罗萨莉娅街看侧面，再返回广场。"
+      ],
+      "faq": [
+        {
+          "question": "礼仪进行时怎么安排这一站？",
+          "answer": "在广场和街边看外观，等堂区开放参观再进入室内。"
+        },
+        {
+          "question": "可与哪座同名教堂区分？",
+          "answer": "地图请同时输入 Santa Rosalía de Palermo 与 El Hatillo，找玻利瓦尔广场旁的教堂。"
+        }
+      ]
+    },
+    "en": {
+      "about": "The church sits directly against the streets of the old town. A restoration led by Graziano Gasparini finished in 1968, and today the two street approaches let you read both its front and its depth on the corner.",
+      "advice": "Check the parish notice, then move across the square to give yourself enough distance to look at the whole front.",
+      "observation": "Compare the triangular front gable with the longer side wall by rounding the street corner.",
+      "route": [
+        "From a public path at Plaza Bolívar, take in the whole church.",
+        "Walk to the entrance and choose indoors or outdoors according to the parish notice.",
+        "Follow the side wall along Calle Santa Rosalía, then return to the square."
+      ],
+      "faq": [
+        {
+          "question": "What should I do if a service is taking place?",
+          "answer": "Stay with the outside views from the square and street and return indoors during parish visiting hours."
+        },
+        {
+          "question": "Which map result is the right church?",
+          "answer": "Search for Santa Rosalía de Palermo with El Hatillo and select the church beside Plaza Bolívar."
+        }
+      ]
+    },
+    "es": {
+      "about": "La iglesia se asienta directamente sobre las calles del casco. La restauración dirigida por Graziano Gasparini concluyó en 1968; desde las dos calles aún se aprecia su fachada y la profundidad que ocupa en la esquina.",
+      "advice": "Consulta el aviso parroquial antes de pasar al otro lado de la plaza para mirar la fachada con distancia suficiente.",
+      "observation": "Compara el remate triangular del frente con el muro largo del costado al doblar la esquina.",
+      "route": [
+        "Desde un paso público de la plaza Bolívar, mira el templo completo.",
+        "Acércate a la puerta y decide entre el interior y el exterior siguiendo el aviso parroquial.",
+        "Sigue el costado por Santa Rosalía y vuelve a la plaza."
+      ],
+      "faq": [
+        {
+          "question": "¿Cómo hago la parada si hay una ceremonia?",
+          "answer": "Mira el exterior desde la plaza y la calle y reserva el interior para el horario de visita parroquial."
+        },
+        {
+          "question": "¿Cómo distingo este templo al buscarlo?",
+          "answer": "Incluye Santa Rosalía de Palermo y El Hatillo y elige la iglesia junto a la plaza Bolívar."
+        }
+      ]
+    }
+  },
+  "plaza-bolivar-el-hatillo": {
+    "zh": {
+      "about": "广场最早使用的是老镇公共集会空间的名称，1952 年改用玻利瓦尔之名。2003 年安放的站像立于铺石步道汇合处，四周高低街口仍能让人看清旧镇形成时的用地关系。",
+      "advice": "从较平缓的边缘开始走，再挑一条合适的铺石步道到中心，推车或行动较慢时尤其方便。",
+      "observation": "从高边看步道怎样汇到站像，再走到低边比较老街的高差。",
+      "route": [
+        "从拉帕斯街入口进入，沿树下外围先辨方向。",
+        "走公用步道到广场中央看玻利瓦尔站像。",
+        "从另一侧街边离开，按时间连看文化中心或教堂。"
+      ],
+      "faq": [
+        {
+          "question": "广场上看到的是骑马像吗？",
+          "answer": "这里的玻利瓦尔是站像。沿步道走到中央可以看清像的姿势和基座。"
+        },
+        {
+          "question": "若想减少爬坡，从哪开始？",
+          "answer": "先沿外围看不同街口和铺路高度，挑坡度合适的一侧进入，也可在外围完成参观。"
+        }
+      ]
+    },
+    "en": {
+      "about": "The square took Bolívar's name in 1952 after a series of earlier names for the town's gathering space. The standing statue installed in 2003 sits where paths converge, surrounded by streets at different levels that reveal the terrain of the old town.",
+      "advice": "Begin along the gentler edge, then choose a paved approach to the centre. This helps with a stroller or a slower walker.",
+      "observation": "From the upper edge, see how the paths meet at the statue and compare the street levels from below.",
+      "route": [
+        "Enter from Calle La Paz and get your bearings under the trees at the outer edge.",
+        "Follow a public path into the centre to see the statue of Bolívar.",
+        "Leave by the opposite edge and continue to the cultural centre or church as time allows."
+      ],
+      "faq": [
+        {
+          "question": "Is the statue of Bolívar on horseback?",
+          "answer": "This one shows Bolívar standing. Walk to the centre to see the posture and the base clearly."
+        },
+        {
+          "question": "Where do I start if I want to avoid the steeper part?",
+          "answer": "Compare the street entrances along the edge and choose a gentler approach, or stay on the perimeter."
+        }
+      ]
+    },
+    "es": {
+      "about": "La plaza adoptó el nombre de Bolívar en 1952 después de varios nombres como espacio de reunión del pueblo. La estatua pedestre de 2003 queda en la unión de las veredas, rodeada de calles a distintas alturas que muestran el terreno del casco.",
+      "advice": "Empieza por el borde más suave y elige después una vereda adoquinada al centro. Facilita el paseo con coche de bebé o a un ritmo más pausado.",
+      "observation": "Desde el lado alto mira cómo convergen las veredas en la figura y compara las cotas desde abajo.",
+      "route": [
+        "Entra por La Paz y oriéntate bajo los árboles del perímetro.",
+        "Sigue una vereda pública hacia la estatua de Bolívar en el centro.",
+        "Sal por el borde opuesto y sigue al centro cultural o a la iglesia según el tiempo."
+      ],
+      "faq": [
+        {
+          "question": "¿La estatua de Bolívar es ecuestre?",
+          "answer": "Aquí la figura está de pie. Desde el centro se aprecian su postura y la base."
+        },
+        {
+          "question": "¿Por dónde empiezo si quiero evitar la parte más pendiente?",
+          "answer": "Compara los accesos desde el perímetro y elige la entrada más cómoda, o haz toda la visita por el borde."
+        }
+      ]
+    }
+  },
+  "plaza-alfredo-sadel": {
+    "zh": {
+      "about": "广场纪念委内瑞拉歌唱家、作曲家阿尔弗雷多·萨德尔。开阔的铺地留出了书展摊位、舞台和赛事转播的布置空间，让这处巴鲁塔公共场地能在平日通行与节日活动之间切换。",
+      "advice": "有活动就先确定出入口与散场接送点，白天散步可沿街边走完整一圈。",
+      "observation": "从两端对照广场的净空如何把视线从主大道引入，也能看出搭台时哪些边缘仍通行。",
+      "route": [
+        "从拉斯梅塞德斯主大道一侧看完整铺地。",
+        "循开放步道到中央，按活动围栏选择通行方向。",
+        "向对面公共步道走出广场，沿街返回接送点。"
+      ],
+      "faq": [
+        {
+          "question": "碰到摊位或舞台搭建还能看广场吗？",
+          "answer": "按现场指引沿开放的外围步道绕行。想看整片铺地，可改在活动搭建以外的白天来。"
+        },
+        {
+          "question": "想参加市集去哪里查时间？",
+          "answer": "查看巴鲁塔市或主办方的活动公告，以当日列出的入场位置与时段为准。"
+        }
+      ]
+    },
+    "en": {
+      "about": "The square commemorates Venezuelan singer and composer Alfredo Sadel. A broad paved stage for urban life gives Baruta room for book fairs, concerts and public screenings, with the square shifting between ordinary foot traffic and programmed events.",
+      "advice": "For an event, agree on a meeting point away from the busiest exit. For an ordinary walk, follow the street edges around the full space.",
+      "observation": "Compare the two ends and see how the open ground draws a sightline from the avenue. During setup, look for the edges that remain open.",
+      "route": [
+        "Look across the whole paving from Avenida Principal de Las Mercedes.",
+        "Use an open path to the centre and follow any event barriers to route around activity.",
+        "Walk out to the opposite public pavement and return by the street to your pickup point."
+      ],
+      "faq": [
+        {
+          "question": "Can I still see the square while an event is being set up?",
+          "answer": "Follow any open routes around the perimeter. To see the whole paving, come by during daylight when setup is out of the way."
+        },
+        {
+          "question": "Where should I check market times?",
+          "answer": "Use the programme from Baruta or the event organiser and follow the displayed event hours and entrance."
+        }
+      ]
+    },
+    "es": {
+      "about": "La plaza recuerda al cantante y compositor venezolano Alfredo Sadel. La explanada da cabida a ferias de libros, conciertos y proyecciones, y cambia con facilidad del uso peatonal diario al de espacio para actos de Baruta.",
+      "advice": "En eventos acuerda un punto de encuentro lejos de la salida más concurrida. En un día normal, recorre todo el perímetro a pie.",
+      "observation": "Compara ambos extremos para ver cómo la explanada abre una línea de visión desde la avenida y qué bordes siguen libres en un montaje.",
+      "route": [
+        "Mira todo el pavimento desde la avenida principal de Las Mercedes.",
+        "Usa un paso abierto hasta el centro y respeta las vallas de la actividad.",
+        "Sal por la acera pública opuesta y vuelve por la calle a tu punto de recogida."
+      ],
+      "faq": [
+        {
+          "question": "¿Puedo ver la plaza si hay puestos o tarima en montaje?",
+          "answer": "Sigue los pasos abiertos del perímetro. Para ver toda la explanada, elige una hora diurna fuera del montaje."
+        },
+        {
+          "question": "¿Dónde consulto el horario de un mercado?",
+          "answer": "Usa la cartelera de Baruta o del organizador y sigue el horario y acceso de la jornada."
+        }
+      ]
+    }
+  }
+}

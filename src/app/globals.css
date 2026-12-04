@@ -1060,3 +1060,14 @@ body {
 .place-guide details {padding:.8rem 0}
 .place-guide figure img {max-width:100%;height:auto;max-height:26rem}
 .nearby-index li {padding:.5rem}
+.nearby-group + .nearby-group {margin-top:2rem}
+.nearby-group h3 {font:600 1.45rem var(--font-display);margin-bottom:.75rem}
+.place-guide ol li + li {margin-top:.7rem}
+.guide-about p + p {margin-top:.75rem}
+.guide-about {color:var(--color-deep)}
+.guide-about > .guide-management {
+  padding:1rem 1.25rem;
+  background:#fff;
+  border-radius:2px;
+  box-shadow:0 2px 12px rgba(0,0,0,.04);
+}

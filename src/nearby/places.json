@@ -1825,7 +1825,9 @@
         "directions": "乘地铁 1 号线在 Capitolio 下车，走到玻利瓦尔广场的主教座堂一侧，在 Esquina de la Torre 转角旁找博物馆标识。"
       }
     },
-    "related": "caracas-cathedral"
+    "related": "caracas-cathedral",
+    "zone": "oldTown",
+    "operatorUrl": "https://iamvenezuela.org/2015/09/museo-sacro-antiguo-cementerio-de-la-catedral/"
   },
   {
     "slug": "casa-amarilla-caracas",
@@ -1886,7 +1888,8 @@
         "directions": "地铁 1 号线 Capitolio 站出站后走到玻利瓦尔广场西北角 Esquina de Principal。"
       }
     },
-    "related": "plaza-bolivar-caracas"
+    "related": "plaza-bolivar-caracas",
+    "zone": "oldTown"
   },
   {
     "slug": "basilica-santa-teresa",
@@ -1947,7 +1950,8 @@
         "directions": "地铁 2 号线 El Silencio 站下车，往老城方向走到 La Palma 与 Santa Teresa 两个街角。"
       }
     },
-    "related": "teatro-nacional-de-venezuela"
+    "related": "teatro-nacional-de-venezuela",
+    "zone": "oldTown"
   },
   {
     "slug": "santa-capilla-caracas",
@@ -2008,7 +2012,8 @@
         "directions": "地铁 1 号线 Capitolio 站下车，经玻利瓦尔广场往乌达内塔大道走，教堂就在 Esquina de Santa Capilla 转角。"
       }
     },
-    "related": "caracas-cathedral"
+    "related": "caracas-cathedral",
+    "zone": "oldTown"
   },
   {
     "slug": "cuartel-san-carlos",
@@ -2069,7 +2074,9 @@
         "directions": "从国家万神殿依地图走到北四大道 Avenida Norte 4，在所列街角之间找兵营大门。"
       }
     },
-    "related": "national-pantheon-of-venezuela"
+    "related": "national-pantheon-of-venezuela",
+    "zone": "oldTown",
+    "operatorUrl": "https://www.mincultura.gob.ve/noticias/presidente-maduro-designa-el-cuartel-san-carlos-como-la-sede-de-la-gran-mision-viva-venezuela-mi-patria-querida/"
   },
   {
     "slug": "plaza-oleary",
@@ -2130,7 +2137,8 @@
         "directions": "乘地铁 2 号线到 El Silencio，依指示前往玻利瓦尔大道，从大道西端有标线的人行横道进入广场。"
       }
     },
-    "related": "paseo-el-calvario"
+    "related": "paseo-el-calvario",
+    "zone": "oldTown"
   },
   {
     "slug": "villa-santa-ines",
@@ -2191,7 +2199,8 @@
         "directions": "乘地铁 1 号线到 Caño Amarillo，依地图沿主大道前往标为文化遗产研究所的入口。"
       }
     },
-    "related": "paseo-el-calvario"
+    "related": "paseo-el-calvario",
+    "zone": "oldTown"
   },
   {
     "slug": "casa-primeras-letras",
@@ -2252,7 +2261,9 @@
         "directions": "乘地铁 1 号线到 Capitolio，经玻利瓦尔广场附近上万神殿步行街，走到 Veroes 和 Jesuitas 两个街角之间。"
       }
     },
-    "related": "santa-capilla-caracas"
+    "related": "santa-capilla-caracas",
+    "zone": "oldTown",
+    "operatorUrl": "https://mapcarta.com/W279828447"
   },
   {
     "slug": "candelaria-church-caracas",
@@ -2313,7 +2324,8 @@
         "directions": "乘地铁 1 号线到 Parque Carabobo，步行至坎德拉里亚广场，教堂正面朝向广场。"
       }
     },
-    "related": "national-art-gallery-caracas"
+    "related": "national-art-gallery-caracas",
+    "zone": "oldTown"
   },
   {
     "slug": "museo-bolivariano-caracas",
@@ -2374,7 +2386,8 @@
         "directions": "地铁 1 号线 La Hoyada 站下车，经有标线的过街处前往埃尔韦内索拉诺广场，在圣哈辛托与特拉波索斯街角之间找博物馆入口。"
       }
     },
-    "related": "birthplace-of-simon-bolivar"
+    "related": "birthplace-of-simon-bolivar",
+    "zone": "oldTown"
   },
   {
     "slug": "plaza-el-venezolano",
@@ -2435,17 +2448,18 @@
         "directions": "乘地铁 1 号线到 La Hoyada，走进老城区的圣哈辛托街角。地图定位可区分这里和玻利瓦尔广场。"
       }
     },
-    "related": "birthplace-of-simon-bolivar"
+    "related": "birthplace-of-simon-bolivar",
+    "zone": "oldTown"
   },
   {
     "slug": "bulevar-de-sabana-grande",
     "address": "Bulevar de Sabana Grande, parroquia El Recreo, Caracas, Venezuela",
-    "operator": "Municipio Libertador · rehabilitación impulsada por PDVSA La Estancia",
+    "operator": "Alcaldía de Caracas y PDVSA La Estancia",
     "category": "pedestrian street",
     "image": "/nearby/bulevar-de-sabana-grande.webp",
     "source": "https://entrerayas.com/proyecto-de-rehabilitacion-integral-bulevar-de-sabana-grande/",
     "photoSource": "https://commons.wikimedia.org/wiki/File:Sabana_Grande_32.jpg",
-    "map": "https://www.google.com/maps/search/?api=1&query=Bulevar%20de%20Sabana%20Grande%2C%20Bulevar%20de%20Sabana%20Grande%2C%20parroquia%20El%20Recreo%2C%20Caracas%2C%20Venezuela",
+    "map": "https://www.google.com/maps/search/?api=1&query=Bulevar%20de%20Sabana%20Grande%2C%20parroquia%20El%20Recreo%2C%20Caracas%2C%20Venezuela",
     "locales": {
       "es": {
         "name": "Bulevar de Sabana Grande",
@@ -2496,7 +2510,9 @@
         "directions": "从马里佩雷斯站打车到萨瓦纳格兰德地铁站。搭地铁可乘 1 号线，出站即上步行街。"
       }
     },
-    "related": "centro-comercial-el-recreo"
+    "related": "centro-comercial-el-recreo",
+    "zone": "center",
+    "operatorUrl": "https://caraotadigital.net/venezuela/en-fotos-esta-es-la-razon-por-la-que-retiraron-elementos-ludicos-del-bulevar-de-sabana-grande/"
   },
   {
     "slug": "iglesia-de-chiquinquira",
@@ -2557,7 +2573,8 @@
         "directions": "从缆车站搭车，告诉司机走安德烈斯·贝略大道去拉佛罗里达的圣母堂，注明堂区以区分其他同名教堂。"
       }
     },
-    "related": "centro-comercial-el-recreo"
+    "related": "centro-comercial-el-recreo",
+    "zone": "center"
   },
   {
     "slug": "centro-comercial-el-recreo",
@@ -2618,7 +2635,9 @@
         "directions": "地铁 1 号线到萨瓦纳格兰德，沿埃尔雷克雷奥街往卡萨诺瓦大道走。乘车可直接定位商场的卡萨诺瓦入口。"
       }
     },
-    "related": "bulevar-de-sabana-grande"
+    "related": "bulevar-de-sabana-grande",
+    "zone": "center",
+    "operatorUrl": "https://www.elrecreocc.com.ve/"
   },
   {
     "slug": "biblioteca-nacional-de-venezuela",
@@ -2679,7 +2698,8 @@
         "directions": "将终点设为先贤祠大道尽头自由广场建筑群中的国家图书馆。从国家先贤祠过来，可走开放的公共道路衔接。"
       }
     },
-    "related": "national-pantheon-of-venezuela"
+    "related": "national-pantheon-of-venezuela",
+    "zone": "center"
   },
   {
     "slug": "museo-estampa-diseno-carlos-cruz-diez",
@@ -2740,7 +2760,8 @@
         "directions": "乘地铁 1 号线到卡拉沃沃公园站，向玻利瓦尔大道步行，在南 11 街一带找馆舍。"
       }
     },
-    "related": "teatro-municipal-de-caracas"
+    "related": "teatro-municipal-de-caracas",
+    "zone": "center"
   },
   {
     "slug": "museo-de-los-ninos",
@@ -2801,7 +2822,8 @@
         "directions": "搭地铁到 Parque Central 站，或请司机送到儿童博物馆入口。儿童博物馆和当代艺术博物馆各有入口。"
       }
     },
-    "related": "parque-central-complex"
+    "related": "parque-central-complex",
+    "zone": "center"
   },
   {
     "slug": "nuevo-circo-de-caracas",
@@ -2862,7 +2884,8 @@
         "directions": "搭 4 号线到新斗牛场站。打车时注明莱库纳大道上的旧斗牛场建筑，以免司机停在地铁站口。"
       }
     },
-    "related": "parque-central-complex"
+    "related": "parque-central-complex",
+    "zone": "center"
   },
   {
     "slug": "parque-carabobo",
@@ -2923,7 +2946,8 @@
         "directions": "乘 1 号线到卡拉沃沃公园站，从墨西哥大道出站。沿最近的人行横道进入广场看喷泉。"
       }
     },
-    "related": "candelaria-church-caracas"
+    "related": "candelaria-church-caracas",
+    "zone": "center"
   },
   {
     "slug": "estadio-olimpico-ucv",
@@ -2984,12 +3008,13 @@
         "directions": "乘地铁 3 号线到大学城站，入校后前往 Estadio Olímpico。持赛事门票时核对具体入口。"
       }
     },
-    "related": "university-city-of-caracas"
+    "related": "university-city-of-caracas",
+    "zone": "center"
   },
   {
     "slug": "parque-aristides-rojas",
     "address": "Avenida Andrés Bello con avenida Principal de Maripérez, Caracas, Venezuela",
-    "operator": "",
+    "operator": "Gobierno del Distrito Capital",
     "category": "park",
     "image": "/nearby/parque-aristides-rojas.webp",
     "source": "https://fundaayc.com/2013/10/31/1961%e2%80%a2-se-inicia-la-construccion-del-parque-aristides-rojas/",
@@ -3045,7 +3070,10 @@
         "directions": "从缆车站搭车沿马里佩雷斯主大道下坡，在安德烈斯·贝略大道路口的公园下车。"
       }
     },
-    "related": "los-caobos-park"
+    "related": "los-caobos-park",
+    "zone": "center",
+    "operatorUrl": "https://www.cideu.org/wp-content/uploads/AvancesdelPlan2020_web.pdf#page=101",
+    "publicAuthority": true
   },
   {
     "slug": "sinagoga-tiferet-israel",
@@ -3106,7 +3134,8 @@
         "directions": "打车时提供会堂全名，并注明马里佩雷斯卡诺阿桥，区分洛斯帕洛斯格兰德斯的东区同名会堂。"
       }
     },
-    "related": "parque-aristides-rojas"
+    "related": "parque-aristides-rojas",
+    "zone": "center"
   },
   {
     "slug": "parque-los-chorros",
@@ -3188,7 +3217,8 @@
         ]
       }
     },
-    "related": "parque-del-este"
+    "related": "parque-del-este",
+    "zone": "east"
   },
   {
     "slug": "hacienda-la-trinidad",
@@ -3270,7 +3300,8 @@
         ]
       }
     },
-    "related": "plaza-alfredo-sadel"
+    "related": "plaza-alfredo-sadel",
+    "zone": "east"
   },
   {
     "slug": "centro-de-arte-la-estancia",
@@ -3352,7 +3383,8 @@
         ]
       }
     },
-    "related": "altamira-square"
+    "related": "altamira-square",
+    "zone": "east"
   },
   {
     "slug": "plaza-los-palos-grandes",
@@ -3434,7 +3466,8 @@
         ]
       }
     },
-    "related": "centro-de-arte-la-estancia"
+    "related": "centro-de-arte-la-estancia",
+    "zone": "east"
   },
   {
     "slug": "iglesia-san-jose-chacao",
@@ -3516,7 +3549,8 @@
         ]
       }
     },
-    "related": "plaza-bolivar-chacao"
+    "related": "plaza-bolivar-chacao",
+    "zone": "east"
   },
   {
     "slug": "plaza-bolivar-chacao",
@@ -3598,12 +3632,13 @@
         ]
       }
     },
-    "related": "iglesia-san-jose-chacao"
+    "related": "iglesia-san-jose-chacao",
+    "zone": "east"
   },
   {
     "slug": "museo-del-transporte-caracas",
     "address": "Avenida Francisco de Miranda, sector Santa Cecilia, Caracas, municipio Sucre, Miranda",
-    "operator": "Museo del Transporte Guillermo José Schael",
+    "operator": "Fundación Museo del Transporte",
     "category": "museum",
     "image": "/nearby/museo-del-transporte-caracas.webp",
     "source": "https://museodeltransportecaracas.blogspot.com/p/historia-del-museo.html",
@@ -3680,7 +3715,9 @@
         ]
       }
     },
-    "related": "parque-del-este"
+    "related": "parque-del-este",
+    "zone": "east",
+    "operatorUrl": "https://iamvenezuela.org/2018/07/el-museo-del-transporte-guillermo-jose-schael-hace-rodar-la-historia/"
   },
   {
     "slug": "centro-cultural-el-hatillo",
@@ -3762,7 +3799,9 @@
         ]
       }
     },
-    "related": "plaza-bolivar-el-hatillo"
+    "related": "plaza-bolivar-el-hatillo",
+    "zone": "east",
+    "operatorUrl": "https://iamvenezuela.org/2016/10/centro-social-y-cultural-de-el-hatillo/"
   },
   {
     "slug": "iglesia-santa-rosalia-el-hatillo",
@@ -3844,7 +3883,8 @@
         ]
       }
     },
-    "related": "plaza-bolivar-el-hatillo"
+    "related": "plaza-bolivar-el-hatillo",
+    "zone": "east"
   },
   {
     "slug": "plaza-bolivar-el-hatillo",
@@ -3926,7 +3966,8 @@
         ]
       }
     },
-    "related": "centro-cultural-el-hatillo"
+    "related": "centro-cultural-el-hatillo",
+    "zone": "east"
   },
   {
     "slug": "plaza-alfredo-sadel",
@@ -4008,6 +4049,7 @@
         ]
       }
     },
-    "related": "hacienda-la-trinidad"
+    "related": "hacienda-la-trinidad",
+    "zone": "east"
   }
 ]

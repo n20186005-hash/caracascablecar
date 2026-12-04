@@ -2,7 +2,8 @@
 
 import React, { useEffect, useState, useRef } from "react";
 import { LangProvider, useLang } from "@/components/LangProvider";
-import { places, labels } from "@/nearby/catalog";
+import { places } from "@/nearby/catalog";
+import { guideCopy } from "@/nearby/guide-copy";
 import { Nav, Footer } from "@/components/SiteChrome";
 
 const MAPS_URL = "https://maps.app.goo.gl/U9eHagpbauG8U5U57";
@@ -459,9 +460,19 @@ function Contact() {
 
 function Nearby() {
   const { locale } = useLang();
-  return <section id="nearby" className="section nearby-index">
-    <h2 className="section-title">{labels[locale].near}</h2>
-    <ul className="highlights-grid">{places.map(p => <li key={p.slug}><a href={`/${locale}/nearby/${p.slug}`}>{p.locales[locale].name}</a></li>)}</ul>
+  const copy = guideCopy[locale];
+  return <section id="nearby" className="section nearby-index" aria-labelledby="nearby-title">
+    <h2 id="nearby-title" className="section-title">{copy.nearby}</h2>
+    {(["oldTown", "center", "east", "earlier"] as const).map(zone => (
+      <div key={zone} className="nearby-group">
+        <h3>{copy[zone]}</h3>
+        <ul className="highlights-grid">
+          {places.filter(p => (p.zone ?? "earlier") === zone).map(p => (
+            <li key={p.slug}><a href={`/${locale}/nearby/${p.slug}`}>{p.locales[locale].name}</a></li>
+          ))}
+        </ul>
+      </div>
+    ))}
   </section>;
 }
 

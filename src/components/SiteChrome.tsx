@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { useLang } from "./LangProvider";
+import { guideCopy } from "@/nearby/guide-copy";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 
 export function Nav({ languagePath }: { languagePath?: string } = {}) {
@@ -21,7 +22,7 @@ export function Nav({ languagePath }: { languagePath?: string } = {}) {
       </div>
       <div style={{ display: "flex", alignItems: "center", gap: "2rem" }}>
         <div className="nav-links">
-          <a href={`/${locale}#nearby`}>{{ en:"Explore Caracas", es:"Explorar Caracas", zh:"探索加拉加斯" }[locale]}</a>
+          <a href={`/${locale}#nearby`}>{guideCopy[locale].nearby}</a>
           <a href={`/${locale}#about`}>{t.nav.about}</a>
           <a href={`/${locale}#visiting`}>{t.nav.visiting}</a>
           <a href={`/${locale}#transportation`}>{t.nav.transportation}</a>
