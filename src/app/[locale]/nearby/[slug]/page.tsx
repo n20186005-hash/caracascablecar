@@ -42,7 +42,7 @@ export default async function Place({params}: {params:Params}) {
     hasMap:p.map,
   }).replaceAll("<","\\u003c");
   const relatedURL=`/${locale}/nearby/${related.slug}`;
-  return <LangProvider initialLocale={locale}><Nav/><main className="place-guide">
+  return <LangProvider initialLocale={locale}><Nav languagePath={`/nearby/${slug}`}/><main className="place-guide">
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:placeSchema}}/>
     <header className="hero"><div className="hero-bg" style={{backgroundImage:`url("${p.image}")`}}/><div className="hero-texture"/><div className="hero-content">
       <a className="hero-tagline" href={`/${locale}#nearby`}>{tr.near}</a><h1 className="hero-title">{copy.name}</h1>

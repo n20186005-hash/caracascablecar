@@ -9,11 +9,22 @@ const LANG_LABELS: Record<Locale, string> = {
   es: "ES",
 };
 
-export function LanguageSwitcher() {
+export function LanguageSwitcher({ path }: { path?: string }) {
   const { locale } = useLang();
   return (
     <div className="lang-switcher">
-      {(["zh", "en", "es"] as Locale[]).map((l) => (
+      {(["zh", "en", "es"] as Locale[]).map((l) => path ? (
+        <a
+          key={l}
+          href={`/${l}${path}`}
+          hrefLang={l}
+          className={`lang-btn ${l === locale ? "active" : ""}`}
+          aria-current={l === locale ? "page" : undefined}
+          aria-label={`Switch to ${l}`}
+        >
+          {LANG_LABELS[l]}
+        </a>
+      ) : (
         <button
           key={l}
           className={`lang-btn ${locale === l ? "active" : ""}`}

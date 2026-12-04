@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import { useLang } from "./LangProvider";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 
-export function Nav() {
+export function Nav({ languagePath }: { languagePath?: string } = {}) {
   const { locale, t } = useLang();
   const [scrolled, setScrolled] = useState(false);
   useEffect(() => {
@@ -30,7 +30,7 @@ export function Nav() {
           <a href={`/${locale}#faq`}>{t.nav.faq}</a>
           <a href={`/${locale}#location`}>{t.nav.location}</a>
         </div>
-        <LanguageSwitcher />
+        <LanguageSwitcher path={languagePath} />
       </div>
     </nav>
   );
