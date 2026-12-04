@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { Nav, Footer } from "@/components/SiteChrome";
 import { LangProvider } from "@/components/LangProvider";
 import { alternatives, domain, labels, locales, places } from "@/nearby/catalog";
+import { existingDirections, ratings, visitorLabels } from "@/nearby/visitor";
 import type { Locale } from "@/i18n/translations";
 
 type Params = Promise<{ locale: Locale; slug: string }>;
@@ -21,26 +22,50 @@ export async function generateMetadata({params}: {params:Params}): Promise<Metad
 const pairs=[1,0,3,2,6,1,4,8,7,10,11,10,13,12,10,16,17,16,15,20,19,13,18,16,26,5,24,29,27,27,25];
 export default async function Place({params}: {params:Params}) {
   const {locale,slug}=await params;const {p,index}=resolve(locale,slug);
-  const copy=p.locales[locale], tr=labels[locale], related=places[pairs[index]], relatedText=related.locales[locale];
+  const copy=p.locales[locale], tr=labels[locale], ui=visitorLabels[locale];
+  const related=places.find(place => place.slug === p.related) ?? places[pairs[index] ?? (index === 31 ? 14 : index - 1)];
+  const relatedText=related.locales[locale];
+  const directions=copy.directions ?? existingDirections(slug, locale);
+  const extraFaqs=copy.faq ? [copy.faq].flat() : [];
+  const rating=ratings[slug];
+  const numberLocale={ en:"en-US", es:"es-VE", zh:"zh-CN" }[locale];
+  const format=new Intl.NumberFormat(numberLocale);
+  const ratingText=rating && `${format.format(rating.score)}/5 (${format.format(rating.count)})`;
+  const placeSchema=JSON.stringify({
+    "@context":"https://schema.org",
+    "@type":"TouristAttraction",
+    name:copy.name,
+    description:copy.intro,
+    url:`${domain}/${locale}/nearby/${slug}`,
+    image:new URL(p.image,domain).href,
+    address:p.address,
+    hasMap:p.map,
+  }).replaceAll("<","\\u003c");
   const relatedURL=`/${locale}/nearby/${related.slug}`;
   return <LangProvider initialLocale={locale}><Nav/><main className="place-guide">
+    <script type="application/ld+json" dangerouslySetInnerHTML={{__html:placeSchema}}/>
     <header className="hero"><div className="hero-bg" style={{backgroundImage:`url("${p.image}")`}}/><div className="hero-texture"/><div className="hero-content">
       <a className="hero-tagline" href={`/${locale}#nearby`}>{tr.near}</a><h1 className="hero-title">{copy.name}</h1>
       <p className="hero-subtitle">{copy.intro}</p><a className="hero-cta" href={p.map}>{tr.map}</a>
-      <p className="guide-hero-links"><a href="#hours">{tr.hours}</a> · <a href={p.map}>{tr.rating}</a></p>
+      <p className="guide-hero-links"><a href="#hours">{tr.hours}</a> · <a href={p.map}>{ratingText ?? tr.rating}</a></p>
     </div></header>
-    <section className="section"><h2 className="section-title">{tr.gallery}</h2><p>{copy.look}</p></section>
+    <section className="section"><h2 className="section-title">{tr.gallery}</h2><p>{copy.look}</p>{p.operator && p.operator !== copy.name && <p><strong>{ui.operator}</strong> · {p.operator}</p>}</section>
     <section className="section"><h2 className="section-title">{tr.practical}</h2><table><tbody>
-      {[[tr.about,copy.name],[tr.address,p.address],[tr.contact,p.operator],[tr.route,copy.stops.join(" → ")]].map(([key,value])=><tr key={key}><th scope="row">{key}</th><td>{value}</td></tr>)}
+      {[[tr.about,copy.name],[tr.address,p.address],[ui.operator,p.operator],[tr.route,copy.stops.join(" → ")]].filter(([, value]) => value).map(([key,value])=><tr key={key}><th scope="row">{key}</th><td>{value}</td></tr>)}
     </tbody></table><h3 id="hours">{tr.hours}</h3><p>{copy.hours}</p><h3>{tr.fees}</h3><p>{copy.fees}</p></section>
+    {directions && <section className="section"><h2 className="section-title">{ui.visit}</h2><p>{copy.advice ?? directions}</p></section>}
     <section className="section"><h2 className="section-title">{tr.walk}</h2><ol>{copy.stops.map((stop,i)=><li key={stop}><strong>{[tr.first,tr.main,tr.return][i]}</strong> · {stop}</li>)}</ol><p>{copy.walk}</p></section>
     <section className="section"><h2 className="section-title">{tr.photo}</h2><figure><img loading="lazy" src={p.image} alt={copy.name}/><figcaption>{copy.name} · <a href={p.photoSource}>{tr.credit}</a></figcaption></figure><p>{copy.photo}</p>
       <h3>{tr.stay}</h3><p>{index>=27 && index<=29?tr.hill:tr.city}</p></section>
-    <section className="section"><h2 className="section-title">{tr.reviews}</h2><p>{tr.re} <a href={p.map}>{tr.rating}</a></p></section>
+    <section className="section"><h2 className="section-title">{tr.reviews}</h2>{rating && <p><strong>{ratingText}</strong> · <a href={rating.source}>{rating.source.includes("wanderlog.com") ? ui.via : ui.ratingSource}</a></p>}<p>{rating?.summary?.[locale] ?? tr.re} <a href={p.map}>{tr.rating}</a></p></section>
     <section className="section"><h2 className="section-title">{tr.faqs}</h2>
       <details open><summary>{tr.q1}</summary><p>{copy.stops[0]} → {copy.stops[1]}. {p.address} · <a href={p.map}>{tr.map}</a></p></details>
       <details open><summary>{tr.q2}</summary><p>{copy.highlight}</p></details>
       <details open><summary>{tr.q3}</summary><p><a href={relatedURL}>{relatedText.name}</a> · {relatedText.stops[0]}. {tr.next}</p></details>
-    </section><section className="section"><h2 className="section-title">{tr.directions}</h2><p>{p.address}</p><a href={p.map}>{tr.map}</a> · <a href={p.source}>{tr.source}</a><h3>{tr.other}</h3><a href={relatedURL}>{relatedText.name}</a></section>
+      <details><summary>{ui.access}</summary><p>{copy.hours}</p></details>
+      <details><summary>{ui.tickets}</summary><p>{copy.fees}</p></details>
+      {directions && <details><summary>{ui.transit}</summary><p>{directions} <a href={p.map}>{tr.map}</a></p></details>}
+      {extraFaqs.map(({question, answer}) => <details key={question}><summary>{question}</summary><p>{answer}</p></details>)}
+    </section><section className="section"><h2 className="section-title">{tr.directions}</h2><p>{p.address}</p>{directions && <p>{directions}</p>}<a href={p.map}>{tr.map}</a> · <a href={p.source}>{tr.source}</a><h3>{tr.other}</h3><a href={relatedURL}>{relatedText.name}</a></section>
   </main><Footer/></LangProvider>;
 }

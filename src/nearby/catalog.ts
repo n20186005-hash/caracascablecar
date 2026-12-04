@@ -1,7 +1,35 @@
 import data from "./places.json";
 import type { Locale } from "@/i18n/translations";
 
-export const places = data;
+type PlaceText = {
+  name: string;
+  intro: string;
+  walk: string;
+  stops: string[];
+  hours: string;
+  fees: string;
+  look: string;
+  photo: string;
+  highlight: string;
+  directions?: string;
+  advice?: string;
+  faq?: { question: string; answer: string } | { question: string; answer: string }[];
+};
+
+type Place = {
+  slug: string;
+  address: string;
+  operator: string;
+  category: string;
+  image: string;
+  source: string;
+  photoSource: string;
+  map: string;
+  locales: Record<Locale, PlaceText>;
+  related?: string;
+};
+
+export const places: Place[] = data;
 export const locales: Locale[] = ["es","en","zh"];
 export const domain = "https://www.caracascablecar.com";
 export function alternatives(path: string) {

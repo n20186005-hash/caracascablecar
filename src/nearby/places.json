@@ -59,7 +59,7 @@
   {
     "slug": "plaza-bolivar-caracas",
     "address": "Plaza Bolívar, casco histórico, Caracas, Venezuela",
-    "operator": "Alcaldía de Caracas",
+    "operator": "Alcaldía del Municipio Libertador de Caracas",
     "category": "square",
     "image": "/nearby/plaza-bolivar-caracas.JPG",
     "source": "https://es.wikipedia.org/wiki/Plaza_Bol%C3%ADvar_de_Caracas",
@@ -1088,7 +1088,7 @@
     "operator": "Instituto Nacional de Parques (INPARQUES)",
     "category": "park",
     "image": "/nearby/parque-del-este.JPG",
-    "source": "https://es.wikipedia.org/wiki/Parque_del_Este_(Costa_Rica)",
+    "source": "https://inparques.gob.ve/Parques%20de%20Recreacion/francisco-de-miranda.html",
     "photoSource": "https://commons.wikimedia.org/wiki/File:Parque_del_este_caracas_venezuela_2008.JPG",
     "map": "https://www.google.com/maps/search/?api=1&query=Parque%20del%20Este%2C%20Avenida%20Francisco%20de%20Miranda%2C%20Parque%20del%20Este%2C%20Caracas%2C%20Venezuela",
     "locales": {
@@ -1199,7 +1199,7 @@
   {
     "slug": "parque-central-complex",
     "address": "Parque Central, El Conde, avenida Bolívar, Caracas, Venezuela",
-    "operator": "Parque Central, El Conde",
+    "operator": "Inmobiliaria Parque Central",
     "category": "complex",
     "image": "/nearby/parque-central-complex.jpg",
     "source": "https://en.wikipedia.org/wiki/Parque_Central_Complex",
@@ -1370,10 +1370,10 @@
   {
     "slug": "quinta-de-anauco",
     "address": "Quinta de Anauco, San Bernardino, Caracas, Venezuela",
-    "operator": "Museo de Arte Colonial, Quinta de Anauco",
+    "operator": "Asociación Venezolana Amigos del Arte Colonial",
     "category": "museum",
     "image": "/nearby/quinta-de-anauco.jpg",
-    "source": "https://es.wikipedia.org/wiki/Quinta_de_Anauco",
+    "source": "https://www.quintadeanauco.org.ve/avaac.html",
     "photoSource": "https://commons.wikimedia.org/wiki/File:Quinta_de_Anauco_%282%29.jpg",
     "map": "https://www.google.com/maps/search/?api=1&query=Quinta%20de%20Anauco%2C%20Quinta%20de%20Anauco%2C%20San%20Bernardino%2C%20Caracas%2C%20Venezuela",
     "locales": {
@@ -1765,5 +1765,2249 @@
         "highlight": "湖面和露天音乐舞台是西部公园的两处地标。"
       }
     }
+  },
+  {
+    "slug": "caracas-sacred-art-museum",
+    "address": "Esquina de la Torre, Plaza Bolívar, Caracas",
+    "operator": "Arquidiócesis de Caracas",
+    "category": "museum",
+    "image": "/nearby/caracas-sacred-art-museum.webp",
+    "source": "https://arquidiocesiscaracas.com/museo-sacro/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Caracas_Museo_Sacro_courtyard.jpg",
+    "map": "https://www.google.com/maps/search/?api=1&query=Museo%20Sacro%20de%20Caracas%2C%20Esquina%20de%20la%20Torre%2C%20Plaza%20Bol%C3%ADvar%2C%20Caracas",
+    "locales": {
+      "es": {
+        "name": "Museo Sacro de Caracas",
+        "intro": "En el antiguo cementerio de la catedral, las criptas, el patio y las piezas litúrgicas cuentan una historia distinta de la del templo vecino.",
+        "stops": [
+          "Fachada del museo",
+          "Patio de las criptas",
+          "Salas de arte sacro"
+        ],
+        "walk": "Empieza en la entrada propia del museo. Recorre el patio para reconocer las antiguas estructuras funerarias, y luego compara la talla y la orfebrería en las salas interiores.",
+        "hours": "Martes a domingo de 9:30 a 17:00 según la Arquidiócesis.",
+        "fees": "Consulta la tarifa y las visitas guiadas en caracas.museosacro@gmail.com.",
+        "look": "El edificio albergó la Escuela Episcopal después de funcionar como camposanto. El museo abrió en 1993 tras la restauración; todavía reúne vestigios de pavimentos y una antigua cárcel eclesiástica.",
+        "photo": "Si el personal permite fotografías, encuadra el patio desde el corredor para mostrar dónde se abren las criptas.",
+        "highlight": "Dedica tiempo tanto a la arqueología del inmueble como a las vestiduras y esculturas de las salas.",
+        "directions": "Desde el metro Capitolio (línea 1), camina hacia el costado de la catedral en plaza Bolívar. Busca el letrero del Museo Sacro junto a la esquina de la Torre."
+      },
+      "en": {
+        "name": "Caracas Sacred Art Museum",
+        "intro": "The cathedral’s former burial ground houses a courtyard, crypts and liturgical collections that tell a different story from the neighbouring church.",
+        "stops": [
+          "Museum façade",
+          "Crypt courtyard",
+          "Sacred art galleries"
+        ],
+        "walk": "Start at the museum’s own door. Walk the courtyard to see how the burial structures fit into the building, then compare the carved works and metalwork in the galleries.",
+        "hours": "Tuesday to Sunday, 9:30 am to 5 pm, according to the archdiocese.",
+        "fees": "Ask caracas.museosacro@gmail.com about admission and guided visits.",
+        "look": "The building housed the Episcopal School after its use as a burial ground. The restored museum opened in 1993 and retains traces of historic paving and an ecclesiastical jail.",
+        "photo": "If staff permit photography, frame the courtyard from the passage to show where the crypts open.",
+        "highlight": "Make time for both the archaeology of the building and the vestments and sculptures on display.",
+        "directions": "From Capitolio metro (Line 1), walk to the cathedral side of Plaza Bolívar. Look for the museum sign near Esquina de la Torre."
+      },
+      "zh": {
+        "name": "加拉加斯宗教艺术博物馆",
+        "intro": "主教座堂旧墓园里，庭院、地下墓室与礼仪藏品串起一段和隔壁教堂不同的历史。",
+        "stops": [
+          "博物馆正门",
+          "地下墓室庭院",
+          "宗教艺术展厅"
+        ],
+        "walk": "从博物馆独立入口进入，先到庭院理清墓葬遗迹与建筑的布局，再进展厅比较雕刻与金银器。",
+        "hours": "加拉加斯总教区公布的时段为周二至周日 9:30–17:00。",
+        "fees": "票价和导览请向 caracas.museosacro@gmail.com 咨询。",
+        "look": "这里从墓园改作主教学校，修复后的博物馆于 1993 年开放。旧铺面和昔日的教会监狱都留下了遗迹。",
+        "photo": "馆方允许时，从长廊拍庭院，把地下墓室的开口一并纳入画面。",
+        "highlight": "既看建筑考古遗迹，也留时间给展厅里的礼服和雕塑。",
+        "directions": "乘地铁 1 号线在 Capitolio 下车，走到玻利瓦尔广场的主教座堂一侧，在 Esquina de la Torre 转角旁找博物馆标识。"
+      }
+    },
+    "related": "caracas-cathedral"
+  },
+  {
+    "slug": "casa-amarilla-caracas",
+    "address": "Esquina de Principal, Plaza Bolívar, Caracas",
+    "operator": "Ministerio del Poder Popular para Relaciones Exteriores",
+    "category": "landmark",
+    "image": "/nearby/casa-amarilla-caracas.webp",
+    "source": "https://bibliofep.fundacionempresaspolar.org/dhv/entradas/c/casa-amarilla/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Casa_Amarilla_-Caracas%2C_Venezuela.jpg",
+    "map": "https://www.google.com/maps/search/?api=1&query=Casa%20Amarilla%20de%20Caracas%2C%20Esquina%20de%20Principal%2C%20Plaza%20Bol%C3%ADvar%2C%20Caracas",
+    "locales": {
+      "es": {
+        "name": "Casa Amarilla de Caracas",
+        "intro": "La fachada amarilla ocupa la esquina noroeste de plaza Bolívar. Desde allí se lee el paso de casa de gobierno a residencia presidencial y sede diplomática.",
+        "stops": [
+          "Esquina de Principal",
+          "Frente de balcones",
+          "Acera norte de la plaza"
+        ],
+        "walk": "Mira primero el edificio desde la plaza. Acércate por la acera norte para distinguir el balcón y el ritmo de los vanos; deja libres los accesos de la Cancillería.",
+        "hours": "El exterior se aprecia desde la plaza durante el día. El interior se visita según la programación de la Cancillería.",
+        "fees": "La vista desde la plaza es gratuita. Las actividades interiores se rigen por su convocatoria.",
+        "look": "La actual sede diplomática se asocia con los hechos del 19 de abril de 1810. El uso presidencial de finales del siglo XIX dio origen al nombre con el que se conoce el edificio.",
+        "photo": "Fotografía la esquina desde la plaza para que el color de la fachada y las dos alineaciones de ventanas se vean juntas.",
+        "highlight": "Identifica el balcón desde el espacio que ocupaba la antigua plaza mayor, antes de continuar hacia la catedral.",
+        "directions": "Sal de Capitolio (línea 1) hacia plaza Bolívar y camina a su esquina noroeste, Esquina de Principal."
+      },
+      "en": {
+        "name": "Casa Amarilla, Caracas",
+        "intro": "The yellow façade anchors the northwest corner of Plaza Bolívar. Its position tells the story of a government building that became a presidential residence and then a diplomatic office.",
+        "stops": [
+          "Esquina de Principal",
+          "Balcony frontage",
+          "North pavement of the square"
+        ],
+        "walk": "Look across from the square first. Follow the northern pavement to study the balcony and window pattern while leaving the ministry entrances clear.",
+        "hours": "View the exterior from the square in daylight. Interior visits follow the foreign ministry’s event programme.",
+        "fees": "Viewing the façade from the square is free. Indoor events follow the terms in their announcement.",
+        "look": "The present diplomatic building is linked to the events of 19 April 1810. Its use as a presidential residence in the late nineteenth century gave rise to its familiar name.",
+        "photo": "Frame the corner from the square to show the yellow façade and both rows of windows in one photograph.",
+        "highlight": "Locate the balcony from the space that was once the main square before continuing towards the cathedral.",
+        "directions": "Leave Capitolio station (Line 1) for Plaza Bolívar and walk to its northwest corner, Esquina de Principal."
+      },
+      "zh": {
+        "name": "加拉加斯黄宫",
+        "intro": "玻利瓦尔广场西北角的黄墙建筑，先后写下政府办公、总统官邸和外交机构三段历史。",
+        "stops": [
+          "Esquina de Principal 转角",
+          "阳台立面",
+          "广场北侧步道"
+        ],
+        "walk": "先从广场远看整座建筑，再沿北侧步道看阳台和成排窗洞，经过外交部出入口时留出通道。",
+        "hours": "白天可从广场看建筑外观，室内参观按外交部活动安排开放。",
+        "fees": "从广场欣赏外观免费，入内活动以各自公告为准。",
+        "look": "这座外交建筑与 1810 年 4 月 19 日的历史事件有关，19 世纪晚期用作总统官邸时得名黄宫。",
+        "photo": "在广场上斜拍转角，让黄色外墙与两个方向的窗列同时入镜。",
+        "highlight": "从旧主广场的位置找出阳台，再顺路参观主教座堂。",
+        "directions": "地铁 1 号线 Capitolio 站出站后走到玻利瓦尔广场西北角 Esquina de Principal。"
+      }
+    },
+    "related": "plaza-bolivar-caracas"
+  },
+  {
+    "slug": "basilica-santa-teresa",
+    "address": "Esquinas de La Palma y Santa Teresa, El Silencio, Caracas",
+    "operator": "Parroquia Basílica Santa Teresa, Arquidiócesis de Caracas",
+    "category": "church",
+    "image": "/nearby/basilica-santa-teresa.webp",
+    "source": "https://arquidiocesiscaracas.com/parroquia-basilica-santa-teresa/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlicaDeSantaTeresa.jpg",
+    "map": "https://www.google.com/maps/search/?api=1&query=Bas%C3%ADlica%20de%20Santa%20Teresa%2C%20Esquinas%20de%20La%20Palma%20y%20Santa%20Teresa%2C%20El%20Silencio%2C%20Caracas",
+    "locales": {
+      "es": {
+        "name": "Basílica de Santa Teresa",
+        "intro": "Entre dos esquinas de El Silencio, la basílica reúne dos fachadas en un mismo templo y guarda la imagen del Nazareno de San Pablo.",
+        "stops": [
+          "Esquina de Santa Teresa",
+          "Frente de La Palma",
+          "Nave de la basílica"
+        ],
+        "walk": "Compara las dos caras desde la calle y entra por la puerta que indique la parroquia. Cuando haya culto, observa desde un lateral sin bloquear el paso hacia el altar.",
+        "hours": "Misas de lunes a viernes a las 12:00 y 17:00, sábado a las 17:00, domingo a las 8:00, 10:00, 12:00 y 17:00. Consulta avisos especiales con la parroquia.",
+        "fees": "El acceso al culto es gratuito. Las donaciones son voluntarias.",
+        "look": "La basílica inaugurada en 1881 es un referente de la Semana Santa caraqueña. El Nazareno de San Pablo reúne a los fieles especialmente el Miércoles Santo.",
+        "photo": "Desde la acera opuesta encuadra un frente entero; reserva las tomas interiores para cuando el personal las permita y no haya celebración.",
+        "highlight": "Si quieres ver la arquitectura con calma, elige un momento fuera de las misas y de la procesión de Semana Santa.",
+        "directions": "Desde El Silencio (línea 2), sal hacia el centro y sigue hasta las esquinas de La Palma y Santa Teresa."
+      },
+      "en": {
+        "name": "Santa Teresa Basilica",
+        "intro": "Between two corners in El Silencio, the basilica presents two façades and houses the revered image of the Nazarene of San Pablo.",
+        "stops": [
+          "Santa Teresa corner",
+          "La Palma façade",
+          "Basilica nave"
+        ],
+        "walk": "Compare both fronts from the street and use the door designated by the parish. During worship, look from the side without blocking the aisle to the altar.",
+        "hours": "Mass Monday to Friday at noon and 5 pm, Saturday at 5 pm, Sunday at 8 am, 10 am, noon and 5 pm. Ask the parish about special schedules.",
+        "fees": "Attendance at worship is free. Donations are voluntary.",
+        "look": "Opened in 1881, the basilica is central to Holy Week in Caracas. The image of the Nazarene draws worshippers particularly on Holy Wednesday.",
+        "photo": "Frame a whole façade from the opposite pavement. Leave interior photography until staff permit it and services have ended.",
+        "highlight": "Choose a time outside Mass and the Holy Week procession to study the architecture at an unhurried pace.",
+        "directions": "From El Silencio station (Line 2), head into the historic centre to the corners of La Palma and Santa Teresa."
+      },
+      "zh": {
+        "name": "圣特雷莎宗座圣殿",
+        "intro": "圣殿横跨埃尔西伦西奥的两个街角，两面立面属于同一座教堂。圣巴勃罗拿撒勒人像就供奉在这里。",
+        "stops": [
+          "圣特雷莎街角",
+          "拉帕尔马立面",
+          "圣殿中殿"
+        ],
+        "walk": "在街上对照两面立面，进堂时走堂区指定的门。礼拜期间从侧边安静观看，给通往祭坛的过道留出空间。",
+        "hours": "弥撒为周一至周五 12:00 和 17:00，周六 17:00，周日 8:00、10:00、12:00 和 17:00。特别时段请看堂区公告。",
+        "fees": "参加礼拜免费，捐献自愿。",
+        "look": "圣殿于 1881 年开放，是加拉加斯圣周的重要场所。圣周星期三，圣巴勃罗拿撒勒人像吸引大批信众。",
+        "photo": "在街对面拍下完整立面；拍室内前先问工作人员，礼拜结束后再取景。",
+        "highlight": "想慢慢看建筑，可避开弥撒和圣周巡游时段。",
+        "directions": "地铁 2 号线 El Silencio 站下车，往老城方向走到 La Palma 与 Santa Teresa 两个街角。"
+      }
+    },
+    "related": "teatro-nacional-de-venezuela"
+  },
+  {
+    "slug": "santa-capilla-caracas",
+    "address": "Esquina de Santa Capilla, Avenida Urdaneta, Caracas",
+    "operator": "Parroquia El Sagrario de Catedral, Arquidiócesis de Caracas",
+    "category": "church",
+    "image": "/nearby/santa-capilla-caracas.webp",
+    "source": "https://es.wikipedia.org/wiki/Basílica_menor_de_la_Santa_Capilla",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Basilica_Menor_de_Santa_Capilla_Caracas_Centro.JPG",
+    "map": "https://www.google.com/maps/search/?api=1&query=Santa%20Capilla%20de%20Caracas%2C%20Esquina%20de%20Santa%20Capilla%2C%20Avenida%20Urdaneta%2C%20Caracas",
+    "locales": {
+      "es": {
+        "name": "Santa Capilla de Caracas",
+        "intro": "La torre y las ventanas apuntadas destacan sobre la avenida Urdaneta. Esta basílica neogótica es una parada breve al subir desde plaza Bolívar al bulevar Panteón.",
+        "stops": [
+          "Fachada hacia Santa Capilla",
+          "Lateral de Urdaneta",
+          "Entrada de la basílica"
+        ],
+        "walk": "Compara la fachada frontal con la pared lateral desde las aceras. Si hay acceso, entra en silencio y observa el remate de los arcos desde la parte trasera.",
+        "hours": "La visita interior se adapta al culto. Consulta a la parroquia El Sagrario antes de planear la entrada.",
+        "fees": "El acceso al culto es gratuito. Las donaciones son voluntarias.",
+        "look": "Juan Hurtado Manrique proyectó el templo neogótico de 1883, que fue reconstruido en parte tras el terremoto de 1967. Los arcos apuntados permiten reconocer ese lenguaje incluso en una parada exterior.",
+        "photo": "Desde la acera de Urdaneta deja margen por encima de los remates de la torre; usa el cruce peatonal para cambiar de ángulo.",
+        "highlight": "Fíjate en los arcos y los remates verticales antes de continuar hacia las casas históricas del bulevar.",
+        "directions": "Desde Capitolio (línea 1), pasa por plaza Bolívar y sube hacia avenida Urdaneta. El templo está en la esquina de Santa Capilla."
+      },
+      "en": {
+        "name": "Santa Capilla, Caracas",
+        "intro": "Pointed windows and the tower stand out along Avenida Urdaneta. This Gothic Revival basilica makes a short stop between Plaza Bolívar and Bulevar Panteón.",
+        "stops": [
+          "Santa Capilla frontage",
+          "Urdaneta side wall",
+          "Basilica entrance"
+        ],
+        "walk": "Compare front and side from the pavements. If the door is open to visitors, enter quietly and study the arches from the rear.",
+        "hours": "Interior access follows worship. Check with El Sagrario parish before planning a visit inside.",
+        "fees": "Attendance at worship is free. Donations are voluntary.",
+        "look": "Juan Hurtado Manrique designed the 1883 church, which was partly rebuilt after the 1967 earthquake. The pointed arches make its Gothic Revival design legible even from the street.",
+        "photo": "Leave room above the tower when shooting from the Urdaneta pavement. Use the pedestrian crossing to change angles.",
+        "highlight": "Look for the pointed arches and vertical details before walking on to the historic houses of the boulevard.",
+        "directions": "From Capitolio station (Line 1), cross Plaza Bolívar towards Avenida Urdaneta. The basilica is at Esquina de Santa Capilla."
+      },
+      "zh": {
+        "name": "加拉加斯圣礼拜堂",
+        "intro": "尖拱窗与高塔立在乌达内塔大道旁。从玻利瓦尔广场走向万神殿步行街时，可以停下来看看这座新哥特式教堂。",
+        "stops": [
+          "圣礼拜堂正面",
+          "乌达内塔大道侧墙",
+          "教堂入口"
+        ],
+        "walk": "先在人行道上对照正面和侧面。开放时安静入内，从后排观察尖拱的收束。",
+        "hours": "室内参观配合礼拜时段，计划入内前可向 El Sagrario 堂区询问。",
+        "fees": "参加礼拜免费，捐献自愿。",
+        "look": "胡安·乌尔塔多·曼里克设计了这座 1883 年的教堂。1967 年地震后部分重建，尖拱从街边就能看出新哥特式风格。",
+        "photo": "从乌达内塔大道的人行道取景，给塔尖上方留些空间，换角度时从横道过街。",
+        "highlight": "先看尖拱和纵向装饰，再继续逛万神殿步行街的历史建筑。",
+        "directions": "地铁 1 号线 Capitolio 站下车，经玻利瓦尔广场往乌达内塔大道走，教堂就在 Esquina de Santa Capilla 转角。"
+      }
+    },
+    "related": "caracas-cathedral"
+  },
+  {
+    "slug": "cuartel-san-carlos",
+    "address": "Avenida Norte 4, entre Dos Pilitas y Cuartel San Carlos, Altagracia, Caracas",
+    "operator": "Gran Misión Viva Venezuela Mi Patria Querida, Ministerio del Poder Popular para la Cultura",
+    "category": "landmark",
+    "image": "/nearby/cuartel-san-carlos.webp",
+    "source": "https://www.mincultura.gob.ve/noticias/el-cuartel-san-carlos-te-espera-para-celebrar-lo-nuestro-con-todo-el-color-de-venezuela/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Cuartel_San_Carlos_02.jpg",
+    "map": "https://www.google.com/maps/search/?api=1&query=Cuartel%20San%20Carlos%2C%20Avenida%20Norte%204%2C%20entre%20Dos%20Pilitas%20y%20Cuartel%20San%20Carlos%2C%20Altagracia%2C%20Caracas",
+    "locales": {
+      "es": {
+        "name": "Cuartel San Carlos",
+        "intro": "Desde la avenida se reconoce el perfil bajo del antiguo cuartel. Sus muros fueron testigos de usos militares y carcelarios; el recinto acoge una programación cultural bajo el nombre Casa de la Libertad y la Cultura Alí Primera.",
+        "stops": [
+          "Avenida Norte 4",
+          "Portón del cuartel",
+          "Patio durante una actividad anunciada"
+        ],
+        "walk": "Empieza frente al portón y sigue la línea del muro desde la acera. Si hay actividad, entra por el acceso señalado y sigue el recorrido del personal.",
+        "hours": "Las aperturas del interior siguen la cartelera de la Casa de la Libertad y la Cultura Alí Primera.",
+        "fees": "La fachada se ve gratis desde la calle. Consulta las condiciones de cada actividad en su convocatoria.",
+        "look": "Las excavaciones recuperaron objetos de la vida diaria del cuartel. Los grafitis carcelarios permiten leer una etapa distinta de su historia dentro del mismo inmueble.",
+        "photo": "Desde el espacio público, encuadra el portón y la longitud del muro; consulta al personal antes de tomar fotografías en el interior.",
+        "highlight": "Para una visita interior, elige un taller o recorrido anunciado y reserva el Panteón para completar el paseo por Altagracia.",
+        "directions": "Desde el Panteón Nacional, usa el mapa para continuar a Avenida Norte 4 y localizar el portón del cuartel entre las esquinas indicadas."
+      },
+      "en": {
+        "name": "San Carlos Barracks",
+        "intro": "The old barracks have a low profile along the avenue. Their walls tell a military and prison history, and the building hosts cultural programming as the Casa de la Libertad y la Cultura Alí Primera.",
+        "stops": [
+          "Avenida Norte 4",
+          "Barracks gate",
+          "Courtyard during an announced event"
+        ],
+        "walk": "Begin opposite the gate and follow the wall from the pavement. When an event is on, use the designated entrance and follow the staff’s route.",
+        "hours": "Indoor opening follows the Casa de la Libertad y la Cultura Alí Primera event calendar.",
+        "fees": "The façade is free to see from the street. Check the listing for admission to individual activities.",
+        "look": "Excavations have recovered objects from daily life in the barracks. Prison graffiti documents a different chapter in the same building.",
+        "photo": "Frame the gate and the length of the wall from public space. Ask staff before photographing indoors.",
+        "highlight": "For an inside visit, pick an announced tour or workshop and add the National Pantheon to finish your Altagracia walk.",
+        "directions": "From the National Pantheon, use the map to reach Avenida Norte 4 and find the barracks gate between the listed corners."
+      },
+      "zh": {
+        "name": "圣卡洛斯兵营",
+        "intro": "沿街是一道低矮的旧兵营轮廓。这些墙见证过驻军和监狱的历史，如今院内以阿里·普里梅拉自由与文化之家名义举办活动。",
+        "stops": [
+          "北四大道",
+          "旧兵营大门",
+          "公布活动期间的庭院"
+        ],
+        "walk": "先在大门对面看整体，再沿人行道看围墙。遇到开放活动，从指定入口进入，按工作人员指引参观。",
+        "hours": "室内开放以阿里·普里梅拉自由与文化之家的活动日历为准。",
+        "fees": "从街道欣赏外观免费，入内活动按各自公告办理。",
+        "look": "考古发掘找到了驻军日常用品。旧监狱里的涂写则记录了同一座建筑的另一段历史。",
+        "photo": "从公共人行道取景，把大门和延伸的墙体一并拍下，室内拍摄前询问工作人员。",
+        "highlight": "想走进院内，可挑有导览或工作坊的日子，再和国家万神殿排在同一趟阿尔塔格拉西亚之行。",
+        "directions": "从国家万神殿依地图走到北四大道 Avenida Norte 4，在所列街角之间找兵营大门。"
+      }
+    },
+    "related": "national-pantheon-of-venezuela"
+  },
+  {
+    "slug": "plaza-oleary",
+    "address": "Extremo oeste de Avenida Bolívar, El Silencio, Caracas",
+    "operator": "Alcaldía de Caracas, Municipio Libertador",
+    "category": "square",
+    "image": "/nearby/plaza-oleary.webp",
+    "source": "https://guiaccs.com/obras/el-silencio-y-plaza-oleary/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Plaza_O%27Leary.jpg",
+    "map": "https://www.google.com/maps/search/?api=1&query=Plaza%20O%E2%80%99Leary%2C%20Extremo%20oeste%20de%20Avenida%20Bol%C3%ADvar%2C%20El%20Silencio%2C%20Caracas",
+    "locales": {
+      "es": {
+        "name": "Plaza O’Leary",
+        "intro": "Dos fuentes de Francisco Narváez enmarcan el paso hacia los soportales de El Silencio, una de las intervenciones urbanas más reconocibles de Carlos Raúl Villanueva.",
+        "stops": [
+          "Borde de Avenida Bolívar",
+          "Fuentes de las Toninas",
+          "Arcadas de El Silencio"
+        ],
+        "walk": "Entra por un cruce peatonal, mira las dos fuentes desde el centro y recorre la arcada occidental para ver cómo la plaza se conecta con los comercios de planta baja.",
+        "hours": "Espacio público al aire libre. Haz el paseo de día para apreciar las esculturas y los soportales.",
+        "fees": "Acceso libre a la plaza.",
+        "look": "Las Toninas combinan ninfas y delfines. Su pareja de fuentes contrasta con la repetición de arcos del conjunto residencial diseñado por Villanueva.",
+        "photo": "Desde un extremo peatonal, alinea las dos fuentes con los bloques de El Silencio; acerca el encuadre para recoger los detalles de Narváez.",
+        "highlight": "Deja unos minutos para comparar la composición de ambas fuentes desde lados opuestos.",
+        "directions": "Llega a El Silencio (línea 2) y sigue las señales hacia Avenida Bolívar. Entra por los cruces señalizados al final occidental de la avenida."
+      },
+      "en": {
+        "name": "O’Leary Square",
+        "intro": "Two Francisco Narváez fountains frame the approach to the El Silencio arcades, a signature project of architect Carlos Raúl Villanueva.",
+        "stops": [
+          "Avenida Bolívar edge",
+          "Las Toninas fountains",
+          "El Silencio arcades"
+        ],
+        "walk": "Enter at a pedestrian crossing, look at the fountains from the middle, then follow the western arcade to see how the square meets the street-level shops.",
+        "hours": "Open-air public space. Visit in daylight to see the sculpture and arcades clearly.",
+        "fees": "Free public access.",
+        "look": "The Las Toninas fountains combine nymphs and dolphins. The paired sculptures play off the repeated arches of Villanueva’s housing blocks.",
+        "photo": "From a pedestrian edge, line up the fountains against the El Silencio buildings, then move in for Narváez’s sculptural details.",
+        "highlight": "Compare the composition of the two fountains from opposite sides of the square.",
+        "directions": "Take the metro to El Silencio (Line 2) and follow signs towards Avenida Bolívar. Enter at a marked crossing near the avenue’s western end."
+      },
+      "zh": {
+        "name": "奥利里广场",
+        "intro": "弗朗西斯科·纳尔瓦埃斯设计的两座喷泉，把视线引向埃尔西伦西奥的拱廊。这是建筑师卡洛斯·劳尔·比利亚努埃瓦最有辨识度的城市设计之一。",
+        "stops": [
+          "玻利瓦尔大道一侧",
+          "拉斯托尼纳斯喷泉",
+          "埃尔西伦西奥拱廊"
+        ],
+        "walk": "从人行横道进广场，站在中间比较两座喷泉，再沿西侧拱廊看广场和住宅底层商铺怎样衔接。",
+        "hours": "露天公共空间，白天看雕塑和拱廊更清楚。",
+        "fees": "广场免费开放。",
+        "look": "拉斯托尼纳斯喷泉把水仙女与海豚组合在一起，两座雕塑和比利亚努埃瓦住宅的成排拱券相互呼应。",
+        "photo": "站在人行区一端，把喷泉和埃尔西伦西奥楼群对齐入镜，再走近补拍雕塑细部。",
+        "highlight": "从广场两侧各看一次，比较两座喷泉的构图。",
+        "directions": "乘地铁 2 号线到 El Silencio，依指示前往玻利瓦尔大道，从大道西端有标线的人行横道进入广场。"
+      }
+    },
+    "related": "paseo-el-calvario"
+  },
+  {
+    "slug": "villa-santa-ines",
+    "address": "Avenida Principal de Caño Amarillo, Caracas",
+    "operator": "Instituto del Patrimonio Cultural",
+    "category": "landmark",
+    "image": "/nearby/villa-santa-ines.webp",
+    "source": "https://www.mincultura.gob.ve/noticias/parranderos-de-caracas-rinden-homenaje-a-san-juan-bautista-en-la-villa-santa-ines/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Villa_Santa_Ines.jpg",
+    "map": "https://www.google.com/maps/search/?api=1&query=Villa%20Santa%20In%C3%A9s%2C%20Avenida%20Principal%20de%20Ca%C3%B1o%20Amarillo%2C%20Caracas",
+    "locales": {
+      "es": {
+        "name": "Villa Santa Inés",
+        "intro": "La villa histórica de Caño Amarillo es sede del Instituto del Patrimonio Cultural. Su arquitectura residencial ofrece una parada distinta del paseo monumental de El Calvario.",
+        "stops": [
+          "Avenida Principal",
+          "Frente de la villa",
+          "Acceso anunciado al recinto"
+        ],
+        "walk": "Reconoce la villa desde la avenida y mira la disposición de la fachada. Si el IPC anuncia una exposición, entra por la puerta indicada en el programa.",
+        "hours": "El interior abre para actividades anunciadas por el Instituto del Patrimonio Cultural. Puedes mirar la fachada desde la vía pública de día.",
+        "fees": "La observación exterior es gratuita. Para una actividad interior, aplica lo anunciado por el IPC.",
+        "look": "El inmueble, declarado monumento histórico nacional, tiene una escala doméstica. En sus espacios el IPC ha realizado muestras de patrimonio y encuentros de tradición oral.",
+        "photo": "Toma una diagonal desde el espacio público que incluya el volumen de la villa y la vegetación de su entorno.",
+        "highlight": "Enlaza la villa y El Calvario si buscas comparar la arquitectura de una casa histórica con un paseo público en ladera.",
+        "directions": "Usa Caño Amarillo (línea 1). Al salir, sigue el mapa por la avenida Principal hasta el acceso identificado como sede del IPC."
+      },
+      "en": {
+        "name": "Villa Santa Inés",
+        "intro": "Caño Amarillo’s historic villa houses the Cultural Heritage Institute. Its residential architecture makes a different stop from the monumental hillside promenade at El Calvario.",
+        "stops": [
+          "Avenida Principal",
+          "Villa frontage",
+          "Event entrance"
+        ],
+        "walk": "Identify the villa from the avenue and take in the proportions of its façade. If the institute has announced an exhibition, use the entrance listed in the programme.",
+        "hours": "The Cultural Heritage Institute opens the interior for announced events. View the frontage from public space in daylight.",
+        "fees": "Exterior viewing is free. Indoor activities follow the institute’s booking or admission notice.",
+        "look": "The nationally protected villa retains a domestic scale. The institute has used it for heritage exhibitions and gatherings devoted to oral traditions.",
+        "photo": "Use a diagonal view from public space to bring both the villa and its surrounding greenery into the frame.",
+        "highlight": "Pair the villa with El Calvario to compare historic domestic architecture with a public hillside promenade.",
+        "directions": "Take Line 1 to Caño Amarillo. Follow the map along Avenida Principal to the entrance marked for the heritage institute."
+      },
+      "zh": {
+        "name": "圣伊内斯别墅",
+        "intro": "卡尼奥阿马里约的历史别墅如今是文化遗产研究所的驻地。看完住宅建筑，可以再到埃尔卡尔瓦里奥走走山坡步道。",
+        "stops": [
+          "卡尼奥阿马里约主大道",
+          "别墅正面",
+          "活动公告所列入口"
+        ],
+        "walk": "从街上辨认别墅，停下来看外墙和门窗的比例。如果研究所有展览，就按节目通知从指定门进入。",
+        "hours": "室内按文化遗产研究所公告开放，外观可在白天从公共街道欣赏。",
+        "fees": "外观免费参观，室内活动以研究所公告的预约与入场条件为准。",
+        "look": "别墅是国家历史文物，保留住宅的尺度。研究所曾在这里举办遗产展览与口述传统活动。",
+        "photo": "从公共区域斜拍，将别墅整体和周围绿植一起纳入画面。",
+        "highlight": "可与埃尔卡尔瓦里奥排在一起，对照历史住宅和公共山坡步道的设计。",
+        "directions": "乘地铁 1 号线到 Caño Amarillo，依地图沿主大道前往标为文化遗产研究所的入口。"
+      }
+    },
+    "related": "paseo-el-calvario"
+  },
+  {
+    "slug": "casa-primeras-letras",
+    "address": "Bulevar Panteón, entre Veroes y Jesuitas, Caracas",
+    "operator": "Gobierno del Distrito Capital",
+    "category": "museum",
+    "image": "/nearby/casa-primeras-letras.webp",
+    "source": "https://mapcarta.com/es/W279828447",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Casa_de_las_Primeras_Letras_-_Sim%C3%B3n_Rodr%C3%ADguez.jpg",
+    "map": "https://www.google.com/maps/search/?api=1&query=Casa%20de%20las%20Primeras%20Letras%2C%20Bulevar%20Pante%C3%B3n%2C%20entre%20Veroes%20y%20Jesuitas%2C%20Caracas",
+    "locales": {
+      "es": {
+        "name": "Casa de las Primeras Letras",
+        "intro": "En el camino al Panteón, una casa baja con patio recuerda la escuela pública en la que enseñó Simón Rodríguez y estudió el joven Bolívar.",
+        "stops": [
+          "Frente en Bulevar Panteón",
+          "Patio central",
+          "Sala de interpretación"
+        ],
+        "walk": "Desde el bulevar identifica el acceso bajo y entra al patio. Observa cómo los corredores articulan los salones antes de pasar a la exposición sobre la escuela.",
+        "hours": "Martes a domingo de 8:30 a 17:30 en el directorio de visitas. Los festivos específicos figuran como días de cierre.",
+        "fees": "Entrada gratuita según el directorio del lugar. Los grupos pueden consultar el acceso antes de acudir.",
+        "look": "Los salones y el patio permiten imaginar la antigua escuela de primeras letras. La casa fue restaurada y reabrió como espacio cultural en 2013.",
+        "photo": "Si está permitido, fotografía el patio desde una esquina del corredor para situar las galerías en torno al jardín.",
+        "highlight": "La visita cobra sentido al comparar el lugar de estudio con la casa natal de Bolívar y su monumento en el Panteón.",
+        "directions": "Desde Capitolio (línea 1), pasa por las inmediaciones de plaza Bolívar y toma el Bulevar Panteón hasta el tramo entre Veroes y Jesuitas."
+      },
+      "en": {
+        "name": "House of First Letters",
+        "intro": "On the way to the Pantheon, a low courtyard house recalls the public school where Simón Rodríguez taught and the young Bolívar studied.",
+        "stops": [
+          "Bulevar Panteón frontage",
+          "Central courtyard",
+          "Interpretation room"
+        ],
+        "walk": "Find the low entrance off the boulevard and start in the courtyard. See how the corridors connect the rooms before moving on to the school exhibition.",
+        "hours": "The visitor listing gives Tuesday to Sunday, 8:30 am to 5:30 pm, with specified public holidays closed.",
+        "fees": "The visitor listing marks entry free. Groups can check access before arriving.",
+        "look": "The rooms and courtyard evoke a public school for early education. The restored house reopened as a cultural venue in 2013.",
+        "photo": "If permitted, shoot the courtyard from a corner of the corridor to show the galleries enclosing the garden.",
+        "highlight": "Compare Bolívar’s school with his birthplace and the monument at the National Pantheon on the same walk.",
+        "directions": "From Capitolio station (Line 1), walk past the area of Plaza Bolívar and follow Bulevar Panteón to the block between Veroes and Jesuitas."
+      },
+      "zh": {
+        "name": "西蒙·罗德里格斯启蒙学校旧址",
+        "intro": "走向国家万神殿时，会经过一座有庭院的矮房。西蒙·罗德里格斯曾在这里的公立学校教书，少年玻利瓦尔曾在这里上学。",
+        "stops": [
+          "万神殿步行街正面",
+          "中央庭院",
+          "历史展厅"
+        ],
+        "walk": "从步行街找到低矮的门洞，先走进庭院，看廊道怎样连起各室，再看介绍这所学校的展览。",
+        "hours": "参观目录所列时段为周二至周日 8:30–17:30，部分公共假日关闭。",
+        "fees": "参观目录标示免费入场，团体可提前询问进场安排。",
+        "look": "院子和房间还保留着早期公立学校的空间格局。修复后的建筑于 2013 年作为文化场馆重新开放。",
+        "photo": "允许拍照时，站在回廊一角把花园与围合庭院的廊道一起拍下来。",
+        "highlight": "可和玻利瓦尔故居、国家万神殿排成同一条步行线，串起求学、成长和纪念三个地点。",
+        "directions": "乘地铁 1 号线到 Capitolio，经玻利瓦尔广场附近上万神殿步行街，走到 Veroes 和 Jesuitas 两个街角之间。"
+      }
+    },
+    "related": "santa-capilla-caracas"
+  },
+  {
+    "slug": "candelaria-church-caracas",
+    "address": "Plaza La Candelaria, parroquia La Candelaria, Caracas",
+    "operator": "Parroquia Nuestra Señora de La Candelaria, Arquidiócesis de Caracas",
+    "category": "church",
+    "image": "/nearby/candelaria-church-caracas.webp",
+    "source": "https://arquidiocesiscaracas.com/parroquia-nuestra-senora-de-la-candelaria/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Iglesia_La_Candelaria.jpg",
+    "map": "https://www.google.com/maps/search/?api=1&query=Santuario%20de%20La%20Candelaria%2C%20Plaza%20La%20Candelaria%2C%20parroquia%20La%20Candelaria%2C%20Caracas",
+    "locales": {
+      "es": {
+        "name": "Santuario de La Candelaria",
+        "intro": "La iglesia de la plaza de La Candelaria es un punto de peregrinación caraqueño. Aquí reposan los restos del médico José Gregorio Hernández.",
+        "stops": [
+          "Plaza La Candelaria",
+          "Acceso señalado por la parroquia",
+          "Nave de oración"
+        ],
+        "walk": "Empieza frente a la fachada y sigue la señalización de la parroquia para entrar. Si se habilita el acceso a la tumba, respeta la fila y deja despejado el recorrido de los fieles.",
+        "hours": "Misas de martes a sábado a las 17:00 y domingos a las 8:30, 10:00, 12:00 y 17:00. La parroquia publica el acceso habilitado en cada momento.",
+        "fees": "El culto es gratuito. Las ofrendas y compras de recuerdos son voluntarias.",
+        "look": "La devoción a la Virgen de la Candelaria está vinculada a la comunidad canaria en Caracas. La sepultura del médico convirtió la iglesia en otro punto central de devoción local.",
+        "photo": "La fachada se encuadra desde la plaza. Dentro, guarda la cámara si se está celebrando misa o hay fieles junto a la tumba.",
+        "highlight": "Si tu objetivo es la tumba, pregunta primero por el acceso, que es distinto del horario general de misa.",
+        "directions": "Desde Parque Carabobo (línea 1), camina hasta plaza La Candelaria y busca la fachada que da al espacio abierto."
+      },
+      "en": {
+        "name": "La Candelaria Shrine",
+        "intro": "The church on Plaza La Candelaria is a Caracas pilgrimage stop and the burial place of physician José Gregorio Hernández.",
+        "stops": [
+          "Plaza La Candelaria",
+          "Parish-designated entrance",
+          "Prayer nave"
+        ],
+        "walk": "Start opposite the façade and follow parish signs to enter. When access to the tomb is open, join the queue and leave the worship route clear.",
+        "hours": "Mass Tuesday to Saturday at 5 pm and Sunday at 8:30 am, 10 am, noon and 5 pm. Follow parish notices for the entrance in use.",
+        "fees": "Attendance at worship is free. Offerings and souvenir purchases are voluntary.",
+        "look": "Devotion to Our Lady of Candelaria reflects the city’s Canary Island community. The physician’s burial added a further focus of local devotion.",
+        "photo": "Frame the frontage from the square. Put the camera away indoors during Mass or when worshippers are gathered by the tomb.",
+        "highlight": "If you are coming for the tomb, ask about its access separately from general Mass times.",
+        "directions": "From Parque Carabobo station (Line 1), walk to Plaza La Candelaria and look for the frontage facing the open square."
+      },
+      "zh": {
+        "name": "坎德拉里亚圣母圣所",
+        "intro": "坎德拉里亚广场上的教堂是加拉加斯的朝圣地，也是医生何塞·格雷戈里奥·埃尔南德斯的安葬处。",
+        "stops": [
+          "坎德拉里亚广场",
+          "堂区指定入口",
+          "礼拜中殿"
+        ],
+        "walk": "先站在广场上看正面，再跟随堂区指示入内。墓室开放时请随队参观，让出信众进出的通道。",
+        "hours": "周二至周六 17:00 举行弥撒，周日为 8:30、10:00、12:00 和 17:00。入场请按堂区当日指示。",
+        "fees": "参加礼拜免费，奉献和购买纪念品均自愿。",
+        "look": "坎德拉里亚圣母的敬礼与加拉加斯的加那利群岛移民传统有关。埃尔南德斯医生安葬于此后，教堂也成为纪念他的地方。",
+        "photo": "从广场拍正面。室内正在举行弥撒或墓旁有信众祈祷时，请收好相机。",
+        "highlight": "专程参观墓室时，先问墓室何时开放，墓室通行安排和弥撒时间各有其规定。",
+        "directions": "乘地铁 1 号线到 Parque Carabobo，步行至坎德拉里亚广场，教堂正面朝向广场。"
+      }
+    },
+    "related": "national-art-gallery-caracas"
+  },
+  {
+    "slug": "museo-bolivariano-caracas",
+    "address": "Entre las esquinas de San Jacinto y Traposos, Caracas",
+    "operator": "Ministerio del Poder Popular para la Cultura",
+    "category": "museum",
+    "image": "/nearby/museo-bolivariano-caracas.webp",
+    "source": "https://www.mincultura.gob.ve/noticias/dirigentes-estudiantiles-fortalecen-su-conciencia-historica-con-recorrido-por-el-museo-bolivariano/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Fachada_Museo_Bolivariano.JPG",
+    "map": "https://www.google.com/maps/search/?api=1&query=Museo%20Bolivariano%20de%20Caracas%2C%20Entre%20las%20esquinas%20de%20San%20Jacinto%20y%20Traposos%2C%20Caracas",
+    "locales": {
+      "es": {
+        "name": "Museo Bolivariano de Caracas",
+        "intro": "Junto a la casa natal, el Museo Bolivariano tiene su propia entrada y desarrolla la historia política y militar que siguió a la infancia de Bolívar.",
+        "stops": [
+          "Entrada del Museo Bolivariano",
+          "Salas de objetos históricos",
+          "Salida hacia San Jacinto"
+        ],
+        "walk": "Busca el letrero del museo entre San Jacinto y Traposos. Ya en sala, empieza por los rótulos de época y enlaza cada objeto con la biografía o la campaña que ilustra.",
+        "hours": "Para entrar o reservar un recorrido educativo, consulta el programa del museo antes de ir.",
+        "fees": "Consulta en la entrada las condiciones para la exposición o visita guiada que elijas.",
+        "look": "Las visitas incluyen piezas asociadas con Bolívar, materiales documentales y relatos sobre la independencia de Venezuela. El museo permite situar cada objeto en el relato histórico más amplio.",
+        "photo": "Fotografía desde la acera pública el nombre sobre el acceso del museo. Pregunta en sala antes de tomar fotos de documentos o vitrinas.",
+        "highlight": "Combina la casa natal y este museo para pasar de la vida familiar a la historia de la independencia, usando sus entradas propias.",
+        "directions": "Desde La Hoyada (línea 1), sigue por los cruces señalizados hacia plaza El Venezolano y busca la entrada del museo en el tramo San Jacinto–Traposos."
+      },
+      "en": {
+        "name": "Bolivarian Museum, Caracas",
+        "intro": "Next to Bolívar’s birthplace, the Bolivarian Museum has its own entrance. It follows the political and military events that came after his childhood.",
+        "stops": [
+          "Bolivarian Museum entrance",
+          "Historical collections",
+          "Exit towards San Jacinto"
+        ],
+        "walk": "Look for the museum sign between San Jacinto and Traposos. Start with the period labels in the galleries and match each object with the life event or campaign it illustrates.",
+        "hours": "Check the museum programme for entry or to arrange an educational tour before your visit.",
+        "fees": "Ask at the museum about entry to the exhibition or guided tour you plan to attend.",
+        "look": "Tours cover objects connected with Bolívar, documentary materials and accounts of Venezuelan independence. The displays place individual objects in a wider narrative.",
+        "photo": "Photograph the museum name above the door from the public pavement. Ask before taking pictures of documents or showcases inside.",
+        "highlight": "Visit both the birthplace and museum using their own entrances to follow the story from family life to independence.",
+        "directions": "From La Hoyada station (Line 1), cross at marked crossings towards Plaza El Venezolano and find the museum on the San Jacinto–Traposos block."
+      },
+      "zh": {
+        "name": "加拉加斯玻利瓦尔博物馆",
+        "intro": "博物馆与玻利瓦尔故居相邻，有独立入口。走出童年故居之后，可以在这里接着看他的政治和军事经历。",
+        "stops": [
+          "玻利瓦尔博物馆入口",
+          "历史藏品展厅",
+          "通往圣哈辛托的出口"
+        ],
+        "walk": "在圣哈辛托与特拉波索斯两个街角之间找馆名。进展厅先看年代说明，再把实物与它对应的生平事件或战役联系起来。",
+        "hours": "入馆或预约教育导览前，先查博物馆公布的活动时段。",
+        "fees": "展览或讲解的入场条件请向博物馆入口咨询。",
+        "look": "讲解涉及玻利瓦尔相关实物、文献和委内瑞拉独立历史，可以把单件展品放回它所属的时代。",
+        "photo": "从公共人行道拍入口上方的馆名，想拍文件或展柜时先询问工作人员。",
+        "highlight": "使用各自入口，把故居与博物馆连着逛，从家庭生活一路看到独立运动。",
+        "directions": "地铁 1 号线 La Hoyada 站下车，经有标线的过街处前往埃尔韦内索拉诺广场，在圣哈辛托与特拉波索斯街角之间找博物馆入口。"
+      }
+    },
+    "related": "birthplace-of-simon-bolivar"
+  },
+  {
+    "slug": "plaza-el-venezolano",
+    "address": "Esquina de San Jacinto, centro histórico de Caracas",
+    "operator": "Alcaldía de Caracas, Municipio Libertador",
+    "category": "square",
+    "image": "/nearby/plaza-el-venezolano.webp",
+    "source": "https://www.mincultura.gob.ve/eventos/declarada-monumento-historico-nacional-la-plaza-san-jacinto-o-plaza-el-venezolano/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Plaza_el_Venezolano_Caracas.jpg",
+    "map": "https://www.google.com/maps/search/?api=1&query=Plaza%20El%20Venezolano%2C%20Esquina%20de%20San%20Jacinto%2C%20centro%20hist%C3%B3rico%20de%20Caracas",
+    "locales": {
+      "es": {
+        "name": "Plaza El Venezolano",
+        "intro": "La antigua plaza de San Jacinto conserva la memoria del mercado central de Caracas. El espacio abierto reúne el reloj solar y las fachadas de varias casas históricas.",
+        "stops": [
+          "Esquina de San Jacinto",
+          "Reloj solar",
+          "Borde de los museos"
+        ],
+        "walk": "Empieza en la esquina de San Jacinto. Cruza el espacio abierto para ver el reloj solar y sigue por el borde de las casas antes de decidir qué museo visitar.",
+        "hours": "Espacio público al aire libre. El sol directo permite apreciar el funcionamiento del reloj.",
+        "fees": "Acceso libre a la plaza. Los museos del borde tienen sus propias condiciones de entrada.",
+        "look": "Del convento dominico al mercado, distintas etapas de la ciudad ocuparon este lugar. El nombre actual recuerda el periódico El Venezolano.",
+        "photo": "Desde el borde de la plaza, coloca el reloj solar en primer plano y las fachadas bajas al fondo.",
+        "highlight": "Detente en el reloj antes de recorrer las casas. Es una manera de entender la plaza como un lugar con historia propia.",
+        "directions": "Toma la línea 1 hasta La Hoyada y camina al casco histórico hasta la esquina de San Jacinto. El mapa distingue esta plaza de plaza Bolívar."
+      },
+      "en": {
+        "name": "El Venezolano Square",
+        "intro": "The former San Jacinto square recalls Caracas’s central market. Its open space brings together a sundial and several historic house fronts.",
+        "stops": [
+          "San Jacinto corner",
+          "Sundial",
+          "Museum side of the square"
+        ],
+        "walk": "Start at Esquina de San Jacinto, cross the open space to see the sundial, then follow the row of houses before choosing a museum.",
+        "hours": "Open-air public space. Direct sunlight makes it easier to see how the sundial works.",
+        "fees": "The square is free to enter. Each museum around it sets its own admission terms.",
+        "look": "From Dominican convent to market, several phases of the city occupied this site. The present name recalls the newspaper El Venezolano.",
+        "photo": "From the edge of the square, frame the sundial in the foreground and the low façades behind it.",
+        "highlight": "Pause at the sundial before going indoors. It helps put the square’s own history in view.",
+        "directions": "Take Line 1 to La Hoyada and walk into the historic centre to Esquina de San Jacinto. Its map point is separate from Plaza Bolívar."
+      },
+      "zh": {
+        "name": "埃尔韦内索拉诺广场",
+        "intro": "从前叫圣哈辛托广场，这里留着加拉加斯旧中央市场的记忆。开阔的广场里有日晷，周围还有几座历史民居。",
+        "stops": [
+          "圣哈辛托街角",
+          "日晷",
+          "博物馆一侧"
+        ],
+        "walk": "从圣哈辛托街角入场，穿过空地看日晷，再沿民居那一侧散步，选一座想进去的博物馆。",
+        "hours": "露天公共场所，有阳光直射时更容易看明白日晷怎样读时。",
+        "fees": "广场免费开放，周边博物馆各有入场安排。",
+        "look": "多明我会修道院、旧市场先后占据这片场地，现在的名字纪念《埃尔韦内索拉诺报》。",
+        "photo": "站在广场边缘，把日晷放在前景，低矮的老房立面留在背后。",
+        "highlight": "进博物馆前先在日晷旁停一停，看看广场自身留下来的历史。",
+        "directions": "乘地铁 1 号线到 La Hoyada，走进老城区的圣哈辛托街角。地图定位可区分这里和玻利瓦尔广场。"
+      }
+    },
+    "related": "birthplace-of-simon-bolivar"
+  },
+  {
+    "slug": "bulevar-de-sabana-grande",
+    "address": "Bulevar de Sabana Grande, parroquia El Recreo, Caracas, Venezuela",
+    "operator": "Municipio Libertador · rehabilitación impulsada por PDVSA La Estancia",
+    "category": "pedestrian street",
+    "image": "/nearby/bulevar-de-sabana-grande.webp",
+    "source": "https://entrerayas.com/proyecto-de-rehabilitacion-integral-bulevar-de-sabana-grande/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Sabana_Grande_32.jpg",
+    "map": "https://www.google.com/maps/search/?api=1&query=Bulevar%20de%20Sabana%20Grande%2C%20Bulevar%20de%20Sabana%20Grande%2C%20parroquia%20El%20Recreo%2C%20Caracas%2C%20Venezuela",
+    "locales": {
+      "es": {
+        "name": "Bulevar de Sabana Grande",
+        "intro": "Recorre el eje peatonal de El Recreo entre fachadas comerciales, cafés y calles que conservan la escala de la antigua Sabana Grande.",
+        "stops": [
+          "Estación Sabana Grande",
+          "Calle El Recreo",
+          "Calle Unión"
+        ],
+        "walk": "Empieza junto al metro y avanza por el pavimento de adoquines. Haz un alto en cada transversal para ver cómo se ensancha el espacio peatonal y termina en la calle Unión, donde puedes elegir un café antes de seguir.",
+        "hours": "El bulevar es espacio público. Las tiendas, las cafeterías y los cines tienen sus propios horarios.",
+        "fees": "Paseo sin entrada. Consume o compra únicamente en los establecimientos que elijas.",
+        "look": "La rehabilitación coordinada por PDVSA La Estancia recuperó espacio para peatones mediante un pavimento continuo y el rediseño de las calles transversales.",
+        "photo": "En la calle Unión, encuadra la sucesión de fachadas desde un lateral del paseo y mantén libre el paso.",
+        "highlight": "Busca el cambio de escala entre el corredor peatonal y las calles laterales.",
+        "directions": "Desde Maripérez, pide un taxi a la estación Sabana Grande. En metro usa la línea 1 y sal al bulevar."
+      },
+      "en": {
+        "name": "Sabana Grande Boulevard",
+        "intro": "Walk El Recreo’s pedestrian spine past storefronts, cafés and side streets that retain the scale of old Sabana Grande.",
+        "stops": [
+          "Sabana Grande station",
+          "Calle El Recreo",
+          "Calle Unión"
+        ],
+        "walk": "Start at the metro and follow the paving blocks. Pause at the cross streets to see how the pedestrian area widens, then finish at Calle Unión where you can choose a café before moving on.",
+        "hours": "The boulevard is public space. Shops, cafés and cinemas keep their own hours.",
+        "fees": "The walk is free. Pay separately for any purchases or refreshments.",
+        "look": "The renewal led by PDVSA La Estancia reclaimed space for pedestrians through continuous paving and redesigned side streets.",
+        "photo": "At Calle Unión, frame the sequence of storefronts from the side of the boulevard and leave the through route clear.",
+        "highlight": "Look for the change in scale between the broad pedestrian corridor and its side streets.",
+        "directions": "From Maripérez take a taxi to Sabana Grande station. On the metro take Line 1 and exit onto the boulevard."
+      },
+      "zh": {
+        "name": "萨瓦纳格兰德步行街",
+        "intro": "沿埃尔雷克雷奥的步行主轴穿过店面和咖啡馆，拐入横街还能看到老萨瓦纳格兰德较紧凑的街道尺度。",
+        "stops": [
+          "萨瓦纳格兰德站",
+          "埃尔雷克雷奥街",
+          "联合街"
+        ],
+        "walk": "从地铁站沿铺砖步道走。在横街停一停，看步行空间怎样变宽，最后走到联合街，找间咖啡馆坐下再出发。",
+        "hours": "步行街为公共空间。商店、咖啡馆和影院各自营业。",
+        "fees": "步行免费，购物和餐饮另付。",
+        "look": "PDVSA La Estancia 主导的更新工程通过连续铺装和横街改造，给行人留出了更多空间。",
+        "photo": "在联合街一带从广场边缘斜拍连续店面，给行人留出通道。",
+        "highlight": "仔细看宽阔步行主轴和两侧横街之间的尺度变化。",
+        "directions": "从马里佩雷斯站打车到萨瓦纳格兰德地铁站。搭地铁可乘 1 号线，出站即上步行街。"
+      }
+    },
+    "related": "centro-comercial-el-recreo"
+  },
+  {
+    "slug": "iglesia-de-chiquinquira",
+    "address": "Avenida Andrés Bello, sector La Florida, Caracas, Venezuela",
+    "operator": "Parroquia Nuestra Señora de Chiquinquirá · Arquidiócesis de Caracas",
+    "category": "church",
+    "image": "/nearby/iglesia-de-chiquinquira.webp",
+    "source": "https://es.wikipedia.org/wiki/Iglesia_de_Nuestra_Se%C3%B1ora_de_Chiquinquir%C3%A1_(Caracas)",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Iglesia_de_La_Chiquinquira_2000_000.jpg",
+    "map": "https://www.google.com/maps/search/?api=1&query=Iglesia%20de%20Nuestra%20Se%C3%B1ora%20de%20Chiquinquir%C3%A1%2C%20Avenida%20Andr%C3%A9s%20Bello%2C%20sector%20La%20Florida%2C%20Caracas%2C%20Venezuela",
+    "locales": {
+      "es": {
+        "name": "Iglesia de Nuestra Señora de Chiquinquirá",
+        "intro": "En La Florida, el frente de ladrillo de esta iglesia ofrece una parada de arquitectura y devoción mariana a poca distancia por carretera de Maripérez.",
+        "stops": [
+          "Avenida Andrés Bello",
+          "Fachada de ladrillo",
+          "Entrada de la nave"
+        ],
+        "walk": "Empieza en la acera de la avenida y aléjate lo suficiente para mirar el conjunto. Acércate al acceso y, si hay culto, espera fuera o entra en silencio siguiendo las indicaciones de la parroquia.",
+        "hours": "Consulta a la parroquia por el horario de misas y el acceso entre celebraciones.",
+        "fees": "Consulta con la parroquia antes de organizar un grupo o una visita guiada.",
+        "look": "Desde la calle se leen la textura del ladrillo y el ritmo de los vanos. Al acercarte cambia la escala y puedes mirar cómo se organiza el acceso para el culto.",
+        "photo": "Fotografía el conjunto desde la acera opuesta únicamente después de cruzar por un paso habilitado. En el interior, pide permiso.",
+        "highlight": "La fachada de ladrillo es el punto de partida. La advocación de la Chiquinquirá explica la función devocional del templo.",
+        "directions": "Desde el teleférico, pide el templo de La Florida por la avenida Andrés Bello. Indica la parroquia para distinguirla de iglesias homónimas."
+      },
+      "en": {
+        "name": "Our Lady of Chiquinquirá Church",
+        "intro": "In La Florida, the brick front of this church makes an architecture stop and a glimpse of Marian devotion within a short drive of Maripérez.",
+        "stops": [
+          "Avenida Andrés Bello",
+          "Brick façade",
+          "Nave entrance"
+        ],
+        "walk": "Start on the avenue sidewalk and stand back to take in the whole frontage. Approach the door next and, during worship, wait outside or enter quietly following parish instructions.",
+        "hours": "Ask the parish about the Mass schedule and access between services.",
+        "fees": "Contact the parish before organising a group or a guided visit.",
+        "look": "From the street you can read the texture of the brick and the rhythm of the window openings. As you approach, notice the way the entrance is arranged for worshippers.",
+        "photo": "Photograph the full front from the opposite sidewalk after crossing at a marked crossing. Ask before taking pictures inside.",
+        "highlight": "Start with the brick frontage. The church’s Marian dedication explains its devotional role.",
+        "directions": "From the cable car, ask for the La Florida church on Avenida Andrés Bello. Specify the parish to distinguish it from churches with the same dedication."
+      },
+      "zh": {
+        "name": "奇金基拉圣母堂",
+        "intro": "拉佛罗里达区的这座砖面教堂离马里佩雷斯站车程不远，适合停下来看看建筑，也能了解本地的圣母敬礼。",
+        "stops": [
+          "安德烈斯·贝略大道",
+          "砖砌正面",
+          "中殿入口"
+        ],
+        "walk": "先站到大道的人行道上，从稍远处看教堂全貌，再走到门口。遇到礼拜，可以在外等候，或按堂区指引安静入内。",
+        "hours": "弥撒时段和礼拜之间的入场安排，可向堂区查询。",
+        "fees": "安排团体参访或导览前，请先联系堂区。",
+        "look": "隔街看砖墙的纹理和窗洞的节奏，走近之后再观察入口怎样组织礼拜人流。",
+        "photo": "走人行横道到对面人行道拍全景；室内拍照先征得同意。",
+        "highlight": "先看砖砌正面，再从教堂对奇金基拉圣母的奉献了解其礼拜用途。",
+        "directions": "从缆车站搭车，告诉司机走安德烈斯·贝略大道去拉佛罗里达的圣母堂，注明堂区以区分其他同名教堂。"
+      }
+    },
+    "related": "centro-comercial-el-recreo"
+  },
+  {
+    "slug": "centro-comercial-el-recreo",
+    "address": "Avenida Casanova con calle El Recreo, Caracas, Venezuela",
+    "operator": "Centro Comercial El Recreo",
+    "category": "shopping center",
+    "image": "/nearby/centro-comercial-el-recreo.webp",
+    "source": "https://es.wikipedia.org/wiki/Centro_Comercial_El_Recreo",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:El_Recreo_Shopping_Mall_in_Sabana_Grande.jpg",
+    "map": "https://www.google.com/maps/search/?api=1&query=Centro%20Comercial%20El%20Recreo%2C%20Avenida%20Casanova%20con%20calle%20El%20Recreo%2C%20Caracas%2C%20Venezuela",
+    "locales": {
+      "es": {
+        "name": "Centro Comercial El Recreo",
+        "intro": "El complejo de la avenida Casanova es una parada a cubierto para comer, descansar o seguir el paseo por Sabana Grande cuando cambia el tiempo.",
+        "stops": [
+          "Entrada por Casanova",
+          "Directorio interior",
+          "Salida hacia El Recreo"
+        ],
+        "walk": "Empieza en Casanova, localiza el directorio nada más entrar y decide primero dónde comer. Al salir, vuelve por la calle El Recreo si quieres retomar la visita a pie.",
+        "hours": "Consulta el horario del centro y, para cine o comida, el de cada local.",
+        "fees": "La entrada al centro comercial no requiere billete. El cine, la comida y las compras se pagan por separado.",
+        "look": "Las torres sobre la base comercial explican cómo el edificio aprovecha el paso entre Casanova y el eje peatonal de Sabana Grande.",
+        "photo": "Desde la acera de Casanova encuadra la base y las torres juntas. Consulta la política del centro para fotos interiores.",
+        "highlight": "La utilidad del centro está en combinar una pausa a cubierto con un recorrido a pie por el barrio.",
+        "directions": "Toma la línea 1 hasta Sabana Grande y sigue por la calle El Recreo hacia Casanova. En taxi indica el acceso del centro comercial en Casanova."
+      },
+      "en": {
+        "name": "El Recreo Shopping Centre",
+        "intro": "The Casanova Avenue complex offers a covered place to eat, rest or wait out a shower while exploring Sabana Grande.",
+        "stops": [
+          "Casanova entrance",
+          "Indoor directory",
+          "El Recreo exit"
+        ],
+        "walk": "Start on Casanova, locate the directory just inside and choose your food stop first. Leave by El Recreo if you want to rejoin the walking route.",
+        "hours": "Check the centre’s hours, plus separate hours for the cinema or any food outlet.",
+        "fees": "There is no admission ticket for the shopping centre. Cinema, meals and shopping are paid separately.",
+        "look": "Look up at the towers above the shopping base to see how the building occupies the space between Casanova and the pedestrian corridor.",
+        "photo": "From the Casanova sidewalk, frame the shopping base and towers together. Check the centre’s policy on interior photography.",
+        "highlight": "This is a useful covered break built into a walking day around the neighbourhood.",
+        "directions": "Take Metro Line 1 to Sabana Grande and follow Calle El Recreo toward Casanova. For a taxi, specify the shopping centre’s Casanova entrance."
+      },
+      "zh": {
+        "name": "埃尔雷克雷奥购物中心",
+        "intro": "沿萨瓦纳格兰德逛街遇到下雨，或想找个室内座位吃饭休息，可以转进卡萨诺瓦大道上的这处商业综合体。",
+        "stops": [
+          "卡萨诺瓦大道入口",
+          "室内楼层导览",
+          "埃尔雷克雷奥街出口"
+        ],
+        "walk": "从卡萨诺瓦大道进门先看楼层导览，选好用餐点再上楼。要接着步行，从埃尔雷克雷奥街方向出去即可。",
+        "hours": "查看购物中心营业时间，影院和餐饮门店各有营业安排。",
+        "fees": "进入购物中心无需门票，观影、餐饮和购物另付。",
+        "look": "抬头看商业裙房上方的塔楼，就能理解这座大楼如何占据大道和步行街之间的地块。",
+        "photo": "在卡萨诺瓦大道的人行道上把塔楼和裙房一并入镜。室内拍摄可先了解商场规定。",
+        "highlight": "适合把这处有遮蔽的休息点放进街区步行路线。",
+        "directions": "地铁 1 号线到萨瓦纳格兰德，沿埃尔雷克雷奥街往卡萨诺瓦大道走。乘车可直接定位商场的卡萨诺瓦入口。"
+      }
+    },
+    "related": "bulevar-de-sabana-grande"
+  },
+  {
+    "slug": "biblioteca-nacional-de-venezuela",
+    "address": "Foro Libertador, final de la avenida Panteón, Altagracia, Caracas, Venezuela",
+    "operator": "Instituto Autónomo Biblioteca Nacional y de Servicios de Bibliotecas",
+    "category": "library",
+    "image": "/nearby/biblioteca-nacional-de-venezuela.webp",
+    "source": "https://www.mincultura.gob.ve/noticias/biblioteca-nacional-cumple-plan-de-resguardo-de-colecciones-y-mantiene-servicios-en-linea/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:NLV_2010.JPG",
+    "map": "https://www.google.com/maps/search/?api=1&query=Biblioteca%20Nacional%20de%20Venezuela%2C%20Foro%20Libertador%2C%20final%20de%20la%20avenida%20Pante%C3%B3n%2C%20Altagracia%2C%20Caracas%2C%20Venezuela",
+    "locales": {
+      "es": {
+        "name": "Biblioteca Nacional de Venezuela",
+        "intro": "El edificio del Foro Libertador reúne la memoria impresa del país. Acércate por la avenida Panteón para leer la relación entre el conjunto monumental y el barrio de Altagracia.",
+        "stops": [
+          "Avenida Panteón",
+          "Acceso del Foro Libertador",
+          "Vista exterior de la biblioteca"
+        ],
+        "walk": "Sigue la avenida hasta el Foro y localiza el volumen de la biblioteca. Observa el edificio desde el perímetro habilitado y usa los servicios digitales si la consulta presencial no está habilitada.",
+        "hours": "Consulta el aviso de la biblioteca sobre atención presencial durante la recuperación del Foro Libertador. Sus servicios en línea siguen disponibles.",
+        "fees": "El recorrido exterior desde el espacio público es gratuito. Consulta los requisitos de reproducción o de acceso a colecciones por separado.",
+        "look": "La sede comparte el Foro Libertador con el Archivo General de la Nación. Su escala y su implantación explican por qué se concibió el conjunto como un polo documental y cívico.",
+        "photo": "Desde el lado de la avenida Panteón, usa el ancho de la calle para encuadrar el volumen de la biblioteca. Respeta los perímetros de obra.",
+        "highlight": "La biblioteca fue fundada en 1833 y conserva fondos que documentan la historia editorial del país.",
+        "directions": "Pide Foro Libertador, al final de la avenida Panteón, y pon Biblioteca Nacional como destino. Si vienes del Panteón Nacional, enlaza a pie por las vías abiertas."
+      },
+      "en": {
+        "name": "National Library of Venezuela",
+        "intro": "The Foro Libertador building holds the country’s printed memory. Approach along Avenida Panteón to see how the civic complex meets the Altagracia neighbourhood.",
+        "stops": [
+          "Avenida Panteón",
+          "Foro Libertador approach",
+          "Library exterior"
+        ],
+        "walk": "Follow the avenue to the Foro and identify the library building. View it from the open perimeter and use the online services if in-person research is unavailable.",
+        "hours": "Check the library’s in-person service notice while the Foro Libertador is being restored. Online services remain available.",
+        "fees": "Viewing the exterior from public space is free. Check requirements for reproductions or collection access separately.",
+        "look": "The library shares Foro Libertador with the National Archives. The shape and scale of the complex reflect its role as a civic and documentary centre.",
+        "photo": "Frame the library from the Avenida Panteón side and use the width of the street to show its massing. Respect construction barriers.",
+        "highlight": "Founded in 1833, the library holds collections that document Venezuela’s publishing history.",
+        "directions": "Set National Library in Foro Libertador as your destination at the end of Avenida Panteón. From the National Pantheon, connect on foot along open public streets."
+      },
+      "zh": {
+        "name": "委内瑞拉国家图书馆",
+        "intro": "自由广场建筑群里的这座图书馆保存委内瑞拉的出版记忆。沿先贤祠大道接近，可以看到大型公共建筑如何与阿尔塔格拉西亚街区衔接。",
+        "stops": [
+          "先贤祠大道",
+          "自由广场建筑群入口",
+          "国家图书馆外部"
+        ],
+        "walk": "沿大道走到建筑群，找到图书馆所在的楼体，从开放的外围观察。现场阅览服务尚未开放时，可使用线上服务。",
+        "hours": "自由广场建筑群修复期间，现场接待安排见馆方公告；线上服务仍可使用。",
+        "fees": "在公共区域看外观免费。复制资料或调阅馆藏的手续请另向馆方查询。",
+        "look": "图书馆和国家总档案馆同处这一建筑群。两座机构所在位置和楼体尺度，体现了这里作为公共文献中心的用途。",
+        "photo": "从先贤祠大道一侧借街面宽度拍整座楼，避开施工围挡。",
+        "highlight": "图书馆于 1833 年创立，馆藏呈现了委内瑞拉的出版史。",
+        "directions": "将终点设为先贤祠大道尽头自由广场建筑群中的国家图书馆。从国家先贤祠过来，可走开放的公共道路衔接。"
+      }
+    },
+    "related": "national-pantheon-of-venezuela"
+  },
+  {
+    "slug": "museo-estampa-diseno-carlos-cruz-diez",
+    "address": "Avenida Bolívar, entre Sur 11 y avenida Este 8, Caracas, Venezuela",
+    "operator": "Fundación Museos Nacionales",
+    "category": "museum",
+    "image": "/nearby/museo-estampa-diseno-carlos-cruz-diez.webp",
+    "source": "https://www.mincultura.gob.ve/noticias/el-medi-reabre-sus-puertas-con-la-exhibicion-encuentros-complementarios/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Museo_de_la_Estampa_y_del_Dise%C3%B1o.jpg",
+    "map": "https://www.google.com/maps/search/?api=1&query=Museo%20de%20la%20Estampa%20y%20el%20Dise%C3%B1o%20Carlos%20Cruz-Diez%2C%20Avenida%20Bol%C3%ADvar%2C%20entre%20Sur%2011%20y%20avenida%20Este%208%2C%20Caracas%2C%20Venezuela",
+    "locales": {
+      "es": {
+        "name": "Museo de la Estampa y el Diseño Carlos Cruz-Diez",
+        "intro": "Este museo de la avenida Bolívar reúne gráfica, diseño y estampa. Una buena forma de recorrerlo es elegir una técnica y seguir su transformación de una sala a la siguiente.",
+        "stops": [
+          "Acceso de la avenida Bolívar",
+          "Cartelera de la exposición",
+          "Salas de estampa y diseño"
+        ],
+        "walk": "Empieza por la cartelera y localiza la exposición de turno. Selecciona después dos obras de la misma técnica y compara cómo cambia el resultado según el soporte o el color.",
+        "hours": "El MEDI reabrió el 27 de noviembre de 2026. Consulta el horario vigente de la exposición antes de partir.",
+        "fees": "Consulta en la programación las condiciones de acceso a la muestra y de inscripción a talleres.",
+        "look": "El edificio de Horacio Corser se distribuye en cuatro niveles. La luz natural y los cambios de color en zonas de paso acompañan la transición entre salas.",
+        "photo": "Encuadra el museo desde la acera de la avenida Bolívar. En sala, atiende las reglas de cada muestra antes de sacar la cámara.",
+        "highlight": "Las colecciones de estampa y diseño dan claves para distinguir el proceso de impresión, el soporte y el uso final de cada pieza.",
+        "directions": "El metro Parque Carabobo, línea 1, sirve al sector. Desde la estación dirígete hacia la avenida Bolívar y busca el cruce con Sur 11."
+      },
+      "en": {
+        "name": "Carlos Cruz-Diez Museum of Print and Design",
+        "intro": "This Avenida Bolívar museum brings together graphic art, design and printmaking. Choose one process and follow how it changes from room to room.",
+        "stops": [
+          "Avenida Bolívar entrance",
+          "Exhibition board",
+          "Print and design galleries"
+        ],
+        "walk": "Start with the exhibition board to find what is showing. Then pick two works made with the same process and compare what changes with the surface or colour.",
+        "hours": "MEDI reopened on 27 November 2026. Check the current exhibition hours before travelling.",
+        "fees": "Check the programme for exhibition admission and any separate workshop registration.",
+        "look": "Horacio Corser’s building is arranged over four levels. Daylight and changes of colour in the circulation areas mark the transition between galleries.",
+        "photo": "Frame the museum from the Avenida Bolívar sidewalk. Inside, follow the photography rules posted for the specific show.",
+        "highlight": "The print and design collections help you distinguish printing technique, surface material and the object’s intended use.",
+        "directions": "Parque Carabobo on Metro Line 1 serves the area. Head toward Avenida Bolívar and look for the junction with Sur 11."
+      },
+      "zh": {
+        "name": "卡洛斯·克鲁斯-迭斯版画与设计博物馆",
+        "intro": "玻利瓦尔大道上的展馆把平面艺术、设计与版画放在一起。挑一种制作工艺，沿几间展厅追踪它怎样变化。",
+        "stops": [
+          "玻利瓦尔大道入口",
+          "展览公告",
+          "版画与设计展厅"
+        ],
+        "walk": "先看展览公告，找到当天的展览，然后选两件采用同种工艺的作品，比较承印材料或色彩改变后的效果。",
+        "hours": "馆方于 2026 年 11 月 27 日恢复开放；出发前可查看当期展览开放时间。",
+        "fees": "门票安排和工作坊的报名条件见当期活动公告。",
+        "look": "建筑师奥拉西奥·科塞尔把场馆分布于四层，过厅的自然光和色彩变化引导观众在各展厅之间转换。",
+        "photo": "从玻利瓦尔大道的人行道拍建筑；入馆后按当期展览的摄影规则行事。",
+        "highlight": "把版画和设计作品放在一起看，能分辨制作工艺、承印材料和成品用途。",
+        "directions": "乘地铁 1 号线到卡拉沃沃公园站，向玻利瓦尔大道步行，在南 11 街一带找馆舍。"
+      }
+    },
+    "related": "teatro-municipal-de-caracas"
+  },
+  {
+    "slug": "museo-de-los-ninos",
+    "address": "Avenida Bolívar, complejo Parque Central, Caracas, Venezuela",
+    "operator": "Fundación Museo de los Niños",
+    "category": "museum",
+    "image": "/nearby/museo-de-los-ninos.webp",
+    "source": "https://2001online.com/comunidad/tarifas-y-horarios-actualizados-para-visitar-el-museo-de-los-ninos-conozca-como-llegar-202681810300/amp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Museo_de_los_ni%C3%B1os_CCS.JPG",
+    "map": "https://www.google.com/maps/search/?api=1&query=Museo%20de%20los%20Ni%C3%B1os%20de%20Caracas%2C%20Avenida%20Bol%C3%ADvar%2C%20complejo%20Parque%20Central%2C%20Caracas%2C%20Venezuela",
+    "locales": {
+      "es": {
+        "name": "Museo de los Niños de Caracas",
+        "intro": "Este museo de Parque Central convierte la ciencia en actividades para hacer en familia. Reserva tiempo para repetir los experimentos que más interesen a los niños.",
+        "stops": [
+          "Acceso del museo",
+          "Áreas interactivas",
+          "Zona de salida"
+        ],
+        "walk": "Entra por el acceso señalizado del museo, pide el orden recomendado de salas según la edad del grupo y elige dos áreas antes de intentar recorrerlas todas.",
+        "hours": "Consulta el horario del museo para la fecha de tu visita. En vacaciones puede aplicar un programa distinto.",
+        "fees": "La visita es de pago. Pregunta en taquilla por el monto del día y por las condiciones de actividades especiales.",
+        "look": "Las exhibiciones interactivas conectan ideas de física, comunicación y otras ciencias con objetos que puedes manipular durante la visita.",
+        "photo": "Toma una foto de la fachada de colores desde un punto despejado de Parque Central. Dentro, consulta las reglas y evita incluir a menores de otros grupos.",
+        "highlight": "La visita funciona mejor si cada niño elige qué módulo quiere probar y explica después qué observó.",
+        "directions": "Usa la estación Parque Central del metro o pide en taxi la entrada del Museo de los Niños. El museo y el de Arte Contemporáneo tienen accesos distintos."
+      },
+      "en": {
+        "name": "Children’s Museum of Caracas",
+        "intro": "This Parque Central museum turns science into activities families can do together. Leave time to repeat the experiments that capture your children’s attention.",
+        "stops": [
+          "Museum entrance",
+          "Hands-on areas",
+          "Exit area"
+        ],
+        "walk": "Use the marked museum entrance, ask for a room order that suits your group’s age and pick two areas before trying to cover the whole building.",
+        "hours": "Check the museum’s hours for your visit date. Holiday programming can follow a different schedule.",
+        "fees": "Admission is charged. Ask the ticket desk for the day’s price and any separate terms for special activities.",
+        "look": "Hands-on exhibits connect ideas from physics, communication and other sciences with objects you can operate during the visit.",
+        "photo": "Photograph the colourful façade from an open spot in Parque Central. Check indoor rules and keep children from other groups out of your pictures.",
+        "highlight": "Let each child choose an activity and explain afterwards what happened.",
+        "directions": "Use Parque Central metro station or ask your taxi for the Children’s Museum entrance. This museum and the Contemporary Art Museum have separate entrances."
+      },
+      "zh": {
+        "name": "加拉加斯儿童博物馆",
+        "intro": "中央公园综合体里的这座博物馆把科学变成可以一家人动手做的活动。给孩子留时间，把最感兴趣的实验再试一次。",
+        "stops": [
+          "儿童博物馆入口",
+          "互动展区",
+          "出口区域"
+        ],
+        "walk": "从有标识的博物馆门口进去，按同行儿童的年龄询问参观顺序。先选两处动手展区，再决定是否继续看完。",
+        "hours": "出发前查看参观当天的营业时段，假期安排可能另有场次。",
+        "fees": "参观需购票。当天票价和特别活动的参加条件可向售票处查询。",
+        "look": "展项把物理、传播等主题变成能动手操作的装置，让孩子从操作结果理解现象。",
+        "photo": "站在中央公园开阔处拍彩色外墙。室内按馆方规定拍摄，镜头避开其他家庭的儿童。",
+        "highlight": "让每个孩子自己选一个展项，做完说说看到什么，比匆匆走过所有楼层更有收获。",
+        "directions": "搭地铁到 Parque Central 站，或请司机送到儿童博物馆入口。儿童博物馆和当代艺术博物馆各有入口。"
+      }
+    },
+    "related": "parque-central-complex"
+  },
+  {
+    "slug": "nuevo-circo-de-caracas",
+    "address": "Avenida Lecuna, parroquia San Agustín, Caracas, Venezuela",
+    "operator": "Fundarte · agenda cultural municipal",
+    "category": "heritage",
+    "image": "/nearby/nuevo-circo-de-caracas.webp",
+    "source": "https://fundarte.gob.ve/web/wp-content/uploads/2016/03/ftc2015_cata%CC%81logo.pdf#page=27",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Frente_principal.jpg",
+    "map": "https://www.google.com/maps/search/?api=1&query=Nuevo%20Circo%20de%20Caracas%2C%20Avenida%20Lecuna%2C%20parroquia%20San%20Agust%C3%ADn%2C%20Caracas%2C%20Venezuela",
+    "locales": {
+      "es": {
+        "name": "Nuevo Circo de Caracas",
+        "intro": "Desde la avenida Lecuna se reconoce la antigua plaza de toros por su arco central y sus dos remates laterales. El edificio es una parada de arquitectura de principios del siglo XX.",
+        "stops": [
+          "Metro Nuevo Circo",
+          "Acera de la avenida Lecuna",
+          "Arco central"
+        ],
+        "walk": "Sal del metro y mira primero el frente completo. Acércate al arco para leer el trabajo ornamental. Si encuentras una función programada, llega con margen para localizar su puerta.",
+        "hours": "El exterior se aprecia desde la calle. Para entrar, consulta la agenda cultural y el acceso indicado para cada actividad.",
+        "fees": "La vista exterior es gratuita. El precio de una función o visita organizada figura en la convocatoria.",
+        "look": "La planta circular conserva la lógica de una arena de 1919. En la fachada, un arco de gran luz enmarca la antigua entrada y ordena las torres laterales.",
+        "photo": "Sitúate en una acera frente al arco central, fuera de la calzada, y encuadra las dos torres juntas.",
+        "highlight": "La escala del gran arco permite reconocer el uso original del edificio desde fuera.",
+        "directions": "Usa la estación Nuevo Circo de la línea 4. En taxi, indica el edificio histórico sobre la avenida Lecuna para distinguirlo de la estación."
+      },
+      "en": {
+        "name": "Nuevo Circo of Caracas",
+        "intro": "The central arch and twin side towers identify the former bullring from Avenida Lecuna. It is a stop for early twentieth-century Caracas architecture.",
+        "stops": [
+          "Nuevo Circo metro",
+          "Avenida Lecuna sidewalk",
+          "Central arch"
+        ],
+        "walk": "Leave the metro and take in the full frontage first. Walk up to the arch to see the decorative work. If attending a scheduled event, leave time to find its designated door.",
+        "hours": "The outside can be seen from the street. For entry, consult the event programme and follow the named entrance.",
+        "fees": "Viewing the exterior is free. Any charge for an event or organised visit is listed with the event.",
+        "look": "The circular plan preserves the layout of a 1919 arena. At the front, a broad arch frames the original approach between two towers.",
+        "photo": "Stand on a sidewalk facing the central arch, clear of traffic, and frame both towers together.",
+        "highlight": "The scale of the main arch hints at the building’s original use even from outside.",
+        "directions": "Use Nuevo Circo station on Line 4. For a taxi, specify the historic building on Avenida Lecuna so you reach the venue rather than the station."
+      },
+      "zh": {
+        "name": "加拉加斯新斗牛场",
+        "intro": "在莱库纳大道上，中央大拱和两侧的塔顶标出这座旧斗牛场。它适合安排为一站二十世纪初建筑游览。",
+        "stops": [
+          "新斗牛场地铁站",
+          "莱库纳大道人行道",
+          "中央门拱"
+        ],
+        "walk": "出站先看整座正立面，再靠近门拱观察装饰。碰上已排定的演出，可以提早一点到，按活动指引找到入口。",
+        "hours": "街上可看外观。室内参观见文化活动安排，按当期指引入场。",
+        "fees": "外观免费，演出或组织参访的费用见活动公告。",
+        "look": "圆形平面延续了 1919 年竞技场的布局。正面的大跨拱门框住原入口，也把两侧塔楼连成整体。",
+        "photo": "在对着中央拱门的人行道上构图，让两座塔同框，避开车道。",
+        "highlight": "从外面看主拱门的大小，就能想象它原来怎样疏导入场人群。",
+        "directions": "搭 4 号线到新斗牛场站。打车时注明莱库纳大道上的旧斗牛场建筑，以免司机停在地铁站口。"
+      }
+    },
+    "related": "parque-central-complex"
+  },
+  {
+    "slug": "parque-carabobo",
+    "address": "Avenida México, La Candelaria, Caracas, Venezuela",
+    "operator": "Alcaldía del Municipio Libertador",
+    "category": "square",
+    "image": "/nearby/parque-carabobo.webp",
+    "source": "https://iamvenezuela.org/2015/11/fuente-parque-carabobo/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Parque_Carabobo_2000_000.jpg",
+    "map": "https://www.google.com/maps/search/?api=1&query=Parque%20Carabobo%2C%20Avenida%20M%C3%A9xico%2C%20La%20Candelaria%2C%20Caracas%2C%20Venezuela",
+    "locales": {
+      "es": {
+        "name": "Parque Carabobo",
+        "intro": "En esta plaza de La Candelaria, la fuente de Francisco Narváez muestra cómo la escultura puede organizar un espacio de paso cotidiano.",
+        "stops": [
+          "Metro Parque Carabobo",
+          "Sendero sombreado",
+          "Fuente de Narváez"
+        ],
+        "walk": "Empieza en la salida de la avenida México, busca un sendero que llegue al centro y rodea la fuente. Antes de seguir, vuelve la vista hacia el Liceo Andrés Bello para entender el marco de la plaza.",
+        "hours": "Espacio público. La luz del día facilita el recorrido y la lectura del conjunto escultórico.",
+        "fees": "Acceso gratuito desde las aceras de la plaza.",
+        "look": "El rediseño de Carlos Raúl Villanueva de los años treinta colocó un conjunto de figuras de Narváez dentro de una fuente circular. La forma permite ver la escultura al rodearla.",
+        "photo": "Encuadra las figuras desde el anillo exterior de la fuente, con los árboles como fondo.",
+        "highlight": "La fuente es una obra temprana de la colaboración entre Villanueva y Narváez en el espacio público.",
+        "directions": "Toma la línea 1 hasta Parque Carabobo y sal por la avenida México. Para la fuente, cruza al interior de la plaza por el paso señalizado más próximo."
+      },
+      "en": {
+        "name": "Parque Carabobo Square",
+        "intro": "In this La Candelaria square, Francisco Narváez’s fountain shows how sculpture can organise an everyday public space.",
+        "stops": [
+          "Parque Carabobo metro",
+          "Shaded path",
+          "Narváez fountain"
+        ],
+        "walk": "Start at the Avenida México exit, find a path to the centre and walk around the fountain. Before moving on, look back toward Liceo Andrés Bello to understand the square’s setting.",
+        "hours": "This is public space. Daylight makes it easier to explore the square and see the sculpture.",
+        "fees": "Access from the streets around the square is free.",
+        "look": "Carlos Raúl Villanueva’s 1930s redesign set Narváez’s groups of figures inside a circular basin. Walk around the rim to appreciate all sides.",
+        "photo": "Frame the figures from outside the basin with the planted square in the background.",
+        "highlight": "The fountain is an early public-space collaboration between Villanueva and Narváez.",
+        "directions": "Take Metro Line 1 to Parque Carabobo and exit onto Avenida México. Use the nearest marked crossing to reach the square."
+      },
+      "zh": {
+        "name": "卡拉沃沃公园广场",
+        "intro": "在坎德拉里亚区这座广场，弗朗西斯科·纳尔瓦埃斯的喷泉雕塑，把一个日常穿行的公共空间聚拢起来。",
+        "stops": [
+          "卡拉沃沃公园地铁站",
+          "林荫步道",
+          "纳尔瓦埃斯喷泉"
+        ],
+        "walk": "从墨西哥大道出口开始，沿步道走到广场中心，绕喷泉一圈。离开前回头看安德烈斯·贝略中学，了解广场与周边建筑的关系。",
+        "hours": "广场为公共空间。白天便于走动和细看雕塑。",
+        "fees": "可从广场周围的街道免费进入。",
+        "look": "卡洛斯·劳尔·比利亚努埃瓦在 1930 年代重新设计广场，把纳尔瓦埃斯的人物雕塑置于圆形水池。沿外圈走，可以从不同角度观察它们。",
+        "photo": "从水池外圈拍人物组像，把广场树木纳入背景。",
+        "highlight": "喷泉是比利亚努埃瓦与纳尔瓦埃斯合作塑造公共空间的早期作品。",
+        "directions": "乘 1 号线到卡拉沃沃公园站，从墨西哥大道出站。沿最近的人行横道进入广场看喷泉。"
+      }
+    },
+    "related": "candelaria-church-caracas"
+  },
+  {
+    "slug": "estadio-olimpico-ucv",
+    "address": "Ciudad Universitaria de Caracas, Universidad Central de Venezuela, Caracas, Venezuela",
+    "operator": "Universidad Central de Venezuela",
+    "category": "stadium",
+    "image": "/nearby/estadio-olimpico-ucv.webp",
+    "source": "https://es.wikipedia.org/wiki/Estadio_Ol%C3%ADmpico_de_la_Universidad_Central_de_Venezuela",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Vista_del_Ol%C3%ADmpico_de_la_UCV.jpg",
+    "map": "https://www.google.com/maps/search/?api=1&query=Estadio%20Ol%C3%ADmpico%20de%20la%20UCV%2C%20Ciudad%20Universitaria%20de%20Caracas%2C%20Universidad%20Central%20de%20Venezuela%2C%20Caracas%2C%20Venezuela",
+    "locales": {
+      "es": {
+        "name": "Estadio Olímpico de la UCV",
+        "intro": "La cubierta de tribuna y el óvalo de atletismo distinguen al Estadio Olímpico en el conjunto deportivo de la Ciudad Universitaria. En día de partido, entra por la puerta que figura en tu boleto.",
+        "stops": [
+          "Acceso a Ciudad Universitaria",
+          "Entorno del estadio",
+          "Puerta de la tribuna"
+        ],
+        "walk": "Entra al campus por un acceso habilitado y localiza el estadio de fútbol. Rodea el tramo exterior abierto y, si asistes a un encuentro, termina en la puerta indicada en tu entrada.",
+        "hours": "El acceso al interior se rige por el calendario deportivo y el horario del evento.",
+        "fees": "El paseo exterior por vías abiertas no requiere boleto. Las entradas a partidos se anuncian por separado.",
+        "look": "El edificio de Carlos Raúl Villanueva separa con claridad el óvalo de competición, la tribuna cubierta y la circulación exterior. Desde fuera, la cubierta es la mejor referencia para distinguir el conjunto.",
+        "photo": "Desde un paso habilitado, toma la tribuna de perfil para resaltar el vuelo de la cubierta. En un partido, sigue las reglas del organizador.",
+        "highlight": "Busca la relación entre la gran cubierta y el óvalo de atletismo antes de entrar al recinto.",
+        "directions": "Toma la línea 3 del metro a Ciudad Universitaria. Dentro del campus sigue hacia Estadio Olímpico; verifica la puerta si vas a un evento."
+      },
+      "en": {
+        "name": "UCV Olympic Stadium",
+        "intro": "The grandstand canopy and athletics oval identify the Olympic Stadium within University City’s sports precinct. On match day, use the gate printed on your ticket.",
+        "stops": [
+          "University City access",
+          "Stadium exterior",
+          "Grandstand gate"
+        ],
+        "walk": "Enter the university through an open campus gate and locate the football stadium. Follow the open part of the outside perimeter and, if attending a match, finish at the gate shown on your ticket.",
+        "hours": "Interior entry follows the sports calendar and the schedule for each event.",
+        "fees": "The public approach along open campus paths does not require a ticket. Match tickets are announced separately.",
+        "look": "Carlos Raúl Villanueva’s building clearly separates the competitive oval, the roofed grandstand and outdoor circulation. From outside, the canopy is the best landmark.",
+        "photo": "Use an open pedestrian path to photograph the grandstand in profile and show the canopy’s projection. During a match, follow the organiser’s rules.",
+        "highlight": "Look at how the wide canopy relates to the athletics oval before entering.",
+        "directions": "Take Metro Line 3 to Ciudad Universitaria. Once on campus, follow signs to Estadio Olímpico and check your event gate if you have a ticket."
+      },
+      "zh": {
+        "name": "委内瑞拉中央大学奥林匹克体育场",
+        "intro": "大学城体育区里，有顶主看台和椭圆田径跑道标出奥林匹克体育场。比赛日按票面所示的门入场。",
+        "stops": [
+          "大学城入口",
+          "体育场外围",
+          "主看台入口"
+        ],
+        "walk": "从开放的校门进入大学城，找到足球场，沿开放的外围步道看场馆。来看比赛的话，最后按门票找对应入口。",
+        "hours": "入内按赛事日程和单场活动时间安排。",
+        "fees": "沿开放的校园步道看外观无需门票。比赛门票见单场公告。",
+        "look": "比利亚努埃瓦的设计把椭圆竞赛场、有顶看台和外围流线分开。从外面找场馆，主看台的顶棚最醒目。",
+        "photo": "从开放的步行通道侧拍主看台，能看清顶棚向外挑出的轮廓。比赛期间按主办方规定拍摄。",
+        "highlight": "进场前先看宽大的顶棚怎样面向椭圆形跑道。",
+        "directions": "乘地铁 3 号线到大学城站，入校后前往 Estadio Olímpico。持赛事门票时核对具体入口。"
+      }
+    },
+    "related": "university-city-of-caracas"
+  },
+  {
+    "slug": "parque-aristides-rojas",
+    "address": "Avenida Andrés Bello con avenida Principal de Maripérez, Caracas, Venezuela",
+    "operator": "",
+    "category": "park",
+    "image": "/nearby/parque-aristides-rojas.webp",
+    "source": "https://fundaayc.com/2013/10/31/1961%e2%80%a2-se-inicia-la-construccion-del-parque-aristides-rojas/",
+    "photoSource": "https://fundaayc.com/2013/10/31/1961%e2%80%a2-se-inicia-la-construccion-del-parque-aristides-rojas/parque-aristides-rojas/",
+    "map": "https://www.google.com/maps/search/?api=1&query=Parque%20Ar%C3%ADstides%20Rojas%2C%20Avenida%20Andr%C3%A9s%20Bello%20con%20avenida%20Principal%20de%20Marip%C3%A9rez%2C%20Caracas%2C%20Venezuela",
+    "locales": {
+      "es": {
+        "name": "Parque Arístides Rojas",
+        "intro": "Al pie de la subida de Maripérez, este parque de barrio reúne caminos, canchas y edificios culturales junto al cruce con Andrés Bello.",
+        "stops": [
+          "Cruce con Andrés Bello",
+          "Senderos del parque",
+          "Entorno del Teatro Tilingo"
+        ],
+        "walk": "Empieza por la esquina de ambas avenidas. Sigue los senderos abiertos hacia el entorno del teatro y vuelve al mismo cruce antes de emprender la subida al teleférico.",
+        "hours": "Usa los accesos habilitados según el horario del parque. Para un espectáculo, consulta la cartelera del recinto.",
+        "fees": "El paseo por las áreas públicas se puede organizar por separado de las actividades del teatro, que tienen sus propias condiciones de acceso.",
+        "look": "El proyecto de Luis Jiménez Damas reparte senderos y espacios de encuentro alrededor de equipamientos de barrio. En los bordes, la trama verde contrasta con el tráfico de las avenidas.",
+        "photo": "Encuadra el arbolado desde una zona despejada del sendero y deja espacio a quien pasa.",
+        "highlight": "El parque es una referencia de la parte baja de Maripérez; su escala permite integrar una pausa corta al trayecto urbano.",
+        "directions": "Desde la estación del teleférico, baja en taxi por la avenida Principal de Maripérez y pide el parque en el cruce con Andrés Bello."
+      },
+      "en": {
+        "name": "Arístides Rojas Park",
+        "intro": "At the foot of the Maripérez climb, this neighbourhood park brings together paths, sports courts and cultural buildings at the Andrés Bello junction.",
+        "stops": [
+          "Andrés Bello junction",
+          "Park paths",
+          "Teatro Tilingo area"
+        ],
+        "walk": "Start at the junction of the two avenues. Follow open paths toward the theatre area, then return to the same junction before heading up to the cable car.",
+        "hours": "Use the entrances open during park hours. For a performance, consult the venue programme.",
+        "fees": "A walk through the public grounds can be planned separately from theatre activities, which have their own admission terms.",
+        "look": "Luis Jiménez Damas laid out routes and gathering spaces around neighbourhood facilities. At the edges of the park, the planting contrasts with the surrounding avenues.",
+        "photo": "Frame the trees from an open stretch of path and leave room for people passing.",
+        "highlight": "The park is a landmark in lower Maripérez and makes a short stop on a wider city visit.",
+        "directions": "From the cable car station take a taxi down Avenida Principal de Maripérez and ask for the park at the Andrés Bello junction."
+      },
+      "zh": {
+        "name": "阿里斯蒂德斯·罗哈斯公园",
+        "intro": "马里佩雷斯坡道下端，这座社区公园把步道、球场和文化设施布置在安德烈斯·贝略大道路口附近。",
+        "stops": [
+          "安德烈斯·贝略大道路口",
+          "公园步道",
+          "蒂林戈剧场一带"
+        ],
+        "walk": "从两条大道的路口开始，沿开放的步道往剧场一带走，再回到同一路口转车上坡去缆车站。",
+        "hours": "按公园时段走开放入口。安排看演出时，单独查剧场节目表。",
+        "fees": "公共区域散步与剧场活动可分开安排，演出的入场条件见各活动公告。",
+        "look": "路易斯·希梅内斯·达马斯围绕社区设施布置路径和聚集空间。公园边缘的成片树木与外侧大道形成鲜明对照。",
+        "photo": "从开阔的步道拍树冠，给经过的人留出通行空间。",
+        "highlight": "公园是马里佩雷斯下段的一个地标，适合在市区行程中安排为短暂停留。",
+        "directions": "从缆车站搭车沿马里佩雷斯主大道下坡，在安德烈斯·贝略大道路口的公园下车。"
+      }
+    },
+    "related": "los-caobos-park"
+  },
+  {
+    "slug": "sinagoga-tiferet-israel",
+    "address": "Avenida Principal de Maripérez, sector Puente Canoa, Caracas, Venezuela",
+    "operator": "Asociación Israelita de Venezuela",
+    "category": "heritage",
+    "image": "/nearby/sinagoga-tiferet-israel.webp",
+    "source": "https://aiv.org.ve/sinagogas/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Gran_Sinagoga_Tif%C3%A9ret_Israel_de_Caracas.JPG",
+    "map": "https://www.google.com/maps/search/?api=1&query=Gran%20Sinagoga%20Tif%C3%A9ret%20Israel%20de%20Marip%C3%A9rez%2C%20Avenida%20Principal%20de%20Marip%C3%A9rez%2C%20sector%20Puente%20Canoa%2C%20Caracas%2C%20Venezuela",
+    "locales": {
+      "es": {
+        "name": "Gran Sinagoga Tiféret Israel de Maripérez",
+        "intro": "En la parte baja de Maripérez, los bloques calados de la Gran Sinagoga forman una fachada moderna que se reconoce al caminar por el barrio.",
+        "stops": [
+          "Sector Puente Canoa",
+          "Vista exterior desde la acera",
+          "Continuación por Maripérez"
+        ],
+        "walk": "Acércate por la avenida Principal de Maripérez y mira el edificio desde la acera pública. Fíjate en el filtro de bloques calados y sigue el recorrido del barrio sin ocupar el acceso de fieles.",
+        "hours": "La visita propuesta es exterior. Para conocer el interior, contacta con la Asociación Israelita de Venezuela antes de ir.",
+        "fees": "Ver la fachada desde la acera es gratuito. La Asociación informa sobre las condiciones de cualquier visita coordinada.",
+        "look": "Samuel Eskenazi y José Benzaquén diseñaron el edificio que se inauguró en 1963. El concreto visto y el bloque calado adaptan un lenguaje moderno al clima de Caracas.",
+        "photo": "Observa el efecto de luz y sombra desde una acera pública. Para fotografiar el interior o a quienes acuden al culto, solicita autorización.",
+        "highlight": "La fachada de bloques calados aporta una lectura de arquitectura moderna a un paseo por la parte baja de Maripérez.",
+        "directions": "En taxi, da el nombre completo y añade Puente Canoa, Maripérez. Así llegas a este edificio y no a la sinagoga del Este en Los Palos Grandes."
+      },
+      "en": {
+        "name": "Great Tiféret Israel Synagogue in Maripérez",
+        "intro": "In lower Maripérez, the Great Synagogue’s openwork blocks form a modern frontage that is recognisable on a neighbourhood walk.",
+        "stops": [
+          "Puente Canoa area",
+          "Exterior view from the sidewalk",
+          "Onward in Maripérez"
+        ],
+        "walk": "Approach along Avenida Principal de Maripérez and view the building from the public sidewalk. Look for the openwork masonry screen and keep the entrance clear for worshippers as you continue.",
+        "hours": "The suggested stop is for the exterior. Contact the Asociación Israelita de Venezuela in advance about any interior visit.",
+        "fees": "Viewing the frontage from the public sidewalk is free. The association can advise on conditions for arranged visits.",
+        "look": "Samuel Eskenazi and José Benzaquén designed the building, which opened in 1963. Exposed concrete and openwork masonry adapt a modern vocabulary to Caracas’s climate.",
+        "photo": "See the play of light and shade from a public sidewalk. Ask permission before taking photographs inside or including worshippers.",
+        "highlight": "The openwork façade adds a modern architecture stop to a walk around lower Maripérez.",
+        "directions": "Give the full name to your taxi driver and add Puente Canoa, Maripérez. This identifies the building separately from the eastern synagogue in Los Palos Grandes."
+      },
+      "zh": {
+        "name": "马里佩雷斯蒂费雷特以色列大犹太会堂",
+        "intro": "走到马里佩雷斯下段，可以看到犹太会堂以镂空砌块组成的现代主义外墙，在街区中很容易辨认。",
+        "stops": [
+          "卡诺阿桥一带",
+          "人行道外观观察点",
+          "沿马里佩雷斯继续"
+        ],
+        "walk": "沿马里佩雷斯主大道走近，从公共人行道看建筑，留意镂空砌块的外墙。继续往前时，把入口留给前来参加礼拜的人。",
+        "hours": "这一路线从街上看外观。若要进会堂，先联系委内瑞拉以色列人协会。",
+        "fees": "从人行道观看外观免费。预约参访的条件由协会告知。",
+        "look": "建筑由萨穆埃尔·埃斯克纳西和何塞·本萨肯设计，1963 年启用。清水混凝土和镂空砌块把现代建筑形式用在加拉加斯的气候条件中。",
+        "photo": "在人行道上观察光影透过镂空墙的效果。若需在室内拍照或将礼拜者入镜，先征得同意。",
+        "highlight": "在马里佩雷斯下段步行时，可把镂空立面当作一站现代建筑参观。",
+        "directions": "打车时提供会堂全名，并注明马里佩雷斯卡诺阿桥，区分洛斯帕洛斯格兰德斯的东区同名会堂。"
+      }
+    },
+    "related": "parque-aristides-rojas"
+  },
+  {
+    "slug": "parque-los-chorros",
+    "address": "Avenida Principal de Los Chorros, Caracas, municipio Sucre, Miranda",
+    "operator": "Instituto Nacional de Parques (Inparques)",
+    "category": "park",
+    "image": "/nearby/parque-los-chorros.webp",
+    "source": "https://inparques.gob.ve/Parques%20de%20Recreacion/los-chorros.html",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Parque_Los_Chorros_003.jpg",
+    "map": "https://www.google.com/maps/search/?api=1&query=Parque%20Los%20Chorros%2C%20Avenida%20Principal%20de%20Los%20Chorros%2C%20Caracas%2C%20municipio%20Sucre%2C%20Miranda%2C%20Venezuela",
+    "locales": {
+      "zh": {
+        "name": "洛斯乔罗斯公园",
+        "intro": "在托科梅河顺山势落下的地方，加拉加斯街道的声音很快被流水盖过。沿湿润的林间步道走一圈，能同时看到石阶、过河桥和层叠的瀑布。",
+        "walk": "先在入口看开放区示意，再循铺砌步道走到跨河桥。靠近瀑布时留在有边界的观赏位置，返程按开放路径上坡。",
+        "stops": [
+          "公园入口",
+          "托科梅河步道与跨河桥",
+          "瀑布观赏点"
+        ],
+        "hours": "以 Inparques 当日公园开放安排为准。下雨改走市区展馆，并留意园门公告。",
+        "fees": "按入口当日公告办理公园入场。",
+        "look": "公园于 1971 年开放，园内步道还能见到从前庄园的水渠遗迹。青苔覆盖的石阶把过去的引水工程和现在的观水动线连起来。",
+        "photo": "从开放桥面的一侧取景，把凉绿的树冠和向下流的白水收入同一张照片。",
+        "highlight": "这里最值得留时间的是由托科梅河形成的主瀑布。",
+        "directions": "从 Los Dos Caminos 地铁站转乘汽车至 Avenida Principal de Los Chorros 的公园入口，返程仍在入口上车。",
+        "advice": "坡道和湿石阶都多，穿有防滑纹路的鞋。带孩子时先走桥和观赏点，按现场规定决定是否下水。",
+        "faq": [
+          {
+            "question": "只想看流水，适合不下水吗？",
+            "answer": "适合。走开放的河边步道和桥就能看水流，遇园方封闭请原路返回。"
+          }
+        ]
+      },
+      "en": {
+        "name": "Los Chorros Park",
+        "intro": "The sound of the Tocome River takes over as it drops down the slope. A short visit joins damp woodland paths, steps and river crossings with a view of the cascades.",
+        "walk": "Read the access notice at the gate, then take the paved paths to a bridge. Stay in the marked viewing area near the falls and return uphill along an open path.",
+        "stops": [
+          "Park entrance",
+          "Tocome river path and bridge",
+          "Waterfall viewpoint"
+        ],
+        "hours": "Follow the day's Inparques opening notice at the gate. Keep a museum in reserve for a rainy day.",
+        "fees": "Follow the admission notice at the entrance.",
+        "look": "The park opened in 1971. Look for traces of old estate water channels along the paths. The steps and channels show how the river once served the estate and now shapes the park.",
+        "photo": "Frame the white water beneath the canopy from the side of an open bridge.",
+        "highlight": "Take time at the main cascade formed by the Tocome River.",
+        "directions": "From Los Dos Caminos metro station, transfer by car to the park gate on Avenida Principal de Los Chorros. Use the entrance as your return pickup point.",
+        "advice": "Wear shoes with grip for the damp steps and sloping paths. With children, start with the bridge and viewing areas and follow posted swimming rules.",
+        "faq": [
+          {
+            "question": "Is there something to see if I stay out of the water?",
+            "answer": "Yes. The open riverside paths and bridges give you views of the water. Turn back along the marked route if any part is closed."
+          }
+        ]
+      },
+      "es": {
+        "name": "Parque Los Chorros",
+        "intro": "El río Tocome ahoga el ruido de la calle al caer por la ladera. Un recorrido corto enlaza caminerías húmedas, escalinatas y puentes con vistas a las cascadas.",
+        "walk": "Lee el aviso de acceso en la entrada y sigue la caminería empedrada hasta un puente. Quédate en la zona marcada de observación junto a la cascada y vuelve por un paso abierto cuesta arriba.",
+        "stops": [
+          "Entrada del parque",
+          "Caminería y puente sobre el Tocome",
+          "Mirador de la cascada"
+        ],
+        "hours": "Sigue el aviso del día de Inparques en la entrada. Si llueve, guarda un museo como alternativa.",
+        "fees": "Sigue las condiciones de entrada publicadas en la puerta.",
+        "look": "El parque abrió en 1971. Junto a los senderos quedan vestigios de los canales de la antigua hacienda. Las escalinatas y canales muestran cómo el agua articula el recinto desde antes de ser parque.",
+        "photo": "Desde un lado de un puente abierto, encuadra el agua blanca bajo la copa de los árboles.",
+        "highlight": "La cascada principal del río Tocome merece la parada más larga.",
+        "directions": "Desde el metro Los Dos Caminos, toma un vehículo hasta la entrada en la avenida principal de Los Chorros. Usa la misma entrada como punto de recogida.",
+        "advice": "Lleva suela con agarre por las escaleras húmedas y las pendientes. Con niños, empieza por el puente y los miradores y respeta las indicaciones sobre el baño.",
+        "faq": [
+          {
+            "question": "¿Vale la pena si prefiero no bañarme?",
+            "answer": "Sí. Los puentes y caminerías abiertos tienen vistas del agua. Si hay un cierre, vuelve por el sendero señalizado."
+          }
+        ]
+      }
+    },
+    "related": "parque-del-este"
+  },
+  {
+    "slug": "hacienda-la-trinidad",
+    "address": "Calle Rafael Rangel Sur, urbanización Sorocaima, La Trinidad, Baruta, Miranda",
+    "operator": "Asociación Civil Hacienda La Trinidad Parque Cultural",
+    "category": "museum",
+    "image": "/nearby/hacienda-la-trinidad.webp",
+    "source": "https://haciendalatrinidad.org/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Conjunto_Hacienda_La_Trinidad.jpg",
+    "map": "https://www.google.com/maps/search/?api=1&query=Hacienda%20La%20Trinidad%20Parque%20Cultural%2C%20Calle%20Rafael%20Rangel%20Sur%2C%20urbanizaci%C3%B3n%20Sorocaima%2C%20La%20Trinidad%2C%20Baruta%2C%20Miranda%2C%20Venezuela",
+    "locales": {
+      "zh": {
+        "name": "特立尼达庄园文化公园",
+        "intro": "进了索罗凯马住宅区，这座旧庄园把花园、主屋和一排干燥房连在一起。走完室外这一圈，再挑一两个展览或书店停留。",
+        "walk": "到入口先看展览安排，沿花园一侧经过主屋，再走到 Secaderos 那排相邻的小屋，挑当天开放的展厅。",
+        "stops": [
+          "文化公园入口",
+          "花园与庄园主屋",
+          "干燥房及展厅"
+        ],
+        "hours": "以文化公园当期展览公告为准。预留庭园和室内动线，展厅各按自己的时段开放。",
+        "fees": "普通展览与工作坊按各自活动公告安排。预约活动前先看清报名条件。",
+        "look": "旧庄园留下的干燥房如今各有用途，画廊、书店和设计空间都可串在同一次步行中。它在 2005 年列为巴鲁塔市文化遗产。",
+        "photo": "在干燥房外沿侧面取景，用一列屋檐的重复节奏带出庄园空间。",
+        "highlight": "看相连的小屋怎样由庄园的工作建筑改成各自独立的文化空间。",
+        "directions": "从市区乘车前往 La Trinidad 的 Sorocaima 社区，导航请写 Calle Rafael Rangel Sur 的 Hacienda La Trinidad Parque Cultural。",
+        "advice": "如果只计划停留一小时，先确定当日想看的展览，再把花园留给返程。",
+        "faq": [
+          {
+            "question": "这里是室内景点还是户外景点？",
+            "answer": "两者都能安排。主屋和干燥房之间有露天动线，展览、书店等在室内。碰上雨天可按展厅开放时段调整顺序。"
+          }
+        ]
+      },
+      "en": {
+        "name": "Hacienda La Trinidad Cultural Park",
+        "intro": "In the Sorocaima neighbourhood, gardens connect the old estate house with a row of former drying sheds. Take a lap outside first, then pick an exhibition or bookshop for a longer stop.",
+        "walk": "Check the exhibitions at the gate, walk through the garden past the house, then look for the open rooms in the row of small buildings marked Secaderos.",
+        "stops": [
+          "Cultural park entrance",
+          "Gardens and estate house",
+          "Drying sheds and galleries"
+        ],
+        "hours": "Use the cultural park's current exhibition programme. Gallery doors follow their own published hours.",
+        "fees": "Follow each exhibition or workshop listing for its entry and booking terms.",
+        "look": "Former estate sheds now house activities such as a gallery, bookshop and design venues. Baruta designated the property a site of cultural interest in 2005.",
+        "photo": "Photograph the drying sheds from the side so the sequence of rooflines shows how the buildings sit together.",
+        "highlight": "Look at how the little working buildings have taken on new and separate cultural uses.",
+        "directions": "Travel by car to Sorocaima in La Trinidad. Use Hacienda La Trinidad Parque Cultural on Calle Rafael Rangel Sur as the destination.",
+        "advice": "If you have an hour, choose an exhibition from the calendar before arriving and save the gardens for the walk out.",
+        "faq": [
+          {
+            "question": "Is this an indoor or outdoor visit?",
+            "answer": "You can do both. The house and sheds are linked by open-air paths, while exhibitions and shops have indoor rooms. On a rainy day, plan around gallery opening times."
+          }
+        ]
+      },
+      "es": {
+        "name": "Hacienda La Trinidad Parque Cultural",
+        "intro": "En la urbanización Sorocaima, el jardín reúne la casa de hacienda y una hilera de antiguos secaderos. Da primero una vuelta al aire libre y reserva tiempo para una exposición o la librería.",
+        "walk": "Consulta la agenda al entrar, bordea el jardín junto a la casa y busca las salas abiertas en las pequeñas construcciones rotuladas Secaderos.",
+        "stops": [
+          "Entrada del parque cultural",
+          "Jardín y casa de hacienda",
+          "Secaderos y salas"
+        ],
+        "hours": "Consulta la programación vigente del parque cultural. Cada sala sigue el horario de su exposición.",
+        "fees": "Sigue las condiciones de entrada e inscripción de cada exposición o taller.",
+        "look": "Los secaderos de la hacienda hoy se reparten entre una galería, una librería y espacios de diseño. La propiedad fue declarada Bien de Interés Cultural de Baruta en 2005.",
+        "photo": "Encuadra la hilera de secaderos desde un costado para mostrar el ritmo que forman los aleros.",
+        "highlight": "Fíjate en cómo cada antiguo espacio de trabajo de la hacienda tiene hoy su propio uso cultural.",
+        "directions": "Llega en vehículo a Sorocaima, en La Trinidad. Indica Hacienda La Trinidad Parque Cultural en la calle Rafael Rangel Sur como destino.",
+        "advice": "Si solo tienes una hora, elige primero la exposición en la agenda y recorre el jardín de camino a la salida.",
+        "faq": [
+          {
+            "question": "¿Es un plan bajo techo o al aire libre?",
+            "answer": "Ambos. Los senderos entre la casa y los secaderos están al aire libre. Las exposiciones y tiendas tienen salas interiores. Si llueve, organiza el paseo en torno a los horarios de las salas."
+          }
+        ]
+      }
+    },
+    "related": "plaza-alfredo-sadel"
+  },
+  {
+    "slug": "centro-de-arte-la-estancia",
+    "address": "Avenida Santa Ana, urbanización La Floresta, Caracas, municipio Chacao, Miranda",
+    "operator": "PDVSA La Estancia",
+    "category": "museum",
+    "image": "/nearby/centro-de-arte-la-estancia.webp",
+    "source": "https://mapcarta.com/es/W987392585",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Centro_de_Arte_La_Estancia%2C_Caracas.JPG",
+    "map": "https://www.google.com/maps/search/?api=1&query=Centro%20de%20Arte%20La%20Estancia%2C%20Avenida%20Santa%20Ana%2C%20urbanizaci%C3%B3n%20La%20Floresta%2C%20Caracas%2C%20municipio%20Chacao%2C%20Miranda%2C%20Venezuela",
+    "locales": {
+      "zh": {
+        "name": "拉埃斯坦西亚艺术中心",
+        "intro": "阿尔塔米拉旁的这处旧庄园把城市街道和一片花园隔开。穿过入口后先沿草地和树荫转一圈，再看展览。",
+        "walk": "从圣安娜大道进门后，先走花园里的开放小径，再绕至庄园房屋入口看当天活动。",
+        "stops": [
+          "圣安娜大道入口",
+          "庭园与喷泉",
+          "庄园建筑"
+        ],
+        "hours": "开放时段和节目按 PDVSA La Estancia 当期公告安排。",
+        "fees": "展览、演出和工作坊按各自活动的入场规则办理。",
+        "look": "艺术中心使用拉弗洛雷斯塔旧庄园。低矮的屋檐、花园和喷泉让这处场地与阿尔塔米拉街区的高楼形成鲜明对照。",
+        "photo": "从花园小径取一张横幅，把屋檐、草坪和树冠放在同一画面里。",
+        "highlight": "看展前，留几分钟从树荫下看庄园房屋与花园的关系。",
+        "directions": "搭地铁 1 号线至 Altamira，出站后沿正规人行通道往 La Floresta 的 Avenida Santa Ana，沿艺术中心围墙找入口。",
+        "advice": "把户外庭园作为短停，专程参加活动则按公告的入场时间倒推路线。",
+        "faq": [
+          {
+            "question": "和阿尔塔米拉广场能串起来吗？",
+            "answer": "可以。两处都可用 Altamira 站作起点，把广场当街区散步，把艺术中心留给庭园和当期活动。"
+          }
+        ]
+      },
+      "en": {
+        "name": "La Estancia Art Center",
+        "intro": "A former estate just off Altamira still separates the city streets from a garden. Walk the shady paths before going in to see what is on.",
+        "walk": "Go in from Avenida Santa Ana, start with the open garden paths, then circle around to the house entrance to see the day's programme.",
+        "stops": [
+          "Avenida Santa Ana entrance",
+          "Gardens and fountain",
+          "Estate building"
+        ],
+        "hours": "Follow PDVSA La Estancia's current hours and event notices.",
+        "fees": "Exhibitions, concerts and workshops follow their respective entry rules.",
+        "look": "The art centre occupies the former La Floresta estate. Low roofs, a garden and a fountain set the grounds apart from the towers around Altamira.",
+        "photo": "From a garden path, shoot across the lawn and include the roofline under the canopy.",
+        "highlight": "Spend a few minutes in the shade taking in how the house opens onto the garden.",
+        "directions": "Take Metro Line 1 to Altamira and use the marked pedestrian links to Avenida Santa Ana in La Floresta. Follow the art centre wall to its entrance.",
+        "advice": "Use the garden for a short break. For an event, work back from the announced admission time.",
+        "faq": [
+          {
+            "question": "Can I combine it with Altamira Square?",
+            "answer": "Yes. Altamira station serves both stops. Visit the square for a walk around the neighbourhood and use the centre for the gardens and current programme."
+          }
+        ]
+      },
+      "es": {
+        "name": "Centro de Arte La Estancia",
+        "intro": "Junto a Altamira, detrás de las calles de La Floresta, una antigua hacienda conserva su jardín. Camina primero bajo los árboles y deja las salas para después.",
+        "walk": "Entra por la avenida Santa Ana, recorre las caminerías abiertas y busca luego la puerta de la casa para ver la programación del día.",
+        "stops": [
+          "Entrada de la avenida Santa Ana",
+          "Jardín y fuente",
+          "Casa de hacienda"
+        ],
+        "hours": "Sigue el horario y la programación vigente de PDVSA La Estancia.",
+        "fees": "Exposiciones, conciertos y talleres tienen sus propias condiciones de entrada.",
+        "look": "El centro de arte ocupa la antigua hacienda La Floresta. Los aleros bajos, el jardín y la fuente contrastan con los edificios altos de Altamira.",
+        "photo": "Desde la caminería, haz una toma horizontal con el césped y el alero bajo los árboles.",
+        "highlight": "Dedica unos minutos a mirar cómo se abre la casa al jardín antes de entrar a la exposición.",
+        "directions": "Toma la línea 1 hasta Altamira y sigue el itinerario peatonal hacia la avenida Santa Ana, en La Floresta. Bordea el centro hasta la entrada.",
+        "advice": "Para una parada breve, ve al jardín. Si vas a una actividad, planifica el traslado a partir de su hora de ingreso.",
+        "faq": [
+          {
+            "question": "¿Se puede combinar con la plaza Altamira?",
+            "answer": "Sí. La estación Altamira sirve para ambos destinos. En la plaza recorres el barrio, y en La Estancia, el jardín y la programación del día."
+          }
+        ]
+      }
+    },
+    "related": "altamira-square"
+  },
+  {
+    "slug": "plaza-los-palos-grandes",
+    "address": "3.ª Avenida con 2.ª Transversal, Los Palos Grandes, Chacao, Miranda",
+    "operator": "Alcaldía de Chacao",
+    "category": "square",
+    "image": "/nearby/plaza-los-palos-grandes.webp",
+    "source": "https://idpc.gov.co/publicaciones/wp-content/uploads/2019/Gratuitos/Arquitectura%20y%20espacio%20urbano%20ebook.pdf#page=225",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Plaza_Los_Palos_Grandes.JPG",
+    "map": "https://www.google.com/maps/search/?api=1&query=Plaza%20Los%20Palos%20Grandes%2C%203.%C2%AA%20Avenida%20con%202.%C2%AA%20Transversal%2C%20Los%20Palos%20Grandes%2C%20Chacao%2C%20Miranda%2C%20Venezuela",
+    "locales": {
+      "zh": {
+        "name": "洛斯帕洛斯格兰德斯广场",
+        "intro": "沿住宅街走到第三大道与第二横街口，突然出现一片开敞的台阶和广场。图书馆和居民活动把这里变成街区的公共客厅。",
+        "walk": "先从第三大道看公共空间的高差，再走到中间平台，最后沿图书馆外侧回到街口。",
+        "stops": [
+          "第三大道入口",
+          "广场台阶与平台",
+          "图书馆外侧"
+        ],
+        "hours": "广场可作公共步行停留。图书馆活动和室内开放按馆方公告。",
+        "fees": "进入公共广场免费，借阅或报名活动遵循图书馆自己的规定。",
+        "look": "广场在 2010 年投入使用。邻里居民随后参与公共空间使用规则的讨论。把入口、广场和图书馆连起来看，就能理解场地怎样将阅读与过路停留放在一起。",
+        "photo": "从临街一侧拍台阶和栏杆的走向，等通行高峰过后再停下来取景。",
+        "highlight": "台阶、平台和图书馆之间构成一处层次分明的街区公共空间。",
+        "directions": "从 Miranda 地铁站出发，沿街步行到 Los Palos Grandes 的 3.ª Avenida 与 2.ª Transversal 交叉口。",
+        "advice": "晴天可当街区散步中途的休息站。计划进图书馆时，先看馆方当日安排。",
+        "faq": [
+          {
+            "question": "只想在广场休息，需要进图书馆吗？",
+            "answer": "可以直接停在广场公共区域。想借阅或参加室内活动时，再去图书馆入口。"
+          }
+        ]
+      },
+      "en": {
+        "name": "Los Palos Grandes Square",
+        "intro": "A stepped public square opens up where 3rd Avenue meets 2nd Cross Street. The library and neighbourhood activities give the block a civic meeting place.",
+        "walk": "Look at the changes in level from 3rd Avenue, head up to the middle terrace and then walk past the library back to the street.",
+        "stops": [
+          "3rd Avenue entrance",
+          "Square steps and terrace",
+          "Library exterior"
+        ],
+        "hours": "Use the public outdoor space as a walking stop. The library publishes separate activity and access hours.",
+        "fees": "The outdoor square is free. Follow library rules for borrowing or registering for an event.",
+        "look": "The square opened in 2010, and residents participated in shaping rules for the shared space. Look from the entrance up to the library to see how a reading room and a passing footpath share one block.",
+        "photo": "Take the picture from the street side to show the direction of the stairs and rails. Wait for the path to clear.",
+        "highlight": "The terraces and library create several layers of public space within a residential block.",
+        "directions": "From Miranda metro station, walk into Los Palos Grandes towards the junction of 3.ª Avenida and 2.ª Transversal.",
+        "advice": "On a sunny day, use the square as a break during a neighbourhood walk. Check the library calendar if you want to go inside.",
+        "faq": [
+          {
+            "question": "Can I sit in the square without using the library?",
+            "answer": "Yes. Use the public areas of the square for a break. Go to the library entrance for reading or indoor activities."
+          }
+        ]
+      },
+      "es": {
+        "name": "Plaza Los Palos Grandes",
+        "intro": "En la esquina de la 3.ª Avenida con la 2.ª Transversal, el barrio residencial se abre a una plaza escalonada. La biblioteca y las actividades vecinales hacen del sitio un punto de encuentro.",
+        "walk": "Observa los desniveles desde la avenida, sube a la terraza central y vuelve a la calle por el lado de la biblioteca.",
+        "stops": [
+          "Entrada por la 3.ª Avenida",
+          "Escalones y terraza de la plaza",
+          "Exterior de la biblioteca"
+        ],
+        "hours": "La plaza funciona como parada de paso al aire libre. La biblioteca indica su propio horario de acceso y actividades.",
+        "fees": "Entrar a la plaza pública es gratuito. Para préstamo o inscripción en actividades, sigue las indicaciones de la biblioteca.",
+        "look": "La plaza se abrió en 2010 y el vecindario participó en el debate sobre las reglas del espacio. Desde la entrada se ve cómo la sala de lectura y el paso peatonal comparten una sola manzana.",
+        "photo": "Desde el borde de la calle, encuadra los escalones y barandas. Espera a que se despeje el paso.",
+        "highlight": "Las terrazas y la biblioteca forman varios niveles de espacio público en una zona residencial.",
+        "directions": "Desde el metro Miranda, camina hasta el cruce de la 3.ª Avenida con la 2.ª Transversal, en Los Palos Grandes.",
+        "advice": "En un día despejado, descansa aquí durante un paseo por el barrio. Si vas a entrar a la biblioteca, mira primero su agenda.",
+        "faq": [
+          {
+            "question": "¿Puedo descansar en la plaza sin usar la biblioteca?",
+            "answer": "Sí. Usa el área pública para sentarte. Para leer o participar en una actividad interior, acércate a la entrada de la biblioteca."
+          }
+        ]
+      }
+    },
+    "related": "centro-de-arte-la-estancia"
+  },
+  {
+    "slug": "iglesia-san-jose-chacao",
+    "address": "Plaza Bolívar, casco central de Chacao, Caracas, Miranda",
+    "operator": "Parroquia San José de Chacao · Arquidiócesis de Caracas",
+    "category": "church",
+    "image": "/nearby/iglesia-san-jose-chacao.webp",
+    "source": "https://arquidiocesiscaracas.com/wp-content/uploads/2024/07/Directorio-Arquidiocesano-de-Caracas-2024-1.pdf#page=61",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Iglesia_Parroquial_De_San_Jos%C3%A9_De_Chacao.jpg",
+    "map": "https://www.google.com/maps/search/?api=1&query=Iglesia%20San%20Jos%C3%A9%20de%20Chacao%2C%20Plaza%20Bol%C3%ADvar%2C%20casco%20central%20de%20Chacao%2C%20Caracas%2C%20Miranda%2C%20Venezuela",
+    "locales": {
+      "zh": {
+        "name": "查考圣若瑟堂",
+        "intro": "这座教堂正对老查考的玻利瓦尔广场。站在广场对面，就能一次看全正门和紧贴立面的钟楼。",
+        "walk": "从广场横看立面，再走到门廊观察入口装饰。遇堂区开放且礼仪允许时，沿中殿往主祭坛方向看。",
+        "stops": [
+          "玻利瓦尔广场侧",
+          "钟楼与正立面",
+          "中殿入口"
+        ],
+        "hours": "弥撒与教堂开放时段查阅堂区公告。",
+        "fees": "公共街道和广场可免费观看外观。室内活动按堂区安排。",
+        "look": "总教区名录将堂区历史追溯至 1769 年。教堂与市政广场相邻，一边是堂区礼仪，一边是日常通行，两个空间在同一个街口相遇。",
+        "photo": "从广场一侧斜拍，把钟楼和正面入口同时纳入画面。",
+        "highlight": "钟楼与教堂正面相接，站在广场上最容易看清两者比例。",
+        "directions": "乘地铁 1 号线到 Chacao，向老查考市中心步行，目的地填写 Parroquia San José de Chacao，入口就在玻利瓦尔广场旁。",
+        "advice": "优先安排外观。遇礼拜，不在中殿通道停留或使用闪光灯。",
+        "faq": [
+          {
+            "question": "礼拜进行中可以参观中殿吗？",
+            "answer": "参加礼拜遵照堂区指引。以游览为主时，先在公共广场欣赏外观，把中殿留给开放参观的时段。"
+          }
+        ]
+      },
+      "en": {
+        "name": "San José Church, Chacao",
+        "intro": "The parish church faces Plaza Bolívar in old Chacao. The square gives you room to take in the front door and the bell tower together.",
+        "walk": "Start across the square for the façade, then approach the main doors to see the details. If the church is open to visitors, look towards the main altar from the nave.",
+        "stops": [
+          "Plaza Bolívar side",
+          "Bell tower and façade",
+          "Nave entrance"
+        ],
+        "hours": "Check the parish notice for Mass and opening hours.",
+        "fees": "The street and square give a free exterior view. Follow parish arrangements for indoor events.",
+        "look": "The archdiocesan directory dates the parish to 1769. The church and square bring parish worship and the everyday movement of a town centre together on one corner.",
+        "photo": "Shoot on an angle from the plaza side so the main entrance and bell tower share the frame.",
+        "highlight": "The distance across the square makes the proportions of the tower and façade easier to read.",
+        "directions": "Take Metro Line 1 to Chacao, walk towards the historic centre and use Parroquia San José de Chacao as your destination. The door is beside Plaza Bolívar.",
+        "advice": "Make the exterior your first stop. During worship, keep the aisle clear and put the flash away.",
+        "faq": [
+          {
+            "question": "Can I see the nave during a service?",
+            "answer": "Worshippers should follow parish guidance. Sightseers can start with the façade from the square and return to the nave during visiting hours."
+          }
+        ]
+      },
+      "es": {
+        "name": "Iglesia San José de Chacao",
+        "intro": "La iglesia parroquial mira hacia la plaza Bolívar del casco de Chacao. Desde la plaza hay espacio para ver juntos el portón central y el campanario.",
+        "walk": "Mira la fachada desde el otro lado de la plaza, luego acércate a las puertas para ver sus detalles. Si el templo recibe visitantes, mira hacia el altar mayor desde la nave.",
+        "stops": [
+          "Lado de la plaza Bolívar",
+          "Campanario y fachada",
+          "Entrada a la nave"
+        ],
+        "hours": "Consulta la cartelera parroquial para horarios de misas y acceso.",
+        "fees": "La calle y la plaza ofrecen una vista exterior gratuita. Las actividades interiores siguen la organización parroquial.",
+        "look": "El directorio arquidiocesano remonta la parroquia a 1769. La iglesia y la plaza juntan en una esquina el culto parroquial y la vida diaria del centro de Chacao.",
+        "photo": "Toma una foto oblicua desde la plaza para incluir la puerta principal y el campanario.",
+        "highlight": "La distancia desde la plaza ayuda a apreciar la proporción entre fachada y campanario.",
+        "directions": "Toma la línea 1 hasta Chacao y camina hacia el casco histórico. Busca Parroquia San José de Chacao junto a la plaza Bolívar.",
+        "advice": "Empieza por el exterior. Durante una celebración, mantén libre el pasillo y guarda el flash.",
+        "faq": [
+          {
+            "question": "¿Puedo recorrer la nave durante una misa?",
+            "answer": "Para asistir, sigue las indicaciones de la parroquia. Si vas de paseo, mira primero la fachada desde la plaza y reserva la nave para el horario de visita."
+          }
+        ]
+      }
+    },
+    "related": "plaza-bolivar-chacao"
+  },
+  {
+    "slug": "plaza-bolivar-chacao",
+    "address": "Casco central de Chacao, junto a la Iglesia San José, Caracas, Miranda",
+    "operator": "Alcaldía de Chacao",
+    "category": "square",
+    "image": "/nearby/plaza-bolivar-chacao.webp",
+    "source": "https://angelalmarza.wordpress.com/wp-content/uploads/2011/09/historiachacao1.pdf#page=164",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:PlazaBolivarDeChacao2004-8.jpg",
+    "map": "https://www.google.com/maps/search/?api=1&query=Plaza%20Bol%C3%ADvar%20de%20Chacao%2C%20Casco%20central%20de%20Chacao%2C%20junto%20a%20la%20Iglesia%20San%20Jos%C3%A9%2C%20Caracas%2C%20Miranda%2C%20Venezuela",
+    "locales": {
+      "zh": {
+        "name": "查考玻利瓦尔广场",
+        "intro": "老查考的广场被教堂和街坊店铺围住。穿过树下的步道，看玻利瓦尔纪念像怎样把老街的几条入口连到一起。",
+        "walk": "沿一侧人行道进入广场，走到中央纪念像，再绕到教堂一边看老城的街口。",
+        "stops": [
+          "老街入口",
+          "玻利瓦尔纪念像",
+          "圣若瑟堂一侧"
+        ],
+        "hours": "按白天的街区步行安排。公共活动时遵循广场现场的通行指引。",
+        "fees": "广场公共步行区域免费。",
+        "look": "广场是老查考的公共节点。走完树荫里的对角线，再看周边与教堂对接的人行道，就能读懂它为什么一直是邻里聚集的地方。",
+        "photo": "在树下从斜角拍向广场中心，等行人经过后再把画面留给纪念像与树冠。",
+        "highlight": "广场从日常通行过渡到社区停留，老查考并非只有米兰达大道上的商业街景。",
+        "directions": "搭地铁 1 号线至 Chacao，向老城步行，导航注明 Plaza Bolívar de Chacao，和加拉加斯历史中心的同名广场区分。",
+        "advice": "短停可以从一角穿到另一角。遇公共活动可沿外围步道慢慢走。",
+        "faq": [
+          {
+            "question": "这里和历史中心的玻利瓦尔广场是同一站吗？",
+            "answer": "这处在查考老城、圣若瑟堂旁。乘地铁在 Chacao 下车，地图目的地写明 Chacao。"
+          }
+        ]
+      },
+      "en": {
+        "name": "Plaza Bolívar, Chacao",
+        "intro": "The church and neighbourhood shops border this square in old Chacao. Walk under the trees to see how the monument draws together paths from the surrounding streets.",
+        "walk": "Enter from a side pavement, reach the central monument and then circle to the church side to see how the streets meet the square.",
+        "stops": [
+          "Old town street entrance",
+          "Bolívar monument",
+          "San José church side"
+        ],
+        "hours": "Plan it as a daytime walk. During a public event follow posted routes around the square.",
+        "fees": "The public pedestrian area of the square is free.",
+        "look": "Cross the shady diagonal and look back towards the church. The pavements connect everyday errands with a shared meeting place in Chacao's old centre.",
+        "photo": "From under the trees, frame the monument diagonally with some of the canopy. Wait for a gap in foot traffic.",
+        "highlight": "The square shows the everyday residential side of Chacao beyond the avenue's commercial blocks.",
+        "directions": "Take Metro Line 1 to Chacao and walk towards the historic centre. Use Plaza Bolívar de Chacao as the destination to distinguish it from the downtown Caracas square.",
+        "advice": "For a brief visit, cross from corner to corner. During an event, take the outside pavement.",
+        "faq": [
+          {
+            "question": "Is this the same Plaza Bolívar as the one downtown?",
+            "answer": "This one is in old Chacao next to San José church. Get off at Chacao and use the locality name in your map search."
+          }
+        ]
+      },
+      "es": {
+        "name": "Plaza Bolívar de Chacao",
+        "intro": "La iglesia y los comercios del barrio rodean esta plaza del casco de Chacao. Cruza bajo los árboles para ver cómo el monumento reúne los caminos de las calles aledañas.",
+        "walk": "Entra por una acera lateral, ve hasta el monumento y rodea hacia la iglesia para observar cómo llegan las calles a la plaza.",
+        "stops": [
+          "Acceso desde el casco central",
+          "Monumento a Bolívar",
+          "Costado de la iglesia San José"
+        ],
+        "hours": "Inclúyela en un paseo de día. Si hay un acto, sigue los pasos indicados en la plaza.",
+        "fees": "El espacio público peatonal de la plaza es gratuito.",
+        "look": "Cruza por la diagonal arbolada y mira hacia la iglesia. Las aceras enlazan los recorridos cotidianos con el punto de encuentro del casco central.",
+        "photo": "Desde la sombra, toma una diagonal con el monumento enmarcado por los árboles. Espera un momento de poco tránsito peatonal.",
+        "highlight": "La plaza deja ver el lado vecinal de Chacao más allá de los comercios de la avenida.",
+        "directions": "Toma la línea 1 hasta Chacao y camina hacia el casco. Indica Plaza Bolívar de Chacao para distinguirla de la plaza del centro de Caracas.",
+        "advice": "Si tienes poco tiempo, atraviesa de esquina a esquina. Durante un evento, recorre la acera perimetral.",
+        "faq": [
+          {
+            "question": "¿Es la misma plaza Bolívar que la del centro de Caracas?",
+            "answer": "Esta está en el casco de Chacao, al lado de la iglesia de San José. Baja en Chacao y usa ese nombre en la búsqueda del mapa."
+          }
+        ]
+      }
+    },
+    "related": "iglesia-san-jose-chacao"
+  },
+  {
+    "slug": "museo-del-transporte-caracas",
+    "address": "Avenida Francisco de Miranda, sector Santa Cecilia, Caracas, municipio Sucre, Miranda",
+    "operator": "Museo del Transporte Guillermo José Schael",
+    "category": "museum",
+    "image": "/nearby/museo-del-transporte-caracas.webp",
+    "source": "https://museodeltransportecaracas.blogspot.com/p/historia-del-museo.html",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Gran_Ferrocarril_Venezuela._Caracas..jpg",
+    "map": "https://www.google.com/maps/search/?api=1&query=Museo%20del%20Transporte%20Guillermo%20Jos%C3%A9%20Schael%2C%20Avenida%20Francisco%20de%20Miranda%2C%20sector%20Santa%20Cecilia%2C%20Caracas%2C%20municipio%20Sucre%2C%20Miranda%2C%20Venezuela",
+    "locales": {
+      "zh": {
+        "name": "加拉加斯交通博物馆",
+        "intro": "一台机车、一节旧车厢和一张加拉加斯城景模型，能串起公路普及以前的城市出行。交通博物馆和东部公园相邻，但要各走自己的入口。",
+        "walk": "先看铁路陈列，再找展馆地图上开放的汽车和航空区。若城市模型区开放，留到最后看道路和山区之间的关系。",
+        "stops": [
+          "圣塞西利亚入口",
+          "机车和车厢展区",
+          "城市模型与交通展陈"
+        ],
+        "hours": "馆方公布的常规开放为周日 9:00–15:00，并有岁末例行维护安排。出行前用馆方公布的联系方式确认当天场次。",
+        "fees": "馆方公布常规参观免费。团体或专题活动按当日公告安排。",
+        "look": "馆藏从铁路机车、旧汽车延伸到飞机。铁路一侧重建了车站场景，先看站台与车厢的关系，再看旧加拉加斯的模型。",
+        "photo": "从站台允许停留的一侧拍机车，保留车厢沿轨道延伸的线条。",
+        "highlight": "在同一个场地比较汽车、铁路与航空三个时期的日常出行。",
+        "directions": "地铁 1 号线坐到 Los Dos Caminos，目标是东部公园旁 Avenida Francisco de Miranda 的 Santa Cecilia 馆门。",
+        "advice": "建议把博物馆摆在当天首站。有展区维护时，按开放范围参观，再转去附近的东部公园。",
+        "faq": [
+          {
+            "question": "博物馆和东部公园共用入口吗？",
+            "answer": "分别前往各自的入口。先导航至 Museo del Transporte Guillermo José Schael，离馆后再按公园地图找开放入口。"
+          }
+        ]
+      },
+      "en": {
+        "name": "Guillermo José Schael Transport Museum",
+        "intro": "A locomotive, a railway carriage and a scale model of Caracas tell the story of how people got around before roads dominated the valley. The museum has its own entrance next to East Park.",
+        "walk": "Start with the railway collection, then use the visitor map for open car and aviation exhibits. Save the city models for the end if that room is open.",
+        "stops": [
+          "Santa Cecilia entrance",
+          "Locomotive and carriage display",
+          "City models and transport exhibits"
+        ],
+        "hours": "The museum lists ordinary Sunday visits from 9:00 to 15:00, with a year-end maintenance break. Use its published contact details to confirm the day's session before travelling.",
+        "fees": "The museum lists free ordinary admission. Follow the venue's notice for group visits or special events.",
+        "look": "The collections range from locomotives and old cars to aircraft. Look for the recreated railway station and compare the layout of the platform with the old Caracas model.",
+        "photo": "From an area open to visitors on the platform, frame the locomotive with the carriages receding behind it.",
+        "highlight": "See rail, road and air travel together at the same site.",
+        "directions": "Take Metro Line 1 to Los Dos Caminos. Look for the Santa Cecilia museum entrance on Avenida Francisco de Miranda next to East Park.",
+        "advice": "Put the museum first in the day. If work limits access to an exhibit, see the open areas and continue into nearby East Park afterwards.",
+        "faq": [
+          {
+            "question": "Do the museum and East Park share an entrance?",
+            "answer": "Use separate gates. Set your first destination to Museo del Transporte Guillermo José Schael and look for an open park gate after leaving."
+          }
+        ]
+      },
+      "es": {
+        "name": "Museo del Transporte Guillermo José Schael",
+        "intro": "Una locomotora, un vagón y una maqueta de Caracas cuentan cómo se movía el valle antes de que las vías para automóviles dominaran el paisaje. Junto al Parque del Este, el museo tiene puerta propia.",
+        "walk": "Empieza por la colección ferroviaria y busca en el plano las exhibiciones abiertas de automóviles y aviación. Si la sala está abierta, deja las maquetas para el final.",
+        "stops": [
+          "Acceso por Santa Cecilia",
+          "Exhibición de locomotoras y vagones",
+          "Maquetas y muestras de transporte"
+        ],
+        "hours": "El museo indica visitas ordinarias los domingos de 9:00 a 15:00 y un receso de mantenimiento a fin de año. Confirma la jornada por los contactos publicados antes de salir.",
+        "fees": "El museo indica entrada ordinaria gratuita. Para visitas en grupo o actividades especiales, sigue el aviso del recinto.",
+        "look": "La colección va de locomotoras y automóviles antiguos a aeronaves. Busca la réplica de una estación ferroviaria y compara el andén con el trazado de la Caracas de las maquetas.",
+        "photo": "Desde el tramo habilitado del andén, encuadra la locomotora y los vagones en perspectiva.",
+        "highlight": "En el mismo recinto puedes comparar el transporte por tren, carretera y aire.",
+        "directions": "Toma la línea 1 hasta Los Dos Caminos. Busca la entrada del museo en Santa Cecilia, en la avenida Francisco de Miranda, junto al Parque del Este.",
+        "advice": "Empieza el día por el museo. Si hay mantenimiento en alguna muestra, visita las salas abiertas y sigue al Parque del Este después.",
+        "faq": [
+          {
+            "question": "¿El museo y el Parque del Este tienen la misma entrada?",
+            "answer": "Cada recinto tiene su propio acceso. Busca primero el Museo del Transporte Guillermo José Schael y localiza después una puerta abierta del parque."
+          }
+        ]
+      }
+    },
+    "related": "parque-del-este"
+  },
+  {
+    "slug": "centro-cultural-el-hatillo",
+    "address": "Calle La Paz, frente a Plaza Bolívar, casco histórico de El Hatillo, Miranda",
+    "operator": "Centro Social y Cultural Don Henrique Antonio Eraso",
+    "category": "museum",
+    "image": "/nearby/centro-cultural-el-hatillo.webp",
+    "source": "https://iamvenezuela.org/2016/10/centro-social-y-cultural-de-el-hatillo/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Centro_Social_y_Cultural_El_Hatillo_2013_000.JPG",
+    "map": "https://www.google.com/maps/search/?api=1&query=Centro%20Social%20y%20Cultural%20de%20El%20Hatillo%2C%20Calle%20La%20Paz%2C%20frente%20a%20Plaza%20Bol%C3%ADvar%2C%20casco%20hist%C3%B3rico%20de%20El%20Hatillo%2C%20Miranda%2C%20Venezuela",
+    "locales": {
+      "zh": {
+        "name": "埃尔阿蒂约社会文化中心",
+        "intro": "玻利瓦尔广场对面的一层老宅曾叫 La Ceiba。由家宅改成社区文化中心后，这座房子依然保留着从街门进入走廊和内院的老镇格局。",
+        "walk": "先从广场朝拉帕斯街看门面，再到老宅门口看公告。当天有开放活动时，从入口循工作人员指引进入。",
+        "stops": [
+          "拉帕斯街临广场一侧",
+          "La Ceiba 老宅入口",
+          "当日活动区"
+        ],
+        "hours": "室内按中心的展览、课程和活动安排开放。外观可从广场边步道观看。",
+        "fees": "课程、演出和开放日按活动公告办理。",
+        "look": "利桑德罗·法贡德斯在 1890 年建起这座家宅。20 世纪中叶，居民争取把它用作社区活动场所，后来中心以捐赠人恩里克·安东尼奥·埃拉索命名。",
+        "photo": "从广场对面横拍整排立面，带入当年住宅与今日镇中心之间的尺度。",
+        "highlight": "这里既是老镇住宅建筑的一例，也是居民把一座房子改成公共文化空间的实例。",
+        "directions": "从加拉加斯市区乘车到埃尔阿蒂约老镇，在玻利瓦尔广场外围下车，沿步道走到 Calle La Paz 一侧的文化中心。",
+        "advice": "把室内活动定为行程锚点。若只看外观，可和广场、教堂排成同一次步行。",
+        "faq": [
+          {
+            "question": "第一次来要专程预约吗？",
+            "answer": "从街上看老宅外观可直接安排。希望参加课程或演出，出发前先查看该场活动的入场安排。"
+          }
+        ]
+      },
+      "en": {
+        "name": "El Hatillo Social and Cultural Centre",
+        "intro": "The single-storey house facing Plaza Bolívar was once known as La Ceiba. Now a community venue, it still shows the old town pattern of a street entrance, passage and courtyard.",
+        "walk": "Look towards Calle La Paz from the square, then read the notice at the house. During a public event, follow staff directions from the entrance.",
+        "stops": [
+          "Calle La Paz side of the square",
+          "Entrance to La Ceiba house",
+          "Day's activity space"
+        ],
+        "hours": "Indoor access follows the centre's exhibition, class and event programme. View the building from the public pavement at other times.",
+        "fees": "Follow each programme listing for classes, performances and open days.",
+        "look": "Lisandro Fagúndez built the house in 1890. In the mid-20th century, residents sought a permanent home for community events, and the venue was later named for donor Henrique Antonio Eraso.",
+        "photo": "Stand across the square for a broad view of the façade and its proportions within the town centre.",
+        "highlight": "The building gives you both an old town house and an example of residents adapting it for public culture.",
+        "directions": "Travel by car to El Hatillo's historic centre. Get out at the edge of Plaza Bolívar and follow the pavement to the centre on Calle La Paz.",
+        "advice": "Build your visit around an indoor event, or combine an exterior look with the church and square on one walk.",
+        "faq": [
+          {
+            "question": "Should I book before a first visit?",
+            "answer": "You can see the outside from the street. For a class or a performance, check the relevant listing before you travel."
+          }
+        ]
+      },
+      "es": {
+        "name": "Centro Social y Cultural de El Hatillo",
+        "intro": "La casa de un piso frente a la plaza Bolívar se llamó La Ceiba. Hoy es un espacio comunitario donde aún se reconoce la disposición de puerta, corredor y patio propia del casco antiguo.",
+        "walk": "Mira desde la plaza hacia la calle La Paz y acércate luego al aviso de la casa. Para actos públicos, sigue desde la entrada las indicaciones del personal.",
+        "stops": [
+          "Lado de la calle La Paz",
+          "Entrada de la casa La Ceiba",
+          "Espacio del evento del día"
+        ],
+        "hours": "El acceso interior sigue la programación de cursos, exposiciones y eventos del centro. Desde la acera pública se ve la fachada.",
+        "fees": "Consulta la ficha de cada curso, función o jornada abierta para las condiciones de ingreso.",
+        "look": "Lisandro Fagúndez construyó la casa en 1890. A mediados del siglo XX los vecinos buscaron en ella un lugar para actividades comunitarias. Con el tiempo recibió el nombre de su donante, Henrique Antonio Eraso.",
+        "photo": "Desde la plaza, haz una toma ancha de la fachada para mostrar su escala en el casco antiguo.",
+        "highlight": "El lugar ofrece un ejemplo de casa tradicional y de cómo el vecindario la adaptó a un uso cultural.",
+        "directions": "Llega en vehículo al casco histórico de El Hatillo. Baja en el perímetro de la plaza Bolívar y camina hasta el centro en la calle La Paz.",
+        "advice": "Organiza la visita en torno a un acto interior, o enlaza la fachada con la iglesia y la plaza en un mismo paseo.",
+        "faq": [
+          {
+            "question": "¿Debo reservar para una primera visita?",
+            "answer": "Puedes ver el exterior desde la calle. Para un taller o función, consulta el aviso de esa actividad antes de salir."
+          }
+        ]
+      }
+    },
+    "related": "plaza-bolivar-el-hatillo"
+  },
+  {
+    "slug": "iglesia-santa-rosalia-el-hatillo",
+    "address": "Calles Santa Rosalía y Escalona, frente a Plaza Bolívar, El Hatillo, Miranda",
+    "operator": "Parroquia Santa Rosalía de Palermo · Arquidiócesis de Caracas",
+    "category": "church",
+    "image": "/nearby/iglesia-santa-rosalia-el-hatillo.webp",
+    "source": "https://fundaayc.com/2026/09/03/1968-restauracion-de-la-iglesia-de-santa-rosalia-de-palermo-el-hatillo/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Iglesia_de_S_Rosal%C3%ADa_de_Palermo.jpg",
+    "map": "https://www.google.com/maps/search/?api=1&query=Iglesia%20Santa%20Rosal%C3%ADa%20de%20Palermo%2C%20El%20Hatillo%2C%20Calles%20Santa%20Rosal%C3%ADa%20y%20Escalona%2C%20frente%20a%20Plaza%20Bol%C3%ADvar%2C%20El%20Hatillo%2C%20Miranda%2C%20Venezuela",
+    "locales": {
+      "zh": {
+        "name": "埃尔阿蒂约圣罗萨莉娅教堂",
+        "intro": "走到玻利瓦尔广场边，这座教堂以临街的正面立住了老镇的一角。沿圣罗萨莉娅街绕向侧墙，可以看出广场与教堂的高差。",
+        "walk": "隔着广场看正面，再贴着公共步道到入口。离开时绕到圣罗萨莉娅街，从侧面观察教堂墙身。",
+        "stops": [
+          "玻利瓦尔广场外缘",
+          "教堂正面与入口",
+          "圣罗萨莉娅街侧面"
+        ],
+        "hours": "弥撒和室内参观按堂区公告。白天可把外观纳入老城步行游线。",
+        "fees": "公共步道欣赏外观免费。堂内活动依堂区门口公告。",
+        "look": "建筑师格拉西亚诺·加斯帕里尼主持的修复于 1968 年完成。广场、相邻街道和立面的关系，是从镇中心阅读这座历史教堂的起点。",
+        "photo": "从广场对侧的公共步道拍正面，留出两侧街角。",
+        "highlight": "教堂与广场、两条街的紧密联系，体现了老镇的布局。",
+        "directions": "乘车到 El Hatillo 老镇，在 Plaza Bolívar 一侧下车。教堂入口位于 Santa Rosalía 和 Escalona 两街附近。",
+        "advice": "安排礼仪以外的参观时段。室内有活动时，沿两侧街道看建筑外部也有收获。",
+        "faq": [
+          {
+            "question": "适合与哪个街区停留放在一起？",
+            "answer": "先绕玻利瓦尔广场，再从圣罗萨莉娅街一侧看教堂。文化中心在广场另一侧，可按展览时段延长散步。"
+          }
+        ]
+      },
+      "en": {
+        "name": "Santa Rosalía de Palermo Church, El Hatillo",
+        "intro": "At Plaza Bolívar, the parish façade anchors a corner of the old town. Follow Calle Santa Rosalía along the side to see how the church and the square sit at different levels.",
+        "walk": "Look at the front from across the square and follow the public pavement to the entrance. On the way out, round the corner onto Calle Santa Rosalía to see the side wall.",
+        "stops": [
+          "Plaza Bolívar edge",
+          "Church façade and entrance",
+          "Calle Santa Rosalía side"
+        ],
+        "hours": "Follow parish notices for Mass and indoor visits. The exterior fits into a daytime walk around the historic centre.",
+        "fees": "An exterior view from the public pavement is free. The parish posts details for indoor events.",
+        "look": "The restoration led by architect Graziano Gasparini finished in 1968. Start from the square to see how the façade and adjacent streets meet.",
+        "photo": "From the public path across the square, leave room in the frame for both street corners.",
+        "highlight": "The church, square and two bordering streets give you a clear view of the old town layout.",
+        "directions": "Ride to El Hatillo's historic centre and get out at Plaza Bolívar. The church is by Calle Santa Rosalía and Calle Escalona.",
+        "advice": "Plan a visit outside service time. If the church is occupied, the two surrounding streets give different exterior views.",
+        "faq": [
+          {
+            "question": "Which stops fit with the church?",
+            "answer": "Walk around Plaza Bolívar first, then approach from Calle Santa Rosalía. Check the programme at the cultural centre across the square to extend the visit."
+          }
+        ]
+      },
+      "es": {
+        "name": "Iglesia Santa Rosalía de Palermo, El Hatillo",
+        "intro": "Desde la plaza Bolívar, la fachada parroquial marca una esquina del pueblo antiguo. Recorre el costado por la calle Santa Rosalía para apreciar el desnivel entre la iglesia y la plaza.",
+        "walk": "Mira el frente desde la plaza, luego sigue la acera pública hasta el portón. Al salir, dobla hacia la calle Santa Rosalía para ver el muro lateral.",
+        "stops": [
+          "Borde de la plaza Bolívar",
+          "Fachada y entrada del templo",
+          "Costado por la calle Santa Rosalía"
+        ],
+        "hours": "Sigue los avisos de la parroquia para misas y visitas interiores. El exterior se puede incluir en un paseo diurno por el casco.",
+        "fees": "La vista desde la acera es gratuita. Para actos interiores sigue el aviso parroquial.",
+        "look": "La restauración dirigida por el arquitecto Graziano Gasparini terminó en 1968. La plaza permite leer cómo se encuentran la fachada y las calles contiguas.",
+        "photo": "Desde la acera al otro lado de la plaza, deja espacio para las dos esquinas en la misma foto.",
+        "highlight": "La relación entre iglesia, plaza y calles permite entender el trazado del casco antiguo.",
+        "directions": "Llega en vehículo al casco histórico de El Hatillo y baja en la plaza Bolívar. El templo queda cerca del cruce de Santa Rosalía con Escalona.",
+        "advice": "Reserva la visita para fuera de los oficios. Si hay un acto dentro, disfruta de las distintas vistas desde las dos calles contiguas.",
+        "faq": [
+          {
+            "question": "¿Qué parada combina con el templo?",
+            "answer": "Rodea primero la plaza Bolívar y acércate por Santa Rosalía. Para alargar el paseo, mira la programación del centro cultural al otro lado de la plaza."
+          }
+        ]
+      }
+    },
+    "related": "plaza-bolivar-el-hatillo"
+  },
+  {
+    "slug": "plaza-bolivar-el-hatillo",
+    "address": "Calles La Paz, Santa Rosalía, Bolívar y Escalona, casco histórico de El Hatillo, Miranda",
+    "operator": "Alcaldía de El Hatillo",
+    "category": "square",
+    "image": "/nearby/plaza-bolivar-el-hatillo.webp",
+    "source": "https://iamvenezuela.org/2016/10/plaza-bolivar-de-el-hatillo/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Bolivar_Square_in_El_Hatillo.jpg",
+    "map": "https://www.google.com/maps/search/?api=1&query=Plaza%20Bol%C3%ADvar%20de%20El%20Hatillo%2C%20Calles%20La%20Paz%2C%20Santa%20Rosal%C3%ADa%2C%20Bol%C3%ADvar%20y%20Escalona%2C%20casco%20hist%C3%B3rico%20de%20El%20Hatillo%2C%20Miranda%2C%20Venezuela",
+    "locales": {
+      "zh": {
+        "name": "埃尔阿蒂约玻利瓦尔广场",
+        "intro": "几条老街在斜坡广场边会合。循树荫下的步道走到玻利瓦尔站像，再停下来辨认文化中心和对面的教堂。",
+        "walk": "在广场一角下车后沿外围走，找进入中央圆形空间的路径。看完雕像，再从通向低处的一角看整片广场的坡势。",
+        "stops": [
+          "拉帕斯街与广场交界",
+          "玻利瓦尔站像",
+          "广场另一侧老街"
+        ],
+        "hours": "广场适合纳入白天的老城散步。市政活动期间按现场动线通行。",
+        "fees": "广场公共空间免费进入。",
+        "look": "广场从前曾称大广场、王家广场和埃斯卡洛纳广场，1952 年改为现名。现有站像在 2003 年安放，和高低不一的老街是两条看点。",
+        "photo": "在较低一侧的树荫里取景，利用坡度带出中央雕像和高处街角。",
+        "highlight": "完整走过这座有坡度的广场，就能快速读懂埃尔阿蒂约老镇的道路格局。",
+        "directions": "开车或乘出租车至 El Hatillo 老城，搜索 Plaza Bolívar de El Hatillo，步行从 Calle La Paz 或邻街进入。",
+        "advice": "照顾膝盖和推车时先走广场外围的人行道，到中央前留心坡度与铺石。",
+        "faq": [
+          {
+            "question": "几分钟内怎样看广场最有收获？",
+            "answer": "走一条树荫下的对角线，看过中央雕像再沿另一侧街道离开，比站在同一个街口照相更能看清整个布局。"
+          }
+        ]
+      },
+      "en": {
+        "name": "Plaza Bolívar, El Hatillo",
+        "intro": "Several old streets converge around a sloping square. Follow the shaded paths to the standing statue of Bolívar, then pick out the cultural centre and parish church around the edges.",
+        "walk": "Start at one corner and take the outer pavement to a path into the central circle. After the statue, look uphill from a lower corner to see the full slope.",
+        "stops": [
+          "Calle La Paz corner",
+          "Standing statue of Bolívar",
+          "Historic street on the far side"
+        ],
+        "hours": "Visit during a daytime walk. Follow any routes posted for civic events.",
+        "fees": "The public square is free to enter.",
+        "look": "The square had several former names, including Plaza Mayor, Plaza Real and Plaza Escalona, before taking the Bolívar name in 1952. The current standing figure was installed in 2003.",
+        "photo": "Shoot from the shade on the lower side so the slope puts the monument in front of the higher street corner.",
+        "highlight": "Crossing the entire slope is a quick way to see how the historic town's streets fit together.",
+        "directions": "Travel by car to historic El Hatillo and choose Plaza Bolívar de El Hatillo in your map. Enter on foot from Calle La Paz or a neighbouring street.",
+        "advice": "With a stroller or sore knees, start on the perimeter pavement and check the slope and paving before crossing the centre.",
+        "faq": [
+          {
+            "question": "What should I do if I only have a few minutes?",
+            "answer": "Cross one shady diagonal, look at the central statue and leave by a different street. You will see more of the layout than from one corner."
+          }
+        ]
+      },
+      "es": {
+        "name": "Plaza Bolívar de El Hatillo",
+        "intro": "Varias calles del casco antiguo se juntan en esta plaza en pendiente. Camina por las sendas arboladas hasta la estatua de Bolívar y localiza después el centro cultural y la iglesia.",
+        "walk": "Desde una esquina toma primero la acera perimetral y luego una vereda hacia el círculo central. Al salir, mira desde la esquina más baja para leer la pendiente entera.",
+        "stops": [
+          "Esquina de la calle La Paz",
+          "Estatua pedestre de Bolívar",
+          "Calle histórica del lado opuesto"
+        ],
+        "hours": "Inclúyela en un paseo diurno. Si hay un acto municipal, sigue los pasos señalizados.",
+        "fees": "La plaza pública es de acceso gratuito.",
+        "look": "Antes de adoptar el nombre actual en 1952, la plaza se llamó Mayor, Real y Escalona, entre otros nombres. La figura pedestre actual se instaló en 2003.",
+        "photo": "Fotografía desde la sombra del lado bajo para que la pendiente sitúe el monumento frente a la esquina alta.",
+        "highlight": "Al atravesar la pendiente se entiende enseguida cómo se conectan las calles del casco.",
+        "directions": "Llega en vehículo al casco histórico y selecciona Plaza Bolívar de El Hatillo en el mapa. Entra a pie por La Paz o alguna calle contigua.",
+        "advice": "Con coche de bebé o molestias de rodilla, empieza por la acera del perímetro y evalúa la inclinación y el adoquín antes de cruzar.",
+        "faq": [
+          {
+            "question": "¿Cómo la recorro en pocos minutos?",
+            "answer": "Cruza por una diagonal con sombra, detente ante la estatua y sal por otra calle. Así ves la distribución de la plaza desde dos lados."
+          }
+        ]
+      }
+    },
+    "related": "centro-cultural-el-hatillo"
+  },
+  {
+    "slug": "plaza-alfredo-sadel",
+    "address": "Avenida Principal de Las Mercedes, Baruta, Caracas, Miranda",
+    "operator": "Alcaldía de Baruta",
+    "category": "square",
+    "image": "/nearby/plaza-alfredo-sadel.webp",
+    "source": "https://alcaldiabaruta.gob.ve/turismo/plaza-alfredo-sadel/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Plaza_Alfredo_Sadel%2C_Baruta.jpg",
+    "map": "https://www.google.com/maps/search/?api=1&query=Plaza%20Alfredo%20Sadel%2C%20Avenida%20Principal%20de%20Las%20Mercedes%2C%20Baruta%2C%20Caracas%2C%20Miranda%2C%20Venezuela",
+    "locales": {
+      "zh": {
+        "name": "阿尔弗雷多·萨德尔广场",
+        "intro": "拉斯梅塞德斯主干道旁留出一块敞开的活动空间。市集、演出与赛事转播会改变广场的动线，日常散步时更容易看清开阔铺地和周围街区的关系。",
+        "walk": "从主大道的人行道看广场整体，再循开放步道进入。若有搭台或展位，沿外围通道走到另一侧。",
+        "stops": [
+          "拉斯梅塞德斯主大道一侧",
+          "活动广场中央",
+          "沿街步道"
+        ],
+        "hours": "平日按白天散步安排。市集、演出和户外转播依巴鲁塔市活动公告举行。",
+        "fees": "广场公共步行区域免费。活动入场依主办方公告。",
+        "look": "广场以委内瑞拉歌唱家、作曲家阿尔弗雷多·萨德尔命名。它的中央空间可作市集和露天演出场地，适合配上不同的活动计划再访。",
+        "photo": "在沿街的一角拍广场长边，让开阔铺地与街道形成对照。",
+        "highlight": "广场的变化在于活动：书展、美食节或演出，都会让同一个开阔空间产生不同的游览路线。",
+        "directions": "乘车到 Avenida Principal de Las Mercedes，在巴鲁塔的 Plaza Alfredo Sadel 下车。沿人行道从标示的入口进入广场。",
+        "advice": "先决定是看广场的日常空间还是参加活动。大型活动离场可约在邻近且允许车辆停靠的街口会合。",
+        "faq": [
+          {
+            "question": "想看户外表演，什么时候来合适？",
+            "answer": "按市政府与主办方公布的场次前往。只想看看广场和街区，可在活动搭建之外的白天走一圈。"
+          }
+        ]
+      },
+      "en": {
+        "name": "Alfredo Sadel Square",
+        "intro": "Just off the main avenue in Las Mercedes, this open event space changes character with markets, performances and outdoor screenings. On an ordinary day you can see how the plaza's broad paving meets the surrounding streets.",
+        "walk": "Take in the whole square from the avenue, then enter along the open footpath. If the stage or stalls are being set up, use the outer route to cross.",
+        "stops": [
+          "Main avenue side",
+          "Centre of the event plaza",
+          "Street-side pavement"
+        ],
+        "hours": "Visit during a daytime walk. Fairs, performances and screenings follow Baruta's event listings.",
+        "fees": "Public pedestrian areas are free. Specific events follow the organiser's admission rules.",
+        "look": "The square honours Venezuelan singer and composer Alfredo Sadel. Its large central surface makes room for markets and open-air music, giving repeat visits a different focus.",
+        "photo": "From a street corner, frame the long side of the square to show the gap between the open paving and the street edge.",
+        "highlight": "A book fair, food market or concert each turns the same open space into a different walking route.",
+        "directions": "Travel to Avenida Principal de Las Mercedes and use Plaza Alfredo Sadel, Baruta as the destination. Approach on the street pavement and enter at the marked opening.",
+        "advice": "Decide first whether you want the everyday square or the programme. After a major event, arrange to meet your ride at a nearby street where stopping is allowed.",
+        "faq": [
+          {
+            "question": "When should I come for an outdoor performance?",
+            "answer": "Use the performance time listed by the municipality or event organiser. To see the square itself, take a daytime lap when the centre is clear."
+          }
+        ]
+      },
+      "es": {
+        "name": "Plaza Alfredo Sadel",
+        "intro": "Junto a la avenida principal de Las Mercedes se abre un espacio que cambia con las ferias, conciertos y transmisiones al aire libre. En un día sin evento se ve mejor la relación entre la explanada y el barrio.",
+        "walk": "Mira el conjunto desde la avenida y entra por el paso peatonal abierto. Si hay tarima o puestos en montaje, cruza por el perímetro.",
+        "stops": [
+          "Lado de la avenida principal",
+          "Centro de la explanada",
+          "Acera junto a la calle"
+        ],
+        "hours": "Pásate durante un paseo de día. Las ferias, conciertos y proyecciones siguen la programación de Baruta.",
+        "fees": "El paso por la plaza pública es gratuito. Los eventos se rigen por el anuncio de su organizador.",
+        "look": "La plaza honra al cantante y compositor venezolano Alfredo Sadel. Su explanada central da espacio a las ferias y conciertos, con un motivo distinto para cada visita.",
+        "photo": "Desde una esquina de la calle, encuadra el lado largo de la plaza para mostrar el contraste entre la explanada y el borde urbano.",
+        "highlight": "Una feria de libros, un mercado gastronómico y un concierto generan recorridos diferentes en el mismo recinto.",
+        "directions": "Llega a la avenida principal de Las Mercedes y selecciona Plaza Alfredo Sadel, Baruta. Entra desde la acera por el paso habilitado.",
+        "advice": "Decide si quieres ver la plaza en un día normal o asistir a un acto. Al salir de un evento grande, acuerda un punto cercano donde el vehículo pueda detenerse.",
+        "faq": [
+          {
+            "question": "¿Cuándo conviene venir para un espectáculo al aire libre?",
+            "answer": "Guíate por el horario del municipio o del organizador. Si buscas ver la plaza en sí, da una vuelta de día cuando la explanada esté despejada."
+          }
+        ]
+      }
+    },
+    "related": "hacienda-la-trinidad"
   }
 ]
