@@ -1,0 +1,81 @@
+import type { Locale } from "@/i18n/translations";
+
+const officials: Record<string, [string, string]> = {
+  "Arquidiócesis de Caracas": ["Archdiocese of Caracas", "天主教加拉加斯总教区"],
+  "Alcaldía del Municipio Libertador de Caracas": ["Libertador Municipality, Caracas", "加拉加斯解放者市政府"],
+  "Alcaldía del Municipio Libertador": ["Libertador Municipality", "解放者市政府"],
+  "Alcaldía de Caracas, Municipio Libertador": ["Caracas Mayor’s Office, Libertador Municipality", "加拉加斯市政府（解放者市）"],
+  "Casa Natal del Libertador": ["Birthplace of the Liberator museum", "解放者故居博物馆"],
+  "Panteón Nacional de Venezuela": ["National Pantheon of Venezuela", "委内瑞拉国家万神殿"],
+  "Asamblea Nacional de Venezuela": ["National Assembly of Venezuela", "委内瑞拉国民议会"],
+  "Iglesia de San Francisco, Arquidiócesis de Caracas": ["Church of San Francisco, Archdiocese of Caracas", "天主教加拉加斯总教区圣弗朗西斯科教堂"],
+  "Teatro Municipal de Caracas": ["Caracas Municipal Theatre", "加拉加斯市立剧院"],
+  "Teatro Nacional de Caracas": ["Caracas National Theatre", "加拉加斯国家剧院"],
+  "Fundación Teatro Teresa Carreño": ["Teresa Carreño Theatre Foundation", "特蕾莎·卡雷尼奥剧院基金会"],
+  "Fundación Museos Nacionales": ["National Museums Foundation", "国家博物馆基金会"],
+  "Parque Los Caobos": ["Los Caobos Park", "洛斯考沃斯公园"],
+  "Universidad Central de Venezuela": ["Central University of Venezuela", "委内瑞拉中央大学"],
+  "Plaza Venezuela": ["Plaza Venezuela", "委内瑞拉广场"],
+  "Instituto Nacional de Parques (INPARQUES)": ["National Parks Institute (INPARQUES)", "委内瑞拉国家公园管理局（INPARQUES）"],
+  "Instituto Nacional de Parques (Inparques)": ["National Parks Institute (INPARQUES)", "委内瑞拉国家公园管理局（INPARQUES）"],
+  "Alcaldía de Chacao": ["Chacao Municipality", "查考市政府"],
+  "Inmobiliaria Parque Central": ["Parque Central Property Company", "中央公园物业公司"],
+  "Mezquita Ibrahim Al-Ibrahim de Caracas": ["Ibrahim Al-Ibrahim Mosque, Caracas", "加拉加斯易卜拉欣清真寺"],
+  "Paseo Los Próceres": ["Los Próceres Promenade", "英雄大道"],
+  "Asociación Venezolana Amigos del Arte Colonial": ["Venezuelan Friends of Colonial Art Association", "委内瑞拉殖民艺术之友协会"],
+  "Parque Ezequiel Zamora": ["Ezequiel Zamora Park", "埃塞基耶尔·萨莫拉公园"],
+  "Ateneo de Caracas": ["Caracas Athenaeum", "加拉加斯雅典娜文化中心"],
+  "Hotel Humboldt": ["Hotel Humboldt", "洪堡酒店"],
+  "San José de Galipán": ["San José de Galipán", "圣何塞·德加利潘"],
+  "Ministerio del Poder Popular para Relaciones Exteriores": ["Ministry of Foreign Affairs", "委内瑞拉外交部"],
+  "Parroquia Basílica Santa Teresa, Arquidiócesis de Caracas": ["Santa Teresa Basilica parish, Archdiocese of Caracas", "天主教加拉加斯总教区圣特雷莎圣殿堂区"],
+  "Parroquia El Sagrario de Catedral, Arquidiócesis de Caracas": ["El Sagrario cathedral parish, Archdiocese of Caracas", "天主教加拉加斯总教区主教座堂圣体堂区"],
+  "Gran Misión Viva Venezuela Mi Patria Querida, Ministerio del Poder Popular para la Cultura": ["Viva Venezuela Mi Patria Querida programme, Ministry of Culture", "委内瑞拉文化部「祖国万岁」文化计划"],
+  "Instituto del Patrimonio Cultural": ["Cultural Heritage Institute", "委内瑞拉文化遗产研究所"],
+  "Gobierno del Distrito Capital": ["Capital District Government", "首都区政府"],
+  "Parroquia Nuestra Señora de La Candelaria, Arquidiócesis de Caracas": ["Our Lady of La Candelaria parish, Archdiocese of Caracas", "天主教加拉加斯总教区坎德拉里亚圣母堂区"],
+  "Ministerio del Poder Popular para la Cultura": ["Ministry of Culture", "委内瑞拉文化部"],
+  "Alcaldía de Caracas y PDVSA La Estancia": ["Caracas Mayor’s Office and PDVSA La Estancia", "加拉加斯市政府与 PDVSA 拉埃斯坦西亚文化机构"],
+  "Parroquia Nuestra Señora de Chiquinquirá · Arquidiócesis de Caracas": ["Our Lady of Chiquinquirá parish, Archdiocese of Caracas", "天主教加拉加斯总教区奇金基拉圣母堂区"],
+  "Centro Comercial El Recreo": ["El Recreo Shopping Centre", "埃尔雷克雷奥购物中心"],
+  "Instituto Autónomo Biblioteca Nacional y de Servicios de Bibliotecas": ["Autonomous Institute of the National Library and Library Services", "委内瑞拉国家图书馆与图书馆服务自治机构"],
+  "Fundación Museo de los Niños": ["Children’s Museum Foundation", "儿童博物馆基金会"],
+  "Fundarte · agenda cultural municipal": ["Fundarte, municipal cultural programme", "市政府文化艺术基金会（Fundarte）"],
+  "Asociación Israelita de Venezuela": ["Israelite Association of Venezuela", "委内瑞拉犹太人协会"],
+  "Asociación Civil Hacienda La Trinidad Parque Cultural": ["Hacienda La Trinidad Cultural Park Association", "拉特立尼达庄园文化公园协会"],
+  "PDVSA La Estancia": ["PDVSA La Estancia", "PDVSA 拉埃斯坦西亚文化机构"],
+  "Parroquia San José de Chacao · Arquidiócesis de Caracas": ["San José de Chacao parish, Archdiocese of Caracas", "天主教加拉加斯总教区查考圣若瑟堂区"],
+  "Fundación Museo del Transporte": ["Transport Museum Foundation", "交通博物馆基金会"],
+  "Centro Social y Cultural Don Henrique Antonio Eraso": ["Don Henrique Antonio Eraso Social and Cultural Centre", "恩里克·安东尼奥·埃拉索社会文化中心"],
+  "Parroquia Santa Rosalía de Palermo · Arquidiócesis de Caracas": ["Santa Rosalía de Palermo parish, Archdiocese of Caracas", "天主教加拉加斯总教区巴勒莫圣罗萨莉娅堂区"],
+  "Alcaldía de El Hatillo": ["El Hatillo Municipality", "埃尔阿蒂略市政府"],
+  "Alcaldía de Baruta": ["Baruta Municipality", "巴鲁塔市政府"],
+  "Alcaldía de Caracas": ["Caracas Mayor’s Office", "加拉加斯市政府"],
+};
+
+export function localOperator(name: string, locale: Locale) {
+  return locale === "es" ? name : officials[name]?.[locale === "en" ? 0 : 1] ?? name;
+}
+
+export const visitContacts = {
+  "plaza-venezuela": {
+    es: "Para actividades en la plaza, sigue la convocatoria y los accesos publicados por el organizador.",
+    en: "For events on the square, use the organizer’s announcement and designated entrances.",
+    zh: "参加广场活动时，按活动主办方公布的时间和入口到场。",
+  },
+  galipan: {
+    es: "Cada finca, restaurante y posada organiza sus propias visitas en San José de Galipán.",
+    en: "Each farm, restaurant and guesthouse handles its own visits in San José de Galipán.",
+    zh: "圣何塞·德加利潘的农庄、餐馆和客栈分别安排自己的接待。",
+  },
+  "paseo-el-calvario": {
+    es: "Para entrar al parque Ezequiel Zamora, sigue los accesos habilitados y los avisos junto a la escalinata.",
+    en: "For Ezequiel Zamora Park, use the open entrances and follow the notices at the stairs.",
+    zh: "进入埃塞基耶尔·萨莫拉公园时，走开放入口并留意阶梯旁的公告。",
+  },
+  "paseo-los-proceres": {
+    es: "La Alcaldía de Caracas realiza el mantenimiento del paseo. Las ceremonias y los espacios militares tienen sus propios accesos.",
+    en: "The Caracas Mayor’s Office maintains the promenade. Ceremonies and military facilities have separate entrances.",
+    zh: "加拉加斯市政府负责纪念步道的维护。仪式场地和军事设施有各自的入口。",
+  },
+} satisfies Record<string, Record<Locale, string>>;

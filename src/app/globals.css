@@ -1071,3 +1071,7 @@ body {
   border-radius:2px;
   box-shadow:0 2px 12px rgba(0,0,0,.04);
 }
+.guide-hero-hours {max-width:42rem;margin:.5rem auto 0;font-size:.9rem;color:#fff}
+.place-guide #basic-information,.place-guide #hours {scroll-margin-top:5rem}
+.place-guide .hero-title {font-size:clamp(2.65rem,8vw,6rem);overflow-wrap:break-word}
+.place-guide .hero-subtitle {margin-bottom:1.5rem}

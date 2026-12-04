@@ -1,0 +1,2056 @@
+{
+  "caracas-cathedral": {
+    "es": {
+      "about": "La catedral combina una nave principal con capillas que conservan la memoria religiosa y familiar de Caracas. El campanario identifica el templo desde el perímetro de la antigua plaza mayor.",
+      "advice": "Comienza frente a la torre y luego desplázate hacia la puerta para entender la posición de la nave respecto a la plaza.",
+      "before": "Si hay misa, deja libres los bancos y la circulación hacia el altar; las capillas se recorren según el acceso del día.",
+      "stay": "Si tu primera parada es la catedral, busca alojamiento en el centro con salida hacia Capitolio; desde el metro completa el tramo a pie.",
+      "faq": [
+        {
+          "question": "¿Dónde se ve mejor la torre?",
+          "answer": "Desde el lado de la plaza frente a la fachada, con espacio para abarcar su altura."
+        },
+        {
+          "question": "¿La entrada al Museo Sacro es la misma?",
+          "answer": "El Museo Sacro tiene su propia puerta junto a la esquina de la Torre."
+        }
+      ],
+      "hours": "La parroquia publica misas de martes a viernes 11:30, sábado 12:30, domingo 9:00 y 11:30. El culto tiene prioridad sobre la visita."
+    },
+    "en": {
+      "about": "The main nave and side chapels preserve stories of worship and Caracas families. The bell tower identifies the cathedral from the edge of what was once the main square.",
+      "advice": "Start opposite the tower, then move towards the doorway to see how the nave meets the square.",
+      "before": "During Mass, keep pews and circulation to the altar clear. Follow the day’s access arrangements for side chapels.",
+      "stay": "For a cathedral-first morning, choose a base with access to Capitolio and walk the last stretch from the metro.",
+      "faq": [
+        {
+          "question": "Where can I see the full tower?",
+          "answer": "Stand on the side of the square facing the cathedral so there is room to take in its height."
+        },
+        {
+          "question": "Do I use the same door for the Sacred Art Museum?",
+          "answer": "The museum has its own door beside Esquina de la Torre."
+        }
+      ],
+      "hours": "The parish lists Mass Tuesday to Friday at 11:30 am, Saturday at 12:30 pm and Sunday at 9 and 11:30 am. Worship takes priority over sightseeing."
+    },
+    "zh": {
+      "about": "主中殿与侧边小堂保留了不同年代的礼拜和家族纪念历史。从昔日主广场边缘，就能凭钟楼认出座堂。",
+      "advice": "先站到钟楼对面，再往入口走，看看中殿如何朝向广场。",
+      "before": "遇到弥撒时给座席和通往祭坛的过道留出空间，小堂按当天开放情况参观。",
+      "stay": "若一早先看座堂，可选方便到达 Capitolio 站的老城住宿，出地铁后步行。",
+      "faq": [
+        {
+          "question": "在哪里能看清完整钟楼？",
+          "answer": "站在广场上面向座堂，留出足够距离看塔楼全高。"
+        },
+        {
+          "question": "宗教艺术博物馆也从这里进吗？",
+          "answer": "博物馆有独立入口，在 Esquina de la Torre 街角旁。"
+        }
+      ],
+      "hours": "堂区公布的弥撒时间为周二至周五 11:30、周六 12:30、周日 9:00 和 11:30。参观配合礼拜时段。"
+    }
+  },
+  "plaza-bolivar-caracas": {
+    "es": {
+      "about": "La plaza ocupa la antigua Plaza Mayor. La estatua ecuestre de Bolívar y las fachadas de la catedral, la Casa Amarilla y el Palacio Municipal permiten leer sucesivas etapas de la ciudad alrededor de la misma manzana.",
+      "advice": "Haz un giro completo desde la estatua antes de escoger qué edificio visitar; cada esquina ofrece una vista distinta de la plaza.",
+      "before": "Cuando haya un acto cívico, utiliza el borde peatonal que quede abierto y deja libres los itinerarios señalizados.",
+      "stay": "Una base entre Capitolio y La Hoyada te permite visitar la plaza temprano y continuar a pie a San Jacinto.",
+      "faq": [
+        {
+          "question": "¿Cuánto tiempo conviene reservar?",
+          "answer": "Una vuelta corta permite ver la estatua y los edificios; reserva más tiempo si vas a entrar a la catedral o al Museo Sacro."
+        },
+        {
+          "question": "¿Dónde empieza el paseo hacia el Panteón?",
+          "answer": "Sal por el lado norte y encamina el recorrido hacia el Bulevar Panteón."
+        }
+      ]
+    },
+    "en": {
+      "about": "The square occupies the old Plaza Mayor. Bolívar’s equestrian statue and the façades of the cathedral, Casa Amarilla and Municipal Palace bring different chapters of the city together around one block.",
+      "advice": "Make a full circuit from the statue before choosing which building to visit. Each corner frames the square differently.",
+      "before": "During civic events, use the accessible pedestrian edge and keep marked routes clear.",
+      "stay": "A base between Capitolio and La Hoyada lets you visit the square early and continue on foot to San Jacinto.",
+      "faq": [
+        {
+          "question": "How much time should I set aside?",
+          "answer": "A short circuit covers the statue and façades. Add time for the cathedral or Sacred Art Museum."
+        },
+        {
+          "question": "Where do I start walking to the Pantheon?",
+          "answer": "Leave from the north side and make your way to Bulevar Panteón."
+        }
+      ]
+    },
+    "zh": {
+      "about": "这里原是加拉加斯的主广场。玻利瓦尔骑马像与主教座堂、黄宫和市政宫的立面同处一座街区，可以顺着广场看出城市不同时期的变化。",
+      "advice": "从骑马像出发绕一圈，再决定进入哪座建筑。每个街角看广场的角度都不一样。",
+      "before": "遇到市政活动时，从开放的人行区通过，给标出的通行路线留出空间。",
+      "stay": "选 Capitolio 与 La Hoyada 两站之间的住宿，方便一早逛广场，再步行去圣哈辛托。",
+      "faq": [
+        {
+          "question": "建议留多少时间？",
+          "answer": "短走一圈就能看雕像和外立面，进主教座堂或宗教艺术博物馆要另外留时间。"
+        },
+        {
+          "question": "往国家万神殿从哪边走？",
+          "answer": "从广场北侧出去，前往万神殿步行街。"
+        }
+      ]
+    }
+  },
+  "birthplace-of-simon-bolivar": {
+    "es": {
+      "about": "La casa de la familia Bolívar Palacios organiza sus estancias en torno a patios. En esta residencia nació Bolívar en 1783; las pinturas y objetos del museo sitúan su niñez en el contexto de una vivienda colonial.",
+      "advice": "Compara la iluminación del patio con la de las habitaciones para ver cómo funcionaba la casa antes de concentrarte en los cuadros.",
+      "before": "En los pasos estrechos y umbrales antiguos, deja distancia al grupo de delante y consulta antes de fotografiar interiores.",
+      "stay": "Si quieres combinar casa natal y Museo Bolivariano al inicio del día, elige una base conectada a La Hoyada.",
+      "faq": [
+        {
+          "question": "¿Es el mismo museo que el vecino Museo Bolivariano?",
+          "answer": "Cada uno tiene su propia entrada. La casa se centra en el entorno familiar."
+        },
+        {
+          "question": "¿Qué conviene mirar si solo tengo tiempo para una sala?",
+          "answer": "Prioriza una sala que se abra al patio y busca allí el vínculo entre vivienda, familia y pintura histórica."
+        }
+      ],
+      "hours": "El Centro Nacional de Estudios Históricos indica apertura habitual de martes a domingo, en mañana y tarde. Consulta al museo la última admisión del día."
+    },
+    "en": {
+      "about": "Rooms in the Bolívar Palacios family house are grouped around courtyards. Bolívar was born here in 1783, and paintings and objects place his childhood within a colonial household.",
+      "advice": "Compare the light in the courtyard with the light inside the rooms before focusing on the paintings.",
+      "before": "Leave space behind the group ahead at old thresholds and narrow passages. Ask before photographing indoors.",
+      "stay": "For a morning pairing the birthplace with the Bolivarian Museum, pick a base with easy access to La Hoyada.",
+      "faq": [
+        {
+          "question": "Is this the same as the Bolivarian Museum next door?",
+          "answer": "Each venue has its own entrance. The birthplace focuses on the family home."
+        },
+        {
+          "question": "What should I see if I have time for one room?",
+          "answer": "Choose a room off the courtyard and look for the connection between domestic life and the historical paintings."
+        }
+      ],
+      "hours": "The National Centre for Historical Studies lists regular visits Tuesday to Sunday, morning and afternoon. Ask the museum about the day’s last admission."
+    },
+    "zh": {
+      "about": "玻利瓦尔·帕拉西奥斯家族的房间沿庭院布置。玻利瓦尔于 1783 年出生在这里，馆内的油画与器物把他的童年放回殖民时期的家庭生活中。",
+      "advice": "先对照庭院与房间的光线，体会当时的居住空间，再细看历史油画。",
+      "before": "通过旧门槛和窄廊时，与前方参观团留出距离。室内拍照前先询问工作人员。",
+      "stay": "准备一早连逛故居和玻利瓦尔博物馆，可以住在方便到达 La Hoyada 站的区域。",
+      "faq": [
+        {
+          "question": "和旁边的玻利瓦尔博物馆是同一个馆吗？",
+          "answer": "两处有独立入口，故居主要介绍他的家族与居住环境。"
+        },
+        {
+          "question": "时间只够看一间展厅，怎么挑？",
+          "answer": "可选一间朝庭院的房间，看看住宅、家庭生活与历史绘画如何联系起来。"
+        }
+      ],
+      "hours": "国家历史研究中心公布的常规开放为周二至周日上午和下午，具体最后入场时间可向馆方询问。"
+    }
+  },
+  "national-pantheon-of-venezuela": {
+    "es": {
+      "about": "La antigua iglesia de la Santísima Trinidad se convirtió en Panteón Nacional con el propósito de honrar a figuras de la historia venezolana. La nave conmemorativa y el volumen contemporáneo del mausoleo muestran etapas diferentes del conjunto.",
+      "advice": "Empieza en el espacio abierto para distinguir el templo histórico del mausoleo; después consulta cuál es el recorrido de visita del día.",
+      "before": "Durante ceremonias puede cambiar la circulación de la explanada y de las entradas. Mantén libre el eje de paso.",
+      "stay": "Busca una base comunicada con Capitolio y deja la subida por el Bulevar Panteón para la mañana.",
+      "faq": [
+        {
+          "question": "¿Dónde están los dos edificios?",
+          "answer": "Desde la explanada puedes identificar la iglesia histórica del Panteón y el mausoleo contiguo por sus perfiles distintos."
+        },
+        {
+          "question": "¿Puedo combinarlo con la Casa de las Primeras Letras?",
+          "answer": "Sí. La casa queda en el propio bulevar que conduce al Panteón; organiza cada acceso por separado."
+        }
+      ]
+    },
+    "en": {
+      "about": "The former church of Santísima Trinidad became the National Pantheon to honour figures from Venezuelan history. Its commemorative nave and the contemporary mausoleum show different stages of the complex.",
+      "advice": "Start in the open space to distinguish the historic church from the mausoleum, then ask which visitor route is operating that day.",
+      "before": "Ceremonies can change circulation around the forecourt and entrances. Keep the main passage clear.",
+      "stay": "Choose a base with a connection to Capitolio and save the uphill Bulevar Panteón walk for the morning.",
+      "faq": [
+        {
+          "question": "Where are the two buildings?",
+          "answer": "From the forecourt, look for the different silhouettes of the original Pantheon church and the adjoining mausoleum."
+        },
+        {
+          "question": "Can I combine it with the House of First Letters?",
+          "answer": "Yes. The house stands on the boulevard leading up to the Pantheon. Plan each entrance separately."
+        }
+      ]
+    },
+    "zh": {
+      "about": "昔日的圣三一教堂后来改为国家万神殿，用于纪念委内瑞拉的历史人物。旧教堂的纪念中殿与现代陵寝，体现建筑群不同的建设时期。",
+      "advice": "先在开阔的前庭分清历史教堂与陵寝，再了解当天的参观走向。",
+      "before": "举行仪式时，前庭和入口的通行线路可能调整，请让出主要通道。",
+      "stay": "可选方便前往 Capitolio 站的住宿，把沿万神殿步行街上坡的行程排在上午。",
+      "faq": [
+        {
+          "question": "从哪儿看两座建筑？",
+          "answer": "站在前庭，凭轮廓就可以区分万神殿旧教堂与相邻的陵寝。"
+        },
+        {
+          "question": "能和启蒙学校旧址串游吗？",
+          "answer": "可以，学校就在通往万神殿的同一条步行街上，两处各自安排入内参观。"
+        }
+      ]
+    }
+  },
+  "palacio-federal-legislativo": {
+    "es": {
+      "about": "El Capitolio se levantó en el siglo XIX a partir del proyecto de Luciano Urdaneta. El recinto legislativo ocupa toda la manzana y su cúpula ayuda a ubicarlo entre las esquinas de Monjas y San Francisco.",
+      "advice": "Antes de acercarte a las rejas, mira la extensión de la fachada desde la acera opuesta en Avenida Universidad.",
+      "before": "El edificio alberga actividad legislativa. Las zonas de control y las puertas de trabajo deben quedar despejadas.",
+      "stay": "Si quieres recorrer las sedes históricas a pie, usa Capitolio como referencia para escoger alojamiento y volver al metro.",
+      "faq": [
+        {
+          "question": "¿Las rejas impiden ver la cúpula?",
+          "answer": "La cúpula se distingue por encima del recinto; busca distancia en la acera opuesta o desde una esquina pública."
+        },
+        {
+          "question": "¿El Capitolio y el Palacio Municipal son lo mismo?",
+          "answer": "Son sedes distintas. El Capitolio queda en Avenida Universidad y el Palacio Municipal da a plaza Bolívar."
+        }
+      ]
+    },
+    "en": {
+      "about": "The Capitol rose in the nineteenth century to a design by Luciano Urdaneta. The legislative complex fills the block, with its dome identifying it between the Monjas and San Francisco corners.",
+      "advice": "Before walking up to the railings, take in the width of the façade from the opposite pavement on Avenida Universidad.",
+      "before": "The legislature uses the building. Keep security areas and working doors clear.",
+      "stay": "Use Capitolio station as a reference for lodging if you plan to see the historic institutions on foot and return by metro.",
+      "faq": [
+        {
+          "question": "Do the railings block the dome?",
+          "answer": "Look above the enclosure from the opposite pavement or a public corner with room to step back."
+        },
+        {
+          "question": "Are the Capitol and Municipal Palace the same building?",
+          "answer": "They are separate seats of government. The Capitol is on Avenida Universidad and the Municipal Palace faces Plaza Bolívar."
+        }
+      ]
+    },
+    "zh": {
+      "about": "国会大厦建于 19 世纪，设计出自卢西亚诺·乌达内塔。立法机关的建筑群占据整个街区，在 Monjas 与 San Francisco 两个街角之间，可以凭穹顶辨认。",
+      "advice": "先在大学大道对面的人行道看整片立面，再走近围栏。",
+      "before": "建筑仍用于立法办公，请给安检区与办公入口留出通道。",
+      "stay": "打算步行看老城的行政建筑，可把 Capitolio 站作为选择住宿和返程的参照。",
+      "faq": [
+        {
+          "question": "围栏会挡住穹顶吗？",
+          "answer": "从对面的人行道或公共街角往后退几步，可以在围墙上方看到穹顶。"
+        },
+        {
+          "question": "国会大厦和市政宫是一座楼吗？",
+          "answer": "两处是不同政府机构的驻地。国会大厦在大学大道，市政宫面向玻利瓦尔广场。"
+        }
+      ]
+    }
+  },
+  "municipal-palace-of-caracas": {
+    "es": {
+      "about": "El Palacio Municipal reúne la actividad de la alcaldía con la memoria de la antigua capilla de Santa Rosa de Lima, vinculada a la declaración de independencia. La fachada sobre la plaza muestra su papel cívico en el centro histórico.",
+      "advice": "Desde la plaza, separa la parada de fachada de cualquier visita a la capilla y pregunta por el acceso de esta última antes de entrar.",
+      "before": "Respeta las filas y el control de los accesos municipales. Confirma qué salas reciben visitantes ese día.",
+      "stay": "Para recorrer el palacio y la plaza sin traslados extra, busca una base entre Capitolio y Avenida Universidad.",
+      "faq": [
+        {
+          "question": "¿Se entra a la capilla desde la plaza directamente?",
+          "answer": "Pregunta en el acceso municipal por el recorrido habilitado hacia la capilla de Santa Rosa de Lima."
+        },
+        {
+          "question": "¿Desde qué lado se entiende mejor el frente?",
+          "answer": "Retrocede hacia el espacio peatonal de plaza Bolívar para mirar la fachada junto con el conjunto de la plaza."
+        }
+      ]
+    },
+    "en": {
+      "about": "The Municipal Palace combines working city offices with the history of the old Santa Rosa de Lima chapel, associated with the declaration of independence. Its frontage on Plaza Bolívar reflects a civic role at the historic centre.",
+      "advice": "See the façade from the square as a stop in its own right. Ask about chapel access separately before heading inside.",
+      "before": "Leave room for city-office queues and access checks. Ask which rooms are receiving visitors that day.",
+      "stay": "For a walk linking the palace and square, choose a base between Capitolio and Avenida Universidad.",
+      "faq": [
+        {
+          "question": "Can I enter the chapel directly from the square?",
+          "answer": "Ask at the municipal entrance for the route in use to the Santa Rosa de Lima chapel."
+        },
+        {
+          "question": "Where can I take in the whole façade?",
+          "answer": "Step back into the pedestrian part of Plaza Bolívar to see the exterior in context with the square."
+        }
+      ]
+    },
+    "zh": {
+      "about": "市政宫内有正在办公的市政府，也保留了与宣布独立历史相关的圣罗莎·德利马小堂。朝向玻利瓦尔广场的正面，体现了它在老城的公共地位。",
+      "advice": "先把从广场看立面作为一站。想进小堂时，可另外询问入口和时段。",
+      "before": "经过市政办公入口时，给排队与查验留出空间。可询问当天哪些房间接待访客。",
+      "stay": "要轻松走完市政宫和广场，可选 Capitolio 与大学大道之间的住宿。",
+      "faq": [
+        {
+          "question": "可以从广场直接进小堂吗？",
+          "answer": "在市政入口询问当天通往圣罗莎·德利马小堂的访客线路。"
+        },
+        {
+          "question": "哪里能看全立面？",
+          "answer": "退到玻利瓦尔广场的人行区，就能把正面和广场一并看进去。"
+        }
+      ]
+    }
+  },
+  "iglesia-de-san-francisco-caracas": {
+    "es": {
+      "about": "La iglesia surgió junto al antiguo convento franciscano y todavía se lee como parte del conjunto histórico de Avenida Universidad. Sus espacios de culto contrastan con las instituciones civiles que flanquean la calle.",
+      "advice": "Mira el templo y las construcciones vecinas desde la acera opuesta antes de cruzar por un paso señalado.",
+      "before": "Mantén silencio durante misa y pregunta antes de acercarte a un altar lateral con la cámara.",
+      "stay": "Capitolio es la referencia más práctica para entrar al centro y enlazar San Francisco con el Palacio Federal Legislativo a pie.",
+      "faq": [
+        {
+          "question": "¿Es la misma iglesia que la catedral?",
+          "answer": "San Francisco está en Avenida Universidad. La catedral se visita en el costado de plaza Bolívar."
+        },
+        {
+          "question": "¿Vale la pena la parada entre misas?",
+          "answer": "Sí. Empieza por la portada y compara el frente con el conjunto del antiguo convento antes de entrar si hay acceso."
+        }
+      ],
+      "hours": "La parroquia El Sagrario publica misa todos los días a las 7:00, 12:00 y 17:00. El culto tiene prioridad sobre la visita."
+    },
+    "en": {
+      "about": "The church grew alongside the former Franciscan convent and remains part of the historic ensemble on Avenida Universidad. Its worship spaces contrast with the civic institutions that line the street.",
+      "advice": "Look at the church and its neighbouring buildings from the opposite pavement before crossing at a marked point.",
+      "before": "Keep quiet during Mass and ask before taking a camera up to a side altar.",
+      "stay": "Capitolio is a useful lodging reference for walking from San Francisco to the Federal Legislative Palace.",
+      "faq": [
+        {
+          "question": "Is this the cathedral?",
+          "answer": "San Francisco is on Avenida Universidad. The cathedral stands on Plaza Bolívar."
+        },
+        {
+          "question": "Is it worth stopping between services?",
+          "answer": "Yes. Start at the entrance front and compare it with the former convent buildings, then go inside if access is open."
+        }
+      ],
+      "hours": "El Sagrario parish lists Mass daily at 7 am, noon and 5 pm. Worship takes priority over sightseeing."
+    },
+    "zh": {
+      "about": "教堂与昔日方济各会修道院相邻，至今仍是大学大道历史建筑群的一部分。礼拜空间与沿街的公共机构建筑各有特色。",
+      "advice": "先从对面人行道看教堂与相邻建筑，再从标线处过街。",
+      "before": "弥撒时保持安静，带相机靠近侧祭坛前先询问。",
+      "stay": "可参考 Capitolio 站选择住宿，步行连逛圣方济各教堂与国会大厦。",
+      "faq": [
+        {
+          "question": "这就是主教座堂吗？",
+          "answer": "圣方济各教堂在大学大道，主教座堂则在玻利瓦尔广场边。"
+        },
+        {
+          "question": "两场弥撒之间值得停留吗？",
+          "answer": "值得。先对照门廊与旧修道院建筑，开放时再进堂看看。"
+        }
+      ],
+      "hours": "圣体堂区公布的弥撒时间为每天 7:00、12:00 和 17:00。参观配合礼拜时段。"
+    }
+  },
+  "teatro-municipal-de-caracas": {
+    "es": {
+      "about": "El antiguo Teatro Guzmán Blanco ocupó el lugar de la iglesia de San Pablo. El pórtico semicircular con columnas corintias permite reconocer la intervención urbana del siglo XIX antes de ver el vestíbulo.",
+      "advice": "Mira primero el pórtico desde un lugar abierto en la acera y deja la visita interior para una función cuya sala y entrada tengas identificadas.",
+      "before": "Para una función, lleva a mano la localidad y organiza la recogida en la calle correcta; no confundas esta sala con el Teatro Nacional.",
+      "stay": "Si asistes a una función nocturna, elige alojamiento en una calle con recogida clara hacia Santa Teresa o El Silencio y acuerda el regreso antes de salir.",
+      "faq": [
+        {
+          "question": "¿Qué se ve sin comprar boleto de función?",
+          "answer": "El pórtico y las columnas se aprecian desde la acera pública."
+        },
+        {
+          "question": "¿Cómo compruebo que tengo el teatro correcto?",
+          "answer": "Busca Teatro Municipal y la referencia de Calle Oeste 8 con Sur 4; el Teatro Nacional queda en otro punto."
+        }
+      ]
+    },
+    "en": {
+      "about": "The former Guzmán Blanco Theatre took the place of the San Pablo church. Its semicircular Corinthian portico makes the nineteenth-century redesign visible before you enter the lobby.",
+      "advice": "Take in the portico from a clear spot on the pavement. Plan the interior around a performance whose venue and entrance you have identified.",
+      "before": "Keep your seat details handy and confirm the pick-up street. The Municipal and National theatres have separate locations.",
+      "stay": "For an evening performance, choose accommodation with a clear pick-up point for Santa Teresa or El Silencio and arrange the return before you set out.",
+      "faq": [
+        {
+          "question": "What can I see without a performance ticket?",
+          "answer": "The portico and its columns are visible from the public pavement."
+        },
+        {
+          "question": "How can I check that I have the right theatre?",
+          "answer": "Look for Teatro Municipal at Calle Oeste 8 and Sur 4. The National Theatre has a different entrance elsewhere."
+        }
+      ]
+    },
+    "zh": {
+      "about": "昔日的古斯曼·布兰科剧院建在圣巴勃罗教堂旧址。进门前先看半圆形的科林斯柱门廊，就能认出当时城市改造留下的建筑特色。",
+      "advice": "先选人行道上视野开阔的位置看门廊。想进厅时，挑一场已确认场馆和入口的演出。",
+      "before": "随手备好座位信息，确认接送车辆停靠的街道。市立剧院与国家剧院有各自的位置。",
+      "stay": "看夜场可选利于往返圣特雷莎或埃尔西伦西奥、接送点有明确地址的住宿，出门前先安排散场后的回程。",
+      "faq": [
+        {
+          "question": "没有演出票能看到什么？",
+          "answer": "在公共人行道上可以欣赏柱廊和柱头。"
+        },
+        {
+          "question": "怎么确定没走错剧院？",
+          "answer": "认准 Calle Oeste 8 与 Sur 4 交会处的 Teatro Municipal，国家剧院在另一处。"
+        }
+      ]
+    }
+  },
+  "teatro-nacional-de-venezuela": {
+    "es": {
+      "about": "El Teatro Nacional se inauguró a principios del siglo XX y se asocia al arquitecto Alejandro Chataing. Su escala y fachada ornamentada forman parte del paisaje histórico de Santa Teresa.",
+      "advice": "Haz la parada de fachada antes de dirigirte a la taquilla. Desde la acera podrás identificar mejor el acceso de la función.",
+      "before": "Mantén despejados los accesos estrechos cuando se forme la fila y revisa si el evento pide retirar la entrada antes de abrir puertas.",
+      "stay": "Para una función nocturna, busca alojamiento con recogida directa desde Santa Teresa y verifica el punto de recogida con el conductor.",
+      "faq": [
+        {
+          "question": "¿Dónde se toma una foto de conjunto?",
+          "answer": "Busca un punto público frente al teatro, a distancia suficiente para abarcar el portal y la ornamentación."
+        },
+        {
+          "question": "¿Con qué otra visita encaja de día?",
+          "answer": "La basílica Santa Teresa está en el mismo sector. Organiza la visita de culto y el horario teatral por separado."
+        }
+      ]
+    },
+    "en": {
+      "about": "The National Theatre opened in the early twentieth century and is associated with architect Alejandro Chataing. Its scale and ornamented façade form part of Santa Teresa’s historic street scene.",
+      "advice": "Take in the frontage before heading to the box office. From the pavement you can identify the entrance for your performance.",
+      "before": "Keep the narrower doors and pavements clear when the queue forms. Check whether the event requires ticket collection before doors open.",
+      "stay": "For an evening performance, choose accommodation with a direct pick-up from Santa Teresa and confirm the meeting point with the driver.",
+      "faq": [
+        {
+          "question": "Where can I take a full exterior photo?",
+          "answer": "Find a public point opposite the theatre with enough distance for the doorway and ornament to fit together."
+        },
+        {
+          "question": "What pairs well with it during the day?",
+          "answer": "Santa Teresa Basilica is in the same district. Plan the worship and theatre schedules separately."
+        }
+      ]
+    },
+    "zh": {
+      "about": "国家剧院在 20 世纪初开放，与建筑师亚历杭德罗·查泰因有关。剧院的体量与装饰立面构成圣特雷莎历史街景的一部分。",
+      "advice": "先看立面再去售票处。从人行道上可以更清楚地认出演出入口。",
+      "before": "排队时给较窄的入口和步道留出空间，先查演出是否要求开门前取票。",
+      "stay": "若看夜场，可选方便从圣特雷莎直接接送的住宿，向司机确认会合点。",
+      "faq": [
+        {
+          "question": "外观全景在哪里拍？",
+          "answer": "到剧院对面的公共区域，把距离留够，让大门和上方装饰同时入镜。"
+        },
+        {
+          "question": "白天和哪里一起看合适？",
+          "answer": "圣特雷莎宗座圣殿也在这一带。礼拜开放与剧院演出要分别安排。"
+        }
+      ]
+    }
+  },
+  "teresa-carreno-cultural-complex": {
+    "es": {
+      "about": "La sala José Félix Ribas abrió en 1976 y la Ríos Reyna completó el complejo en 1983. Los recorridos y terrazas exteriores conectan volúmenes de hormigón con el entorno cultural de Bellas Artes.",
+      "advice": "Busca primero el nombre de la sala en tu entrada. Una breve vuelta exterior ayuda a reconocer el acceso correcto antes de que abra el auditorio.",
+      "before": "La hora de apertura de puertas puede preceder al inicio de la función. Reserva tiempo para ubicar el vestíbulo de tu sala.",
+      "stay": "Para un programa de teatro y museos, toma Bellas Artes como base. Para salir de una función nocturna, elige un punto de recogida con dirección clara.",
+      "faq": [
+        {
+          "question": "¿Ríos Reyna y José Félix Ribas son sedes distintas?",
+          "answer": "Son dos salas del mismo complejo. La entrada de la función indica cuál debes buscar."
+        },
+        {
+          "question": "¿Se puede combinar con Los Caobos?",
+          "answer": "Sí. De día puedes enlazar el entorno de Bellas Artes con el parque; calcula margen adicional para ocupar tu butaca."
+        }
+      ]
+    },
+    "en": {
+      "about": "The José Félix Ribas hall opened in 1976, and Ríos Reyna completed the complex in 1983. Exterior stairs and terraces link the concrete volumes to the cultural district around Bellas Artes.",
+      "advice": "Find the hall name on your ticket first. A short loop outside helps you locate the right entrance before the auditorium opens.",
+      "before": "Door opening can be earlier than showtime. Allow time to find the lobby for your hall.",
+      "stay": "For theatre and museums, use Bellas Artes as a base. For an evening show, choose a pickup point with a clear street address.",
+      "faq": [
+        {
+          "question": "Are Ríos Reyna and José Félix Ribas separate venues?",
+          "answer": "Both halls are part of the same complex. Your event ticket indicates which one to look for."
+        },
+        {
+          "question": "Can I pair the complex with Los Caobos?",
+          "answer": "Yes. In daylight you can link the Bellas Artes area with the park, then leave time to find your seat."
+        }
+      ]
+    },
+    "zh": {
+      "about": "何塞·费利克斯·里瓦斯厅于 1976 年开放，里奥斯·雷纳厅在 1983 年落成，文化中心至此建成。外部楼梯和平台把混凝土建筑与美术馆区连在一起。",
+      "advice": "先看票上写哪个厅。入场前绕外部走一小段，认准入口。",
+      "before": "开门时间可能早于演出开始，请留出找大厅和座位的时间。",
+      "stay": "把剧院和博物馆排在一起时，可在美术馆区住宿。夜场结束后，选择有明确街道地址的接送会合点。",
+      "faq": [
+        {
+          "question": "里奥斯·雷纳厅和何塞·费利克斯·里瓦斯厅是两处场馆吗？",
+          "answer": "两厅同属一个文化中心，按票上的厅名找入口。"
+        },
+        {
+          "question": "能和洛斯卡沃斯公园一起逛吗？",
+          "answer": "可以。白天可以从美术馆区连走公园，再给剧场找座位留出时间。"
+        }
+      ]
+    }
+  },
+  "museum-of-fine-arts-caracas": {
+    "es": {
+      "about": "La sede neoclásica y la ampliación moderna permiten ver cómo cambió la forma de exponer arte a lo largo de la trayectoria de Carlos Raúl Villanueva. Su relación con plaza de los Museos y el parque hace visible la conexión entre salas y espacio público.",
+      "advice": "Empieza por el directorio de exposiciones y escoge qué edificio visitar primero. Deja tiempo para comparar los dos frentes desde la plaza.",
+      "before": "Las muestras temporales utilizan salas concretas; pregunta qué edificio recibe visitantes cuando llegues y consulta las reglas de fotografía.",
+      "stay": "Una base cerca de Bellas Artes ahorra un traslado si también visitas el Museo de Ciencias y el parque Los Caobos.",
+      "faq": [
+        {
+          "question": "¿Es el mismo museo que la Galería de Arte Nacional?",
+          "answer": "Son instituciones distintas. El Museo de Bellas Artes está en la plaza de los Museos, junto a Los Caobos."
+        },
+        {
+          "question": "¿Por qué se ven dos estilos en la misma sede?",
+          "answer": "El conjunto reúne el edificio neoclásico y una ampliación moderna. Compara su escala y sus recorridos desde el espacio público."
+        }
+      ],
+      "hours": "La apertura habitual abarca de martes a domingo. Consulta al museo la hora del día y la última admisión."
+    },
+    "en": {
+      "about": "The neoclassical building and modern extension show how museum design changed over the course of Carlos Raúl Villanueva’s career. The square and garden setting connects the galleries with public space.",
+      "advice": "Start at the exhibition directory and decide which building to visit first. Leave time to compare the two exteriors from the square.",
+      "before": "Temporary shows occupy specific rooms. On arrival, ask which building is receiving visitors and check the photography rules.",
+      "stay": "A base near Bellas Artes saves a transfer if you are also seeing the Science Museum and Los Caobos Park.",
+      "faq": [
+        {
+          "question": "Is this the same as the National Art Gallery?",
+          "answer": "They are separate institutions. The Museum of Fine Arts is on Plaza de los Museos next to Los Caobos."
+        },
+        {
+          "question": "Why are there two architectural styles together?",
+          "answer": "The complex includes the neoclassical building and a modern extension. Compare their scale and circulation from public space."
+        }
+      ],
+      "hours": "The museum usually opens Tuesday to Sunday. Check the day’s hours and last admission with the museum."
+    },
+    "zh": {
+      "about": "新古典主义馆舍与现代扩建部分并置，能看出卡洛斯·劳尔·比利亚努埃瓦不同阶段对展览空间的设计。展厅与博物馆广场、公园也紧密相连。",
+      "advice": "先读展览导览图，再决定先看哪一栋。留点时间回到广场比较两部分外观。",
+      "before": "临时展览安排在具体展厅。到馆后可问当天哪栋楼接待访客，以及室内拍照规则。",
+      "stay": "若还要逛科学博物馆与洛斯卡沃斯公园，选 Bellas Artes 站附近住宿可以少一次换乘。",
+      "faq": [
+        {
+          "question": "这就是国家美术馆吗？",
+          "answer": "两者是不同机构。加拉加斯美术博物馆在洛斯卡沃斯公园旁的博物馆广场。"
+        },
+        {
+          "question": "为什么同一馆舍会有两种建筑风格？",
+          "answer": "建筑群包括新古典主义馆舍和现代扩建，从公共区域就能对照两者的尺度和动线。"
+        }
+      ],
+      "hours": "通常周二至周日开放，具体时间和最后入场请向馆方查询。"
+    }
+  },
+  "science-museum-of-caracas": {
+    "es": {
+      "about": "El Museo de Ciencias nació en 1875 y se trasladó en 1940 al edificio de Carlos Raúl Villanueva. Francisco Narváez aportó las obras que ornamentan el inmueble, donde las colecciones reúnen zoología, arqueología y etnografía.",
+      "advice": "Reparte la visita con niños entre una sala de animales y una de arqueología o cultura. Antes de pasar a otra, elijan juntos un objeto que les haya sorprendido.",
+      "before": "Consulta qué salas están disponibles antes de planear ver un ejemplar en particular. La Plaza de los Museos sirve de punto de encuentro si el grupo se separa.",
+      "stay": "Bellas Artes es una base práctica para visitar los museos y Los Caobos a pie. Para salir al teleférico a primera hora, conviene alojarse cerca de un acceso vehicular para el traslado a Maripérez.",
+      "faq": [
+        {
+          "question": "¿Cómo distingo las entradas de los dos museos?",
+          "answer": "En Plaza de los Museos, sigue el rótulo Museo de Ciencias para historia natural. El Museo de Bellas Artes tiene su propio acceso."
+        },
+        {
+          "question": "¿Qué puedo ver antes de entrar?",
+          "answer": "Mira los relieves de la sede de Villanueva desde la plaza y compáralos con la fachada del museo vecino."
+        }
+      ],
+      "hours": "Horario anunciado en octubre de 2026: miércoles a viernes, 10:00–15:00; sábados y domingos, 11:00–16:00. Revisa los avisos del museo si tu visita coincide con festivos o con un cierre de sala."
+    },
+    "en": {
+      "about": "Founded in 1875, the Science Museum moved in 1940 to a building by Carlos Raúl Villanueva. Francisco Narváez provided works decorating the building, which houses collections in zoology, archaeology and ethnography.",
+      "advice": "With children, pair an animal gallery with one on archaeology or culture. Before moving on, let everyone pick one object that surprised them.",
+      "before": "Check which galleries are open before planning around a single specimen. Use Plaza de los Museos as a meeting point if your group splits up.",
+      "stay": "Bellas Artes makes a practical base for walking to the museums and Los Caobos. If you plan an early cable-car ride, choose lodging with an accessible pickup spot for the Maripérez transfer.",
+      "faq": [
+        {
+          "question": "How do I tell the two museum entrances apart?",
+          "answer": "At Plaza de los Museos, follow the Museo de Ciencias sign for natural history. The Museum of Fine Arts has its own entrance."
+        },
+        {
+          "question": "What can I see before entering?",
+          "answer": "Look at the reliefs on Villanueva’s building from the square and compare them with the front of the neighbouring museum."
+        }
+      ],
+      "hours": "Hours announced in October 2026 were Wednesday to Friday, 10:00–15:00, and Saturday and Sunday, 11:00–16:00. Check museum notices around holidays or gallery closures."
+    },
+    "zh": {
+      "about": "科学博物馆成立于 1875 年，1940 年迁入卡洛斯·劳尔·比利亚努埃瓦设计的馆舍。建筑装饰有弗朗西斯科·纳尔瓦埃斯的作品，馆藏涉及动物学、考古和民族志。",
+      "advice": "带孩子时，可以先看动物展厅，再挑一间考古或文化展厅。换厅前，每个人选一件自己印象最深的展品。",
+      "before": "若专程看某个标本，先了解当日开放展厅。同行人分开参观时，可约在博物馆广场碰面。",
+      "stay": "住贝亚斯阿特斯一带，方便步行去两座博物馆和洛斯卡沃斯公园。若还要早上搭缆车，选一个方便汽车接送前往马里佩雷斯站的住处。",
+      "faq": [
+        {
+          "question": "两家博物馆的入口怎么区分？",
+          "answer": "到博物馆广场后，看有 Museo de Ciencias 字样的自然科学馆入口。美术博物馆另有入口。"
+        },
+        {
+          "question": "入馆前可以看什么？",
+          "answer": "在广场上看比利亚努埃瓦设计馆舍上的浮雕，再与隔壁博物馆的立面对照。"
+        }
+      ],
+      "hours": "2026 年 10 月公布的时段为周三至周五 10:00–15:00、周六及周日 11:00–16:00。节假日或展厅临时关闭时，可查看馆方公告。"
+    }
+  },
+  "national-art-gallery-caracas": {
+    "es": {
+      "about": "La GAN abrió al público en 1976 en el edificio neoclásico del Museo de Bellas Artes. Su sede actual, diseñada por Carlos Gómez de Llarena, abrió en 2009 y permite recorrer exposiciones dedicadas a la producción artística venezolana.",
+      "advice": "Elige una época o un artista venezolano en la cartelera. Si una obra te interesa, localiza otra con fecha similar y compara formas de representar un mismo tema.",
+      "before": "Usa la entrada de avenida México. Si llevas un bolso grande o equipo de fotografía, consulta el acceso en recepción antes de empezar el recorrido.",
+      "stay": "La Candelaria es una base cómoda para combinar la GAN, Parque Carabobo y los museos de Bellas Artes. Busca un alojamiento cerca de la línea 1 si después vas al este.",
+      "faq": [
+        {
+          "question": "¿La GAN está dentro del Museo de Bellas Artes?",
+          "answer": "La galería ocupó su edificio histórico, y hoy recibe visitantes en su propia sede de avenida México."
+        },
+        {
+          "question": "¿Veré una obra concreta de la colección?",
+          "answer": "La cartelera determina qué obras están expuestas. Consulta el montaje vigente si te interesa una pintura o un artista en particular."
+        }
+      ],
+      "fees": "La entrada general es gratuita según la información publicada por El Estímulo en diciembre de 2025. Consulta por separado las condiciones de talleres y actividades especiales."
+    },
+    "en": {
+      "about": "The GAN opened to the public in 1976 in the Museum of Fine Arts’ neoclassical building. Its current home, designed by Carlos Gómez de Llarena, opened in 2009 and hosts exhibitions dedicated to Venezuelan art.",
+      "advice": "Choose an era or a Venezuelan artist on the programme. If a work catches your eye, find another from around the same date and compare how they treat a similar subject.",
+      "before": "Use the Avenida México entrance. Ask at reception before starting if you have a large bag or camera equipment.",
+      "stay": "La Candelaria is a convenient base for the GAN, Parque Carabobo and the Bellas Artes museums. Choose lodging near Line 1 if you are continuing east.",
+      "faq": [
+        {
+          "question": "Is the GAN inside the Museum of Fine Arts?",
+          "answer": "It once occupied that museum’s historic building and now welcomes visitors to its own location on Avenida México."
+        },
+        {
+          "question": "Will I see a specific work in the collection?",
+          "answer": "On-view works follow the programme. Check the current exhibition if you are looking for a particular painting or artist."
+        }
+      ],
+      "fees": "General admission was reported as free by El Estímulo in December 2025. Check separately for workshops and special activities."
+    },
+    "zh": {
+      "about": "国家艺术画廊于 1976 年在美术博物馆的新古典主义馆舍对外开放。如今的馆舍由卡洛斯·戈麦斯·德略雷纳设计，于 2009 年启用，举办以委内瑞拉艺术为主题的展览。",
+      "advice": "看展览公告，先选一个时期或一位委内瑞拉艺术家。遇到喜欢的作品，可找一件创作年代相近的作品，比较两者怎样表现相似主题。",
+      "before": "从墨西哥大道入馆。携带大包或摄影器材时，先问接待处的进馆安排。",
+      "stay": "住坎德拉里亚便于串联国家艺术画廊、卡拉沃沃公园和贝亚斯阿特斯的博物馆。之后要向东走，选地铁 1 号线附近的住处更方便。",
+      "faq": [
+        {
+          "question": "国家艺术画廊在美术博物馆里面吗？",
+          "answer": "画廊曾借用美术博物馆的旧馆，现在从墨西哥大道的独立馆舍入馆。"
+        },
+        {
+          "question": "到馆一定能看到想看的藏品吗？",
+          "answer": "展出作品随档期安排。如果专程看某幅画或某位艺术家的作品，先看当前展览信息。"
+        }
+      ],
+      "fees": "El Estímulo 于 2025 年 12 月报道普通参观免费，工作坊和特别活动可另查报名与入场安排。"
+    }
+  },
+  "contemporary-art-museum-of-caracas": {
+    "es": {
+      "about": "El museo abrió en 1974 dentro del complejo urbano Parque Central. La programación del museo, que lleva el nombre de Armando Reverón, presenta artistas venezolanos y de otros países a través de exposiciones temporales.",
+      "advice": "Dale prioridad a la sala de la muestra que te interesa. Así puedes combinar una visita corta con el Museo de los Niños o el MEDI sin recorrer el complejo dos veces.",
+      "before": "Parque Central mezcla torres, comercios y equipamientos culturales. Reserva unos minutos para seguir los letreros del museo y consulta las reglas de la sala para fotos.",
+      "stay": "Entre Parque Central y Bellas Artes puedes dejar ambos circuitos culturales cerca. Si piensas volver tras una función nocturna, elige un alojamiento con un punto claro de recogida.",
+      "faq": [
+        {
+          "question": "¿Qué nombre debo buscar dentro del complejo?",
+          "answer": "Busca Museo de Arte Contemporáneo de Caracas Armando Reverón o MACCAR. El Museo de los Niños está en el mismo conjunto y tiene un acceso propio."
+        },
+        {
+          "question": "¿Se recorren todas las salas en cada visita?",
+          "answer": "Las salas dependen del montaje. Pide en recepción la exposición abierta y empieza por la sala que encaje con tu tiempo."
+        }
+      ],
+      "hours": "La agenda publicada a finales de octubre de 2026 indicaba apertura de martes a domingo. Consulta la hora de la muestra y cualquier cambio en la programación vigente."
+    },
+    "en": {
+      "about": "The museum opened in 1974 inside the Parque Central urban complex. Named for Armando Reverón, it presents work by Venezuelan and international artists in temporary exhibitions.",
+      "advice": "Prioritise the gallery showing the work you want to see. This makes it easier to pair a short visit with the Children’s Museum or MEDI without crossing the complex twice.",
+      "before": "Parque Central mixes towers, shops and cultural venues. Allow a few minutes to follow museum signs and check the gallery’s photography rules.",
+      "stay": "A base between Parque Central and Bellas Artes keeps both cultural circuits close. For a return after an evening performance, choose lodging with a clear pickup point.",
+      "faq": [
+        {
+          "question": "What name should I look for in the complex?",
+          "answer": "Look for Museo de Arte Contemporáneo de Caracas Armando Reverón or MACCAR. The Children’s Museum shares the complex and has a separate entrance."
+        },
+        {
+          "question": "Can I visit every room on one trip?",
+          "answer": "Gallery access follows the exhibitions. Ask reception what is open and start with a gallery that fits the time you have."
+        }
+      ],
+      "hours": "A programme published in late October 2026 listed Tuesday–Sunday opening. Check the time and any schedule changes for the exhibition you want."
+    },
+    "zh": {
+      "about": "博物馆于 1974 年在中央公园综合体内开馆，以阿曼多·雷韦龙命名。临时展览呈现委内瑞拉及其他国家艺术家的作品。",
+      "advice": "先看最想去的展厅。时间有限时，便于再接儿童博物馆或版画与设计博物馆，少走回头路。",
+      "before": "中央公园集办公楼、商户和文化场馆于一体。多留几分钟找博物馆标识，入展厅后按馆方的摄影规则拍摄。",
+      "stay": "住在中央公园和贝亚斯阿特斯之间，两片文化场馆都较近。若打算看夜场演出，选择有清楚接车地点的住宿。",
+      "faq": [
+        {
+          "question": "在综合体内要找哪个馆名？",
+          "answer": "找 Museo de Arte Contemporáneo de Caracas Armando Reverón 或 MACCAR。儿童博物馆同在综合体内，有独立入口。"
+        },
+        {
+          "question": "一次能看完所有展厅吗？",
+          "answer": "展厅开放随布展安排而定。到接待处问正在开放的展览，按自己能留的时间先看一间展厅。"
+        }
+      ],
+      "hours": "2026 年 10 月底发布的活动安排列为周二至周日开放。具体展览时段及调整可查看馆方当期安排。"
+    }
+  },
+  "los-caobos-park": {
+    "es": {
+      "about": "El parque nació como Parque Sucre sobre terrenos de antiguas haciendas donde se sembraron caobos. Primero lo atravesaba una avenida y las sendas peatonales consolidaron después su papel de nexo entre Bellas Artes y Plaza Venezuela.",
+      "advice": "Organiza el paseo de oeste a este si deseas terminar cerca de Plaza Venezuela. Para una pausa corta entre museos, entra por Plaza de los Museos y regresa por el mismo lado.",
+      "before": "En días de maratón o actos, las entradas pueden funcionar con pasos distintos. Lleva agua y usa las sendas abiertas si la lluvia afecta algún tramo.",
+      "stay": "Bellas Artes te deja a pie del acceso oeste y de los museos. Plaza Venezuela resulta más práctica si el parque es el inicio de una ruta hacia la UCV o Sabana Grande.",
+      "faq": [
+        {
+          "question": "¿Qué puerta uso si también quiero ver los museos?",
+          "answer": "El acceso oeste de Plaza de los Museos conecta directamente con los edificios de Bellas Artes y Ciencias."
+        },
+        {
+          "question": "¿Puedo enlazar con Plaza Venezuela?",
+          "answer": "Sí. Usa el extremo este del parque cuando esté habilitado. Si hay eventos, sigue la señalización de salida."
+        }
+      ],
+      "fees": "El paseo por las áreas públicas es gratuito. Las actividades especiales y los recintos de los museos siguen sus propias condiciones."
+    },
+    "en": {
+      "about": "The park began as Parque Sucre on former estates planted with mahogany trees. An avenue originally crossed the site, and paths later reinforced its role as a link between Bellas Artes and Plaza Venezuela.",
+      "advice": "Walk west to east if you want to finish near Plaza Venezuela. For a quick break between museums, enter at Plaza de los Museos and return by the same side.",
+      "before": "On race or event days, different entrances can serve different users. Bring water and take open paths when rain affects a section.",
+      "stay": "Bellas Artes puts you near the western entrance and museums. Plaza Venezuela makes more sense if the park is the start of a route toward UCV or Sabana Grande.",
+      "faq": [
+        {
+          "question": "Which gate works if I want to see the museums too?",
+          "answer": "The western access at Plaza de los Museos connects directly to the Fine Arts and Science Museum buildings."
+        },
+        {
+          "question": "Can I walk through to Plaza Venezuela?",
+          "answer": "Yes. Use the eastern end when open and follow posted exits when events are running."
+        }
+      ],
+      "fees": "Walking through the public grounds is free. Special activities and museum venues set their own access conditions."
+    },
+    "zh": {
+      "about": "公园原名苏克雷公园，建在曾种有桃花心木的旧庄园上。这里一度有车行大道穿过，后来开辟的步道把贝亚斯阿特斯和委内瑞拉广场接在一起。",
+      "advice": "打算在委内瑞拉广场结束，就从西往东走。只想在两家博物馆之间休息一下，可从博物馆广场进园，原路返回。",
+      "before": "马拉松或活动当天，入口可能有不同安排。带好饮水，遇到雨后部分路段临时关闭时走开放步道。",
+      "stay": "住贝亚斯阿特斯方便步行到公园西门和博物馆。若接着要去中央大学或萨瓦纳格兰德，住委内瑞拉广场附近更顺路。",
+      "faq": [
+        {
+          "question": "还要参观两家博物馆，从哪里进园？",
+          "answer": "从博物馆广场的西侧入口进，紧邻美术和科学博物馆两栋建筑。"
+        },
+        {
+          "question": "能穿过公园走到委内瑞拉广场吗？",
+          "answer": "可以。东端开放时从那里出园，遇到活动按现场出口标识走。"
+        }
+      ],
+      "fees": "公共区域免费步行，馆舍和特别活动各有入场安排。"
+    }
+  },
+  "caracas-botanical-garden": {
+    "es": {
+      "about": "El Instituto Experimental Jardín Botánico Dr. Tobías Lasser de la UCV conserva colecciones vivas, el Herbario Nacional de Venezuela y la Biblioteca Henri Pittier. El jardín forma parte de la Ciudad Universitaria inscrita por la UNESCO en 2000.",
+      "advice": "Prioriza las colecciones accesibles de la parte plana para una primera visita. Lee los nombres de dos palmas y fíjate en un rasgo que permita distinguirlas aun sin cartel.",
+      "before": "Las normas del jardín piden evitar tocar, ingerir o extraer plantas y frutos. Mantente en los senderos, especialmente con niños que se acercan a ejemplares espinosos.",
+      "stay": "Plaza Venezuela es la base más directa para la entrada Tamanaco. Si también planeas recorrer el campus, compara la llegada al jardín con el acceso separado de Ciudad Universitaria.",
+      "faq": [
+        {
+          "question": "¿Se puede visitar toda la extensión del jardín?",
+          "answer": "Para la visita libre, empieza por las hectáreas planas sectorizadas que indica el instituto. Las colecciones de investigación y otras zonas siguen sus normas de acceso."
+        },
+        {
+          "question": "¿Cómo organizo una visita guiada?",
+          "answer": "El instituto ofrece recorridos educativos. Solicita el recorrido al jardín con antelación y consulta el punto de reunión."
+        }
+      ],
+      "hours": "Horario del jardín publicado en «Visítanos»: lunes a viernes, 8:30–12:00; sábado, 8:30–14:00. Las exposiciones anunciadas pueden seguir un horario propio.",
+      "fees": "La página «Visítanos» indica Bs. 50 por persona y USD 1 por vehículo. Los menores de 4 años y los adultos mayores están exentos de entrada según la página del jardín."
+    },
+    "en": {
+      "about": "UCV’s Dr Tobías Lasser Experimental Botanical Garden Institute maintains living collections, the National Herbarium and the Henri Pittier Library. The garden forms part of the University City World Heritage site inscribed in 2000.",
+      "advice": "Focus on the accessible collections across the flat ground on a first visit. Read two palm labels and look for a feature you could recognise again without the sign.",
+      "before": "The garden asks visitors to leave plants and fruit in place and avoid touching or eating them. Stay on the paths, especially when children approach thorny plants.",
+      "stay": "Plaza Venezuela is the most direct base for the Tamanaco entrance. If you also plan a campus walk, compare the garden approach with the separate Ciudad Universitaria metro access.",
+      "faq": [
+        {
+          "question": "Can I visit the entire garden?",
+          "answer": "Start with the flat sections specified by the institute for self-guided visits. Research collections and other areas have their own access rules."
+        },
+        {
+          "question": "How do I arrange a guided visit?",
+          "answer": "The institute offers educational tours. Contact the garden ahead of time to book and ask where the tour starts."
+        }
+      ],
+      "hours": "Garden hours listed under “Visítanos” are Monday to Friday, 8:30–12:00, and Saturday, 8:30–14:00. Advertised exhibitions can have their own schedules.",
+      "fees": "The garden’s visitor page lists Bs. 50 per person and USD 1 per vehicle. It lists admission exemptions for children under four and older adults."
+    },
+    "zh": {
+      "about": "委内瑞拉中央大学的托维亚斯·拉塞尔试验植物园研究所管理活体植物收藏、委内瑞拉国家植物标本馆和亨利·皮捷图书馆。植物园属于 2000 年列入世界遗产的中央大学大学城。",
+      "advice": "第一次来先走平坦地带的开放收藏区。认两种有标牌的棕榈，再找一个不看牌也能认出来的区别。",
+      "before": "园方规定不要触摸、食用或取走植物和果实。带孩子时请走步道，留意路旁带刺的植物。",
+      "stay": "住委内瑞拉广场附近，去塔马纳科入口最直接。如果还计划走中央大学本部，提前比较植物园入口和大学城地铁站的不同进校路线。",
+      "faq": [
+        {
+          "question": "能走完整座植物园吗？",
+          "answer": "自助参观先走研究所指定的平坦分区。研究收藏及其他区域另有出入规定。"
+        },
+        {
+          "question": "怎样参加导览？",
+          "answer": "研究所提供教育导览，可提前联系植物园预约并询问集合地点。"
+        }
+      ],
+      "hours": "植物园官方参观页列出的时段为周一至周五 8:30–12:00、周六 8:30–14:00。专题展览可另有时段。",
+      "fees": "园方参观页列价每人 50 玻利瓦尔、每辆车 1 美元。4 岁以下儿童和老年人免门票。"
+    }
+  },
+  "university-city-of-caracas": {
+    "es": {
+      "about": "Carlos Raúl Villanueva proyectó la Ciudad Universitaria entre las décadas de 1940 y 1960. La Plaza Cubierta, el Aula Magna, el estadio y el Jardín Botánico forman parte del conjunto reconocido por la UNESCO en 2000.",
+      "advice": "Para una visita corta, concentra el paseo en la Plaza Cubierta y la Biblioteca Central. Reserva el estadio y el jardín para otro tramo con acceso propio.",
+      "before": "Es un campus de trabajo y estudio. Mantén libres los corredores y solicita permiso antes de entrar a aulas, auditorios o zonas administrativas.",
+      "stay": "El entorno de Plaza Venezuela facilita enlazar campus y jardín en un día. Cerca de una estación de línea 3 puedes llegar directamente a Ciudad Universitaria para empezar por la Plaza Cubierta.",
+      "faq": [
+        {
+          "question": "¿La visita al campus garantiza ver las Nubes de Calder?",
+          "answer": "Las nubes están dentro del Aula Magna. Para verlas, consulta un acto abierto o una visita autorizada al recinto."
+        },
+        {
+          "question": "¿Por qué interesan los pasillos cubiertos?",
+          "answer": "Conectan edificios en sombra y enmarcan patios y obras de arte. Camina un tramo completo para ver cómo cambian las perspectivas."
+        }
+      ]
+    },
+    "en": {
+      "about": "Carlos Raúl Villanueva designed University City between the 1940s and 1960s. The Covered Plaza, Aula Magna, stadium and Botanical Garden form part of the site recognised by UNESCO in 2000.",
+      "advice": "For a short visit, concentrate on the Covered Plaza and Central Library. Save the stadium and garden for another part of the day with their own access points.",
+      "before": "This is an active campus. Keep corridors clear and ask permission before entering classrooms, auditoriums or administrative areas.",
+      "stay": "Plaza Venezuela makes it easier to combine the campus and botanical garden in one day. A base near a Line 3 station gives you a direct route to Ciudad Universitaria for the Covered Plaza.",
+      "faq": [
+        {
+          "question": "Does a campus visit guarantee a view of Calder’s Clouds?",
+          "answer": "The Clouds are inside Aula Magna. To see them, check for a public event or an authorised auditorium visit."
+        },
+        {
+          "question": "Why are the covered corridors worth seeing?",
+          "answer": "They connect buildings in shade and frame courtyards and artworks. Walk a complete section to see the view change."
+        }
+      ]
+    },
+    "zh": {
+      "about": "卡洛斯·劳尔·比利亚努埃瓦在 1940 至 1960 年代主持大学城设计。带顶广场、大礼堂、体育场和植物园同属 2000 年列入世界遗产的建筑群。",
+      "advice": "时间有限时，把步行集中在有顶广场和中央图书馆。体育场和植物园各自有进出路线，可以另排一段。",
+      "before": "大学城仍在办公和教学。走廊保留通行空间，进入教室、礼堂或行政区域前先征得许可。",
+      "stay": "住委内瑞拉广场附近，适合同一天安排主校园和植物园。住在地铁 3 号线沿线，也能直达大学城站，先看有顶广场。",
+      "faq": [
+        {
+          "question": "参观校园一定能看到考尔德的悬挂云吗？",
+          "answer": "悬挂云在大礼堂内部。想看它们，要看当天有没有对外活动或预约参观。"
+        },
+        {
+          "question": "有顶走廊有什么特别的？",
+          "answer": "它在遮荫下连接楼宇，也框出庭院和艺术品。走完一段，你会看到取景角度怎样变化。"
+        }
+      ]
+    }
+  },
+  "aula-magna-central-university-of-venezuela": {
+    "es": {
+      "about": "La sala de Villanueva abrió en 1953 en el conjunto central universitario. Las superficies suspendidas de Calder aportan color al espacio y modifican cómo se distribuye el sonido dentro del auditorio.",
+      "advice": "Para ver el techo con calma, elige una función que te permita entrar con tiempo. Mira desde tu asiento antes del comienzo y deja los pasillos libres.",
+      "before": "Una entrada para un acto permite acceder según las condiciones de ese acto. Si vas solo por el interior, consulta una visita autorizada y las condiciones de fotografía.",
+      "stay": "Si tu función termina tarde, valora alojarte en Plaza Venezuela o cerca de un punto donde puedas coordinar la recogida al salir de la UCV.",
+      "faq": [
+        {
+          "question": "¿Desde fuera se ven las Nubes Acústicas?",
+          "answer": "No, cuelgan dentro del auditorio. Desde Plaza Cubierta puedes recorrer el acceso y ver la forma exterior."
+        },
+        {
+          "question": "¿Puedo llegar a la hora que figura como inicio?",
+          "answer": "Conviene llegar antes para encontrar el acceso del auditorio y la fila de tu localidad. Distingue apertura de puertas e inicio de la función."
+        }
+      ]
+    },
+    "en": {
+      "about": "Villanueva’s hall opened in 1953 in the university’s central complex. Calder’s suspended surfaces add colour and shape how sound travels through the auditorium.",
+      "advice": "Choose a performance that lets you enter early if you want to spend time looking at the ceiling. Look up from your seat before the event and keep the aisles clear.",
+      "before": "An event ticket admits you under that event’s rules. If you are going for the interior alone, ask about an authorised visit and the photography policy.",
+      "stay": "For a late performance, consider lodging around Plaza Venezuela or near a place where you can arrange pickup after leaving UCV.",
+      "faq": [
+        {
+          "question": "Can I see the Acoustic Clouds from outside?",
+          "answer": "They hang in the auditorium. At the Covered Plaza you can see how visitors approach the hall and view its exterior massing."
+        },
+        {
+          "question": "Can I arrive at the advertised start time?",
+          "answer": "Plan to arrive earlier to find the auditorium entrance and your row. Door opening and the performance start are separate times."
+        }
+      ]
+    },
+    "zh": {
+      "about": "比利亚努埃瓦设计的大礼堂于 1953 年在中央大学中心建筑群启用。考尔德的悬挂板为观众厅增添色彩，也改变声音在厅内传播的方式。",
+      "advice": "想从容看天花板，可以选择能提前入场的演出。节目开始前在座位上抬头看，把过道留给进场的人。",
+      "before": "活动门票按该场次的规则入场。如果只为看内部而来，可先咨询获准参观的方式和摄影要求。",
+      "stay": "看完夜场才离开时，可住在委内瑞拉广场一带，或选便于安排出校后接车的住处。",
+      "faq": [
+        {
+          "question": "从外面看得到声学云吗？",
+          "answer": "声学云悬挂在礼堂内。在有顶广场可体会入场路径，并观察礼堂的建筑轮廓。"
+        },
+        {
+          "question": "可以等到节目开始时间再到吗？",
+          "answer": "提早到便于找入口和座位所在排。开门时间与开演时间分开计算。"
+        }
+      ]
+    }
+  },
+  "plaza-venezuela": {
+    "es": {
+      "about": "La plaza surgió en 1940 en la expansión del valle hacia el este. Las vías y edificios de escalas distintas que se acercan a la fuente muestran cómo pasó a ser un punto de intercambio entre sectores de Caracas.",
+      "advice": "Dedica primero unos minutos a ubicar el acceso al parque o al jardín donde seguirás. Luego cruza por el paso peatonal para ver la fuente, sin improvisar atajos entre carriles.",
+      "before": "El tránsito rodea la plaza. Usa los cruces señalizados incluso si la parte central parece cercana y ten presente los cortes de paso en actos públicos.",
+      "stay": "Alojarte cerca de Plaza Venezuela facilita combinar la línea 1 con las conexiones hacia la UCV. Elige una dirección con recogida vehicular si tu primera salida es Maripérez.",
+      "faq": [
+        {
+          "question": "¿Merece la pena si la fuente está apagada?",
+          "answer": "Sí. La forma del vaso y la relación con los edificios se aprecian desde el perímetro, aunque los chorros no estén funcionando."
+        },
+        {
+          "question": "¿Qué parada queda para seguir a pie?",
+          "answer": "El acceso oriental de Los Caobos queda del lado de Plaza Venezuela. Para el Jardín Botánico, usa el acceso propio indicado por el jardín desde la autopista en dirección a la UCV."
+        }
+      ]
+    },
+    "en": {
+      "about": "The plaza took shape in 1940 as the city expanded east along the valley. Streets and buildings of different scales converge around its fountain, showing how it became a link between several parts of Caracas.",
+      "advice": "Take a few minutes to locate the park or garden entrance for your next stop. Then approach the fountain by a pedestrian crossing instead of looking for shortcuts between traffic lanes.",
+      "before": "Traffic runs around the plaza. Use marked crossings even when the centre looks close, and allow for changes in access during public events.",
+      "stay": "Staying near Plaza Venezuela makes it easy to use Line 1 and connect toward UCV. Choose a spot with vehicle pickup if Maripérez is your first departure.",
+      "faq": [
+        {
+          "question": "Is the plaza worth a stop if the fountain is off?",
+          "answer": "Yes. You can see the basin’s design and how it relates to the surrounding buildings from the perimeter even without the jets."
+        },
+        {
+          "question": "Where can I continue on foot?",
+          "answer": "The eastern Los Caobos entrance is on the Plaza Venezuela side. For the Botanical Garden, use the garden’s own entrance off the highway toward UCV."
+        }
+      ]
+    },
+    "zh": {
+      "about": "委内瑞拉广场于 1940 年形成，当时城市沿山谷向东扩展。不同尺度的道路和建筑汇集在喷泉周围，可以看出广场如何成为几个城区之间的转接点。",
+      "advice": "先花几分钟找下一站的公园或植物园入口，再沿人行横道去看喷泉，别临时在车道间抄近路。",
+      "before": "广场周边有车流，即使中心看起来很近，也走有标识的人行横道。遇到公共活动，留意临时通行安排。",
+      "stay": "住委内瑞拉广场附近，便于乘地铁 1 号线，也方便换乘去中央大学。首站是马里佩雷斯缆车站时，选方便汽车接人的地址。",
+      "faq": [
+        {
+          "question": "喷泉停水时还值得来吗？",
+          "answer": "可以沿外围看喷池设计，比较它与周围楼宇的比例，即使没有水柱也能欣赏。"
+        },
+        {
+          "question": "可以步行接哪一站？",
+          "answer": "洛斯考沃斯公园东端靠委内瑞拉广场。去植物园时，沿高速公路朝中央大学方向走，按园方地图找植物园专用入口。"
+        }
+      ]
+    }
+  },
+  "parque-del-este": {
+    "es": {
+      "about": "Roberto Burle Marx, Fernando Tábora y John Stoddart diseñaron el parque inaugurado en 1961. En su trazado, las praderas se alternan con patios ornamentales y lagos artificiales, de modo que el paisaje cambia con cada tramo.",
+      "advice": "Para una primera visita corta, elige un patio ornamental y un lago. Si el grupo quiere asistir al Planetario Humboldt, comprueba su programación antes de fijar el orden de los paseos.",
+      "before": "INPARQUES anunció obras de restauración en noviembre de 2026. Sigue los senderos habilitados y consulta por separado el acceso a jardines interiores y atracciones.",
+      "stay": "Altamira y Los Palos Grandes permiten dormir cerca de la línea 1 y llegar por la estación Miranda. Si dedicas una mañana al parque, esa base también facilita enlazar con Chacao después.",
+      "faq": [
+        {
+          "question": "¿Dónde se reconoce mejor el trabajo de Burle Marx?",
+          "answer": "En el paso de los senderos curvos a los patios ornamentales, donde los muros, el agua y las plantas organizan el espacio."
+        },
+        {
+          "question": "¿El Planetario Humboldt sigue el horario del parque?",
+          "answer": "Sus funciones tienen programación propia. Ver la cúpula desde el paseo y entrar a una función son actividades distintas."
+        }
+      ],
+      "hours": "La agenda publicada a finales de octubre de 2026 indicaba martes a domingo, 5:30–19:30. Consulta los avisos de INPARQUES durante la restauración."
+    },
+    "en": {
+      "about": "Roberto Burle Marx, Fernando Tábora and John Stoddart designed the park that opened in 1961. Lawns alternate with ornamental courtyards and artificial lakes, so the scenery changes from one stretch to the next.",
+      "advice": "For a short first visit, pick one ornamental courtyard and one lake. If the group wants to visit the Humboldt Planetarium, check its programme before deciding the order of your stops.",
+      "before": "INPARQUES announced restoration works in November 2026. Follow the open paths and check access to interior gardens and attractions separately.",
+      "stay": "Altamira and Los Palos Grandes offer lodging near Line 1 for Miranda station. After a morning in the park, that base also makes it easy to continue to Chacao.",
+      "faq": [
+        {
+          "question": "Where is Burle Marx’s work most visible?",
+          "answer": "Look at the transition from curving paths to the ornamental courtyards, where walls, water and plants shape the space."
+        },
+        {
+          "question": "Does the Humboldt Planetarium use park hours?",
+          "answer": "Shows have their own programme. Viewing the dome from the paths and going to a show are separate activities."
+        }
+      ],
+      "hours": "A programme published in late October 2026 listed Tuesday–Sunday, 5:30–19:30. Check INPARQUES notices during the restoration."
+    },
+    "zh": {
+      "about": "罗伯托·布尔·马克思、费尔南多·塔沃拉与约翰·斯托达特共同设计的公园于 1961 年开放。草坪、装饰庭院和人工湖交替分布，走过不同路段时，景观会不断变化。",
+      "advice": "第一次来且时间有限，可以各选一处庭院和湖畔。如果同行人想进洪堡天文馆，先看放映安排，再定游览顺序。",
+      "before": "委内瑞拉国家公园管理机构于 2026 年 11 月发布修复工程消息。园内走开放步道，庭院与游乐设施单独看现场出入安排。",
+      "stay": "住阿尔塔米拉或洛斯帕洛斯格兰德斯，方便乘地铁 1 号线到米兰达站。上午游园后也容易继续前往查考。",
+      "faq": [
+        {
+          "question": "哪里最能看出布尔·马克思的设计？",
+          "answer": "看弯曲步道过渡到装饰庭院的地方，围墙、水景和植物共同划定庭院空间。"
+        },
+        {
+          "question": "洪堡天文馆和公园同时开放吗？",
+          "answer": "天文馆有独立的放映安排。路上看圆顶与入馆看节目可分别安排。"
+        }
+      ],
+      "hours": "2026 年 10 月底发布的活动安排列为周二至周日 5:30–19:30。修复期间留意国家公园管理机构的公告。"
+    }
+  },
+  "altamira-square": {
+    "es": {
+      "about": "La plaza abrió en 1945 como parte del desarrollo de Altamira. El diseño de Arthur Kahn y la construcción impulsada por Luis Roche acompañaron el crecimiento de Caracas hacia el este. El obelisco ordena la perspectiva entre el metro y la montaña.",
+      "advice": "Empieza en el sector sur si te interesa la foto del obelisco y el Ávila. Si la montaña queda cubierta, acércate a las gradas para leer las proporciones de la plaza.",
+      "before": "La plaza tiene niveles y está rodeada de vías transitadas. Si prefieres evitar escaleras, visita uno de los niveles por su propia acera y cruza únicamente por los pasos señalizados.",
+      "stay": "Altamira deja la plaza y la línea 1 al alcance a pie. Los Palos Grandes es otra base cercana si quieres combinar el obelisco con el Parque del Este al día siguiente.",
+      "faq": [
+        {
+          "question": "¿Plaza Altamira y Plaza Francia son lugares distintos?",
+          "answer": "Son dos nombres del mismo lugar. Para llegar en metro, baja en Altamira."
+        },
+        {
+          "question": "¿Dónde miro hacia el Ávila?",
+          "answer": "Desde el sector sur, mira al norte en dirección al obelisco. La montaña queda detrás cuando el cielo está despejado."
+        }
+      ]
+    },
+    "en": {
+      "about": "The plaza opened in 1945 as Altamira was being developed. Arthur Kahn’s design and Luis Roche’s construction project accompanied Caracas’s eastward growth. The obelisk anchors the view between the metro and the mountain.",
+      "advice": "Start in the southern section for a photo of the obelisk and Ávila. If the mountain is covered, move closer to the steps to appreciate the plaza’s proportions.",
+      "before": "The plaza has several levels and is surrounded by traffic. If you prefer to avoid stairs, explore one level from its adjoining sidewalk and cross only at marked crossings.",
+      "stay": "Altamira puts the plaza and Line 1 within walking distance. Los Palos Grandes is another nearby base if you want to pair the obelisk with East Park the next day.",
+      "faq": [
+        {
+          "question": "Are Plaza Altamira and Plaza Francia two places?",
+          "answer": "They are two names for the same place. For the metro, get off at Altamira."
+        },
+        {
+          "question": "Where should I look toward Ávila?",
+          "answer": "From the southern section, look north toward the obelisk. The mountain stands behind it in clear weather."
+        }
+      ]
+    },
+    "zh": {
+      "about": "广场于 1945 年开放，是阿尔塔米拉开发的一部分。阿瑟·卡恩的设计和路易斯·罗切推动的建设，伴随加拉加斯向东扩展。方尖碑组织起从地铁向山脉延伸的视线。",
+      "advice": "想把方尖碑和阿维拉山拍进同一张图，可以先到南侧。山被云遮住时，走近台阶观察广场各部分的比例。",
+      "before": "广场有不同高程，外围车流较多。需要避开台阶时，可以从相邻人行道选一个高程游览，过街走标有行人路线的路口。",
+      "stay": "住阿尔塔米拉可以步行到广场和地铁 1 号线。想第二天接着走东公园，也可以住附近的洛斯帕洛斯格兰德斯。",
+      "faq": [
+        {
+          "question": "阿尔塔米拉广场和法国广场是两处吗？",
+          "answer": "两个名字指同一座广场。乘地铁时在 Altamira 站下车。"
+        },
+        {
+          "question": "从哪里可以望见阿维拉山？",
+          "answer": "从广场南侧对着方尖碑朝北看，晴朗时山在方尖碑后方。"
+        }
+      ]
+    }
+  },
+  "parque-central-complex": {
+    "zh": {
+      "about": "中央公园建筑群把高层住宅、办公和展览放进同一个街区。沿玻利瓦尔大道看双塔是阅读天际线的起点，看完再从地面层找美术馆、住宅和办公各自的出入口。",
+      "advice": "把当日展览的馆名和门牌存进手机。拍完双塔再找对应入口，可少走几段通道。",
+      "before": "公共通道可作步行经过。进入住宅、办公楼或场馆前看门口标识，开放范围各有不同。",
+      "stay": "如果当天想看当代艺术馆和美术区，可选 Parque Central 或 Bellas Artes 地铁站附近住宿，再按首个展馆安排到达。",
+      "faq": [
+        {
+          "question": "参观双塔外观需要进写字楼吗？",
+          "answer": "从玻利瓦尔大道的公共步道就能同时看到两座塔，按馆名寻找入口后再进入室内。"
+        },
+        {
+          "question": "这里和东部公园是同一处吗？",
+          "answer": "这是 El Conde 的混合用途建筑群。导航请用 Complejo Parque Central，别把目的地设成 Parque del Este。"
+        }
+      ]
+    },
+    "en": {
+      "about": "Parque Central combines high-rise housing, offices and exhibition space in one development. Start with the two towers as a skyline landmark on Avenida Bolívar, then see how different doorways at street level lead to a museum, offices or housing.",
+      "advice": "Save the name and entrance of the venue on your phone. After seeing the towers, go directly to the right concourse.",
+      "before": "Use public pedestrian passages. The entrances to residences, offices and museums each have their own access rules.",
+      "stay": "For a day combining the contemporary art museum with Bellas Artes, look for accommodation near Parque Central or Bellas Artes metro and use the first venue to plan your approach.",
+      "faq": [
+        {
+          "question": "Do I need to enter an office tower to see both towers?",
+          "answer": "You can see the pair from the public frontage on Avenida Bolívar. Find a specific museum entrance separately if going indoors."
+        },
+        {
+          "question": "Is this the same place as East Park?",
+          "answer": "This is the mixed-use complex in El Conde. Search for Complejo Parque Central as your map destination."
+        }
+      ]
+    },
+    "es": {
+      "about": "Parque Central reúne viviendas en altura, oficinas y salas de exposición en un mismo conjunto. Las dos torres se leen juntas desde la avenida Bolívar. Al bajar la vista, cada entrada conduce a un uso distinto.",
+      "advice": "Guarda el nombre y la entrada del recinto en el teléfono. Después de ver las torres, dirígete directamente al paso que te corresponde.",
+      "before": "Usa los pasos públicos. Cada acceso a viviendas, oficinas y museos tiene sus propias condiciones.",
+      "stay": "Para combinar el museo de arte contemporáneo con Bellas Artes, busca alojamiento cerca del metro Parque Central o Bellas Artes según el orden de las visitas.",
+      "faq": [
+        {
+          "question": "¿Tengo que entrar a una torre para apreciar las dos?",
+          "answer": "Desde el frente público de la avenida Bolívar se ven juntas. Busca la entrada concreta del museo si acabas la visita bajo techo."
+        },
+        {
+          "question": "¿Es el mismo lugar que el Parque del Este?",
+          "answer": "Este es el conjunto de usos mixtos en El Conde. Busca Complejo Parque Central en el mapa."
+        }
+      ]
+    }
+  },
+  "ibrahim-al-ibrahim-mosque": {
+    "zh": {
+      "about": "清真寺 1993 年在克夫拉达翁达的卡列雷阿尔街启用。设计将穹顶、宣礼塔和门廊放在不同高度，站在公共街道上就能读清三者在城市街区中的关系。",
+      "advice": "顺外侧人行道慢慢换个角度。先看整座清真寺轮廓，再走到可以看到门廊细节的地方。",
+      "before": "礼拜时把门口通道留给信众。希望入内时先向清真寺了解访客入口和拍照规定。",
+      "stay": "将住宿选在 Plaza Venezuela 一带，白天安排前往克夫拉达翁达，并与马里佩雷斯或考沃斯公园的行程错开礼拜时间。",
+      "faq": [
+        {
+          "question": "导航出现直布罗陀的同名地点怎么办？",
+          "answer": "在地图上加上 Quebrada Honda, Caracas, Venezuela，再确认落点在卡列雷阿尔街附近。"
+        },
+        {
+          "question": "如何兼顾拍照和礼拜？",
+          "answer": "从公共步道拍穹顶和宣礼塔，向前景留出通行空间，避免把进出礼拜的人作为画面主体。"
+        }
+      ]
+    },
+    "en": {
+      "about": "Opened in 1993 on Calle Real in Quebrada Honda, the mosque uses a dome, minaret and portal at different heights. A view from the public street shows how those three elements mark the building among its neighbours.",
+      "advice": "Change angles along the street. Start with the whole silhouette, then move until you can look closely at the portal.",
+      "before": "Keep the entrance clear at prayer time. Ask the mosque which gate visitors may use and whether photography is permitted inside.",
+      "stay": "Look near Plaza Venezuela for a base. Visit Quebrada Honda by day and work around the prayer schedule if you are pairing it with Maripérez or Los Caobos.",
+      "faq": [
+        {
+          "question": "What if the map shows the mosque in Gibraltar?",
+          "answer": "Add Quebrada Honda, Caracas, Venezuela and check that the result is near Calle Real."
+        },
+        {
+          "question": "How can I take photos while respecting worship?",
+          "answer": "Frame the dome and minaret from the pavement. Leave the entrance clear and avoid making people arriving for worship your subject."
+        }
+      ]
+    },
+    "es": {
+      "about": "La mezquita, inaugurada en 1993 en la calle Real de Quebrada Honda, escalona cúpula, minarete y portal para distinguirse entre los edificios vecinos. Desde la calle pública se lee bien la relación entre las tres piezas.",
+      "advice": "Cambia de ángulo por la acera. Empieza por la silueta completa y acércate después para mirar el portal.",
+      "before": "Deja libre el paso durante los rezos. Si quieres entrar, pregunta en la mezquita qué acceso usan las visitas y si se permiten fotos dentro.",
+      "stay": "Busca una base cerca de Plaza Venezuela. Ve a Quebrada Honda de día y coordina los rezos si combinas la parada con Maripérez o Los Caobos.",
+      "faq": [
+        {
+          "question": "¿Qué hago si el mapa muestra la mezquita de Gibraltar?",
+          "answer": "Añade Quebrada Honda, Caracas, Venezuela y comprueba que el punto quede cerca de la calle Real."
+        },
+        {
+          "question": "¿Cómo tomo fotos respetando el culto?",
+          "answer": "Encuadra la cúpula y el minarete desde la acera. Deja libre la entrada y evita hacer protagonistas de la foto a quienes acuden a rezar."
+        }
+      ]
+    }
+  },
+  "paseo-los-proceres": {
+    "zh": {
+      "about": "英雄大道是城市民族纪念系统的一段。建筑师路易斯·马劳塞纳设计的轴线把几处纪念设施连在一起，1956 年启用的整体工程从大学城方向延伸到军校一带。",
+      "advice": "先从轴线观看双列纪念构筑物，再走近浮雕。短停时挑一幅细看，仍能理解大道的历史主题。",
+      "before": "遇仪式按开放步道和现场标识通行。军事设施入口与公共步道分别管理。",
+      "stay": "想串联大学城和英雄大道，可住 Plaza Venezuela 一带，按当天先访大学城还是纪念步道决定接驳顺序。",
+      "faq": [
+        {
+          "question": "从哪里最容易看出大道的设计？",
+          "answer": "在开放的轴线中央向纪念物方向看，再斜走到浮雕旁比较正面与侧面。"
+        },
+        {
+          "question": "走到军校一端要经过什么地方？",
+          "answer": "循开放公共步道到纪念区，把军事入口当作独立管理区域，按标识选择折返位置。"
+        }
+      ]
+    },
+    "en": {
+      "about": "Paseo Los Próceres is part of the larger Sistema de la Nacionalidad. Luis Malaussena's design linked several memorial spaces along an axis between the university area and the military schools. The scheme opened in 1956.",
+      "advice": "Look at the paired monuments along the axis, then step closer to one relief. Even that short walk gives you an idea of the avenue's story.",
+      "before": "During ceremonies, use paths marked open. The military gates and the public promenade follow separate rules.",
+      "stay": "If you are combining the university campus and the memorial, consider a base near Plaza Venezuela and plan transfers around the first stop.",
+      "faq": [
+        {
+          "question": "Where is the layout easiest to see?",
+          "answer": "On the open centre line, look towards the monuments, then move over to the reliefs for a diagonal view."
+        },
+        {
+          "question": "How far can I walk towards the military schools?",
+          "answer": "Follow the open public promenade to the memorial area and use signs at the separate military gate to choose your turnaround point."
+        }
+      ]
+    },
+    "es": {
+      "about": "El Paseo Los Próceres integra el Sistema de la Nacionalidad. El trazado de Luis Malaussena enlazó varios espacios conmemorativos en un eje entre el entorno universitario y las escuelas militares. El conjunto se inauguró en 1956.",
+      "advice": "Mira primero las piezas monumentales alineadas y acércate después a un relieve. En una visita breve, eso basta para captar el tema del paseo.",
+      "before": "En ceremonias usa los pasos indicados. Los accesos militares y la caminería pública tienen condiciones distintas.",
+      "stay": "Para combinar la Ciudad Universitaria y el paseo, busca alojamiento cerca de Plaza Venezuela y planifica los traslados según la primera visita.",
+      "faq": [
+        {
+          "question": "¿Dónde aprecio mejor el trazado?",
+          "answer": "Mira hacia los monumentos desde el eje público abierto y pásate luego a los relieves para una vista en diagonal."
+        },
+        {
+          "question": "¿Hasta dónde se puede caminar hacia las escuelas militares?",
+          "answer": "Usa el paseo público abierto hasta el monumento y sigue la señalización del acceso militar para decidir dónde dar la vuelta."
+        }
+      ]
+    }
+  },
+  "quinta-de-anauco": {
+    "zh": {
+      "about": "阿瑙科庄园的旧宅约在 1797 年建成。选址当时仍在城外，房子和菜园、咖啡种植地相邻。现在参观殖民艺术时，家具和器物所在的房间也能说明当年住宅怎样使用。",
+      "advice": "先走庭院，再进展厅看器物。这样可以把带采光的公共空间和较封闭的室内陈设连起来看。",
+      "before": "进门先问可通行房间与摄影区域。庭院、旧门槛和陈列空间的脚下条件不同。",
+      "stay": "优先考虑 San Bernardino 一带，早到庄园后再去安瑙科河周边。若将看展和缆车放在同日，预留到马里佩雷斯的接驳。",
+      "faq": [
+        {
+          "question": "庄园和殖民艺术博物馆要分两次进吗？",
+          "answer": "殖民艺术博物馆设在庄园内。先到主入口了解当天展厅与庭院的开放范围。"
+        },
+        {
+          "question": "只想看建筑，哪一处值得停？",
+          "answer": "站在允许参观的门廊看庭院，再转向较封闭的展室入口，比较采光与住宅动线。"
+        }
+      ]
+    },
+    "en": {
+      "about": "The country house was completed around 1797, when the land lay outside the city among gardens and coffee plots. Its rooms now help put the colonial furniture and other objects back into a domestic setting.",
+      "advice": "Walk through the courtyard first. The light and layout there make the more enclosed rooms easier to understand.",
+      "before": "Ask which rooms are open and where photos are permitted. Surfaces vary between the patio, old thresholds and display rooms.",
+      "stay": "Look in San Bernardino if the estate is your first stop. If you plan a cable-car ride the same day, allow time for a separate transfer to Maripérez.",
+      "faq": [
+        {
+          "question": "Do I need separate stops for the house and the Colonial Art Museum?",
+          "answer": "The museum occupies the estate house. Enter at the main gate and ask which rooms and garden areas are open that day."
+        },
+        {
+          "question": "What should I focus on if I came for the architecture?",
+          "answer": "Look into the courtyard from an open doorway, then turn to the galleries to compare light and circulation."
+        }
+      ]
+    },
+    "es": {
+      "about": "La casa de campo se terminó hacia 1797, cuando el terreno quedaba fuera de Caracas entre huertas y cafetales. Las habitaciones ayudan hoy a devolver muebles y objetos coloniales a su escala doméstica.",
+      "advice": "Recorre primero el patio. Su luz y su trazado preparan la mirada para las salas interiores más cerradas.",
+      "before": "Pregunta qué salas están abiertas y dónde se permiten fotos. El piso cambia entre patio, umbrales antiguos y galerías.",
+      "stay": "Busca alojamiento en San Bernardino si la Quinta es tu primera parada. Si además subes en teleférico, reserva tiempo para un traslado aparte a Maripérez.",
+      "faq": [
+        {
+          "question": "¿La Quinta y el Museo de Arte Colonial son dos paradas?",
+          "answer": "El museo ocupa la Quinta. En la entrada principal puedes consultar qué salas y jardines abren ese día."
+        },
+        {
+          "question": "¿Dónde me detengo si vengo por el edificio?",
+          "answer": "Mira el patio desde una puerta habilitada y gira hacia las salas para comparar iluminación y recorrido."
+        }
+      ]
+    }
+  },
+  "paseo-el-calvario": {
+    "zh": {
+      "about": "卡尔瓦里奥山坡的石阶把埃尔西伦西奥街网与高处的公园连在一起。联邦拱门在公园周围的历史景观中很醒目，委内瑞拉文化部门已将这一建筑列为国家历史纪念物。",
+      "advice": "爬到第一处开放平台先回头看街景，觉得还有余力再走高处。",
+      "before": "把台阶和平台按当天开放范围串起来。雨后脚下湿滑时，可只走较低处并留足返程。",
+      "stay": "选靠近 El Silencio 或 Capitolio 地铁站的住宿，可把爬坡排在体力充沛的白天，再接老城博物馆或广场。",
+      "faq": [
+        {
+          "question": "第一次来要爬到最高处吗？",
+          "answer": "第一处开放平台就有街网视角。按开放状况和体力安排继续上坡或折返。"
+        },
+        {
+          "question": "拍照时从哪里看山下街道？",
+          "answer": "在面向埃尔西伦西奥的平台停下，从阶梯行进线外回拍山下街景。"
+        }
+      ]
+    },
+    "en": {
+      "about": "Stone stairs connect El Silencio's street grid to the hill park above. The Federation Arch is a prominent feature around the park and has been recognised as a national historic monument by Venezuela's Ministry of Culture.",
+      "advice": "Look back from the first open landing before deciding whether to tackle the higher steps.",
+      "before": "Use the steps and landings open that day. After rain, a lower section gives you a view without committing to the entire climb.",
+      "stay": "Look near El Silencio or Capitolio metro to make the uphill walk an early daytime stop before visiting the old centre.",
+      "faq": [
+        {
+          "question": "Do I need to climb to the top on my first visit?",
+          "answer": "The first open landing gives a view back over the street grid. Continue or turn back according to access and your energy."
+        },
+        {
+          "question": "Where can I photograph the streets below?",
+          "answer": "Use a landing facing El Silencio and stand clear of the walking line on the stairs."
+        }
+      ]
+    },
+    "es": {
+      "about": "La escalinata enlaza la trama de El Silencio con el parque en lo alto. El Arco de la Federación sobresale en ese entorno histórico y el Ministerio de Cultura venezolano lo declaró Monumento Histórico Nacional.",
+      "advice": "Al llegar al primer descanso abierto, mira hacia atrás antes de decidir si subes más.",
+      "before": "Enlaza los tramos abiertos del día. Después de llover puedes quedarte en la parte baja y reservar margen para volver.",
+      "stay": "Busca una base cerca del metro El Silencio o Capitolio para subir de día con fuerzas y seguir después por el casco histórico.",
+      "faq": [
+        {
+          "question": "¿Tengo que llegar arriba en la primera visita?",
+          "answer": "Desde el primer descanso abierto ya se ve la cuadrícula de calles. Sigue o vuelve según el acceso y tu ritmo."
+        },
+        {
+          "question": "¿Dónde fotografío las calles de abajo?",
+          "answer": "Elige un descanso orientado a El Silencio y deja libre la línea de paso en los escalones."
+        }
+      ]
+    }
+  },
+  "caracas-athenaeum": {
+    "zh": {
+      "about": "加拉加斯雅典娜文化中心 1931 年创立，将演出、教学和艺术交流放在同一个机构。它在不同时期使用过不同场地，到访路线应从当天节目列出的场馆开始安排。",
+      "advice": "买票时把主办方、场地和开始时间分别记下。若活动标的是 La Colina，再导航到拉萨尔大道尽头。",
+      "before": "演出开门与开场通常是两个时点。到场先看门口节目和票面地址是否一致。",
+      "stay": "去 La Colina 看夜间节目，可选 Plaza Venezuela 或 Sabana Grande 一带并约好散场接送。演出若在另一剧院，就围绕票面地址选住宿。",
+      "faq": [
+        {
+          "question": "旧照片里的美术区建筑还是现在的入口吗？",
+          "answer": "机构资料列的地址是拉萨尔大道尽头 Quinta La Colina。演出具体入口看当期节目。"
+        },
+        {
+          "question": "只想参观，没买演出票怎么办？",
+          "answer": "可找公开讲座、展览或活动场次。沿街走到机构地址时，以门口公告掌握当天面向公众的安排。"
+        }
+      ]
+    },
+    "en": {
+      "about": "Founded in 1931, the Ateneo has brought performance, education and artistic exchange together. It has used different venues over its history, so use the hall listed on the current programme to plan your trip.",
+      "advice": "Record the organiser, hall and start time separately when booking. If the listing says La Colina, navigate to the end of Avenida La Salle.",
+      "before": "Doors and curtain times serve different purposes. Check the programme at the entrance against the address on the ticket.",
+      "stay": "For an evening at La Colina, look near Plaza Venezuela or Sabana Grande and arrange pickup after the event. For a show at another theatre, choose around the address on the ticket.",
+      "faq": [
+        {
+          "question": "Is the Bellas Artes building in old photos still the entrance?",
+          "answer": "The institution lists Quinta La Colina at the end of Avenida La Salle. For a performance, follow the entrance named in the current programme."
+        },
+        {
+          "question": "Can I visit without a performance ticket?",
+          "answer": "Look for a public talk, exhibition or open session. If you go to the street address, read the notice for that day's public activities."
+        }
+      ]
+    },
+    "es": {
+      "about": "Fundado en 1931, el Ateneo ha reunido espectáculos, formación e intercambio artístico. Ha usado distintos recintos a lo largo de su historia, de modo que conviene planificar la visita a partir de la sala que figure en la cartelera actual.",
+      "advice": "Al reservar, separa organizador, sala y hora de inicio. Si el anuncio indica La Colina, busca el final de la avenida La Salle.",
+      "before": "La apertura de puertas y el comienzo de la función son momentos distintos. Al llegar, compara la cartelera con la dirección de la entrada.",
+      "stay": "Para una función nocturna en La Colina, considera Plaza Venezuela o Sabana Grande y acuerda la recogida al salir. Para otra sala, busca cerca de la dirección de la entrada.",
+      "faq": [
+        {
+          "question": "¿El edificio de Bellas Artes de las fotos antiguas sigue siendo la entrada?",
+          "answer": "La institución indica Quinta La Colina, al final de la avenida La Salle. Para una función, sigue el acceso indicado en la cartelera."
+        },
+        {
+          "question": "¿Puedo ir sin comprar una entrada para una función?",
+          "answer": "Busca charlas, exposiciones o actividades públicas. Si llegas a la sede, consulta el aviso con la programación del día."
+        }
+      ]
+    }
+  },
+  "humboldt-hotel": {
+    "zh": {
+      "about": "托马斯·萨纳夫里亚设计的圆筒形酒店于 1956 年启用。把它放回山脊中看，最容易理解圆形平面为何能将城市谷地与北侧山海方向都纳入建筑视野。",
+      "advice": "出发前把酒店或餐厅预订和下山安排都确认好。只想看建筑外观，就从上站沿开放步道取景。",
+      "before": "有云雾时先认清返回上站的方向。酒店门厅、餐厅和山顶公共步道的进入条件分别安排。",
+      "stay": "计划住山顶可直接与洪堡酒店订房并确认行李接驳。只做白天参观，可选加拉加斯市内靠马里佩雷斯接驳方便的住宿。",
+      "faq": [
+        {
+          "question": "有缆车票就能进酒店吗？",
+          "answer": "缆车票对应运输。酒店入住、餐厅预订和活动分别由酒店安排，从公共步道可看外观。"
+        },
+        {
+          "question": "遇雾还值得走到塔旁吗？",
+          "answer": "在开放步道看圆柱轮廓，云移动时会露出山脊。提前给返回缆车上站留时间。"
+        }
+      ]
+    },
+    "en": {
+      "about": "Designed by Tomás Sanabria, the cylindrical hotel opened in 1956. Viewed on its ridge, the circular form makes sense as a way to bring both the city valley and the outlook north into the building's view.",
+      "advice": "Confirm your hotel or restaurant booking and return down the mountain before leaving. For an exterior visit, take the open path from the upper station.",
+      "before": "In cloud, keep track of the route back to the station. The hotel lobby, restaurant and public ridge path each have their own access arrangements.",
+      "stay": "Book directly and confirm the luggage transfer for a summit stay. For a daytime visit, choose a city base with a straightforward transfer to Maripérez.",
+      "faq": [
+        {
+          "question": "Does my cable-car ticket include the hotel?",
+          "answer": "Your ticket covers the ride. The hotel handles rooms, restaurant bookings and events separately, and you can view the tower from the public walk."
+        },
+        {
+          "question": "Is the tower worth seeing in cloud?",
+          "answer": "You can look at its silhouette from an open part of the walk and catch the ridge as the cloud moves. Allow time to return to the cable car."
+        }
+      ]
+    },
+    "es": {
+      "about": "La torre cilíndrica de Tomás Sanabria se inauguró en 1956. Vista sobre la cresta, su forma circular explica cómo el edificio abarca tanto el valle de Caracas como el panorama hacia el norte.",
+      "advice": "Confirma con antelación la reserva del hotel o restaurante y la bajada de la montaña. Para ver el exterior, sigue el paso abierto desde la estación superior.",
+      "before": "Si entra niebla, conserva la referencia de regreso a la estación. El vestíbulo, el restaurante y el paseo público tienen accesos distintos.",
+      "stay": "Para dormir en la cumbre, reserva directamente y confirma el traslado de equipaje. Para una visita de día, busca una base en Caracas con un traslado sencillo a Maripérez.",
+      "faq": [
+        {
+          "question": "¿La entrada del teleférico incluye el hotel?",
+          "answer": "La entrada cubre el viaje. El hotel gestiona habitaciones, restaurante y actos por separado. La torre se ve desde el paseo público."
+        },
+        {
+          "question": "¿Vale la pena acercarse con niebla?",
+          "answer": "Mira la silueta desde un tramo abierto y observa la cresta cuando se muevan las nubes. Deja margen para volver al teleférico."
+        }
+      ]
+    }
+  },
+  "galipan": {
+    "zh": {
+      "about": "加利潘的北坡聚落沿山路与耕地展开。花卉种植与住宅、餐饮一起塑造了景观，从公共道路可看见耕地与房屋随坡势分层。",
+      "advice": "同一个司机或服务点约好来回时间与上车位置。到了先选一段公共道路散步，再决定要不要加上用餐。",
+      "before": "道路沿地势起伏。留意车辆通行，经过花田、住宅和观景地时走公共一侧，并遵循私人场地的进入规则。",
+      "stay": "想住加利潘就选择能说明当晚接送与返程的山村客栈。若当天还要游加拉加斯市区，可住山下并约白天往返。",
+      "faq": [
+        {
+          "question": "缆车上站就是圣何塞村吗？",
+          "answer": "上站位于山脊，圣何塞村在北坡。先落实转车方式、村内下车点和返程。"
+        },
+        {
+          "question": "看到花田可以进去拍照吗？",
+          "answer": "从公共道路可取景。希望进耕地时，先向经营者了解接待安排。"
+        }
+      ]
+    },
+    "en": {
+      "about": "Galipán is a mountainside settlement spread along roads and cultivated plots on the northern slope. Flowers, houses and places to eat are part of the same working landscape. From the public road you can see how the slopes stagger the homes and gardens.",
+      "advice": "Arrange both legs and a pickup place with the driver or service. Walk a stretch of the public road first and then decide whether to add a meal.",
+      "before": "The roadway follows the slope. Leave room for vehicles and stay on the public side of gardens and homes unless you have arranged access.",
+      "stay": "Choose a Galipán inn that can explain an evening transfer and the return. For a day with Caracas city sights as well, stay in town and reserve a daytime round trip.",
+      "faq": [
+        {
+          "question": "Is the cable-car upper station in San José de Galipán?",
+          "answer": "The station is on the ridge and San José is on the northern slope. Arrange the onward ride, village drop-off and return."
+        },
+        {
+          "question": "Can I walk into flower plots to take pictures?",
+          "answer": "Photograph them from the public road. For a closer visit, ask the grower about admission first."
+        }
+      ]
+    },
+    "es": {
+      "about": "Galipán se extiende por caminos y parcelas de la vertiente norte. Flores, viviendas y restaurantes comparten un paisaje de trabajo. Desde la vía pública se ve cómo la ladera escalona casas y cultivos.",
+      "advice": "Acuerda ambos trayectos y el punto de recogida con el conductor o prestador. Recorre primero un tramo de vía pública y decide después si añades una comida.",
+      "before": "La vía sigue la pendiente. Deja paso a los vehículos y permanece en el lado público de cultivos y viviendas hasta contar con autorización.",
+      "stay": "Elige una posada de Galipán que explique cómo se llega por la noche y cómo se regresa. Si también visitas la ciudad, duerme abajo y reserva una ida y vuelta de día.",
+      "faq": [
+        {
+          "question": "¿La estación superior del teleférico queda en San José de Galipán?",
+          "answer": "La estación está en la cresta y San José en la ladera norte. Organiza el enlace, el punto de llegada al pueblo y el regreso."
+        },
+        {
+          "question": "¿Puedo entrar a los cultivos de flores para hacer fotos?",
+          "answer": "Toma la foto desde la vía pública. Si deseas acercarte, pregunta al productor por las condiciones de acceso."
+        }
+      ]
+    }
+  },
+  "el-avila-national-park": {
+    "zh": {
+      "about": "瓦莱拉雷帕诺国家公园在 1958 年设立，保护分隔加拉加斯谷地和北部海岸的山系。萨瓦斯涅韦斯入口是一条从城市走进山地的路线，适合从坡度、植被与回望城市的变化理解山脉。",
+      "advice": "先向守园人员询问当天可走到哪里，再选一个有标识的折返点。上坡时间和返程余量分开算。",
+      "before": "按守园站的步道开放安排走。带水并穿有抓地力的鞋，云雨遮住视线时尤需沿已走的有标识路线返回。",
+      "stay": "若萨瓦斯涅韦斯步道是首站，可选 Altamira 一带住宿，往返都使用同一个步道入口。缆车另从马里佩雷斯出发。",
+      "faq": [
+        {
+          "question": "步道和缆车应该用同一个地图点吗？",
+          "answer": "步行用 Sabas Nieves 的步道入口。坐缆车用 Estación Maripérez，两处对应不同路线。"
+        },
+        {
+          "question": "走不到高处还能看到什么？",
+          "answer": "在允许停留的低处平台回看加拉加斯，再留意山坡植被和空气湿度的变化。"
+        }
+      ]
+    },
+    "en": {
+      "about": "Declared in 1958, Waraira Repano National Park protects the mountains between the Caracas valley and the northern coast. From Sabas Nieves, changing slope, vegetation and views of the city mark the transition from streets to mountain terrain.",
+      "advice": "Ask the ranger how far the trail is open and choose a marked turnaround. Set aside return time separately from the climb.",
+      "before": "Follow the ranger post's opening instructions. Carry water and wear shoes with grip. Return by the marked path you came up if cloud or rain limits visibility.",
+      "stay": "Stay around Altamira if you plan to start at Sabas Nieves and use the same trailhead on the way out. The cable car starts separately at Maripérez.",
+      "faq": [
+        {
+          "question": "Do the walking trail and cable car use the same map pin?",
+          "answer": "For walking use the Sabas Nieves trailhead. For the cable car use Estación Maripérez. They serve different routes."
+        },
+        {
+          "question": "What can I see without climbing far?",
+          "answer": "Look back over Caracas from an allowed early stopping point and watch how the slope and vegetation change near the entrance."
+        }
+      ]
+    },
+    "es": {
+      "about": "Decretado en 1958, el Parque Nacional Waraira Repano protege las montañas entre el valle de Caracas y el litoral norte. Desde Sabas Nieves, las pendientes, la vegetación y las vistas hacia la ciudad marcan el paso de las calles a la montaña.",
+      "advice": "Pregunta al guardaparques hasta dónde está abierto el sendero y elige un punto señalizado para regresar. Calcula el regreso aparte de la subida.",
+      "before": "Sigue las indicaciones del puesto de guardaparques. Lleva agua y calzado con agarre. Si la niebla o lluvia reduce la visibilidad, vuelve por la misma senda marcada.",
+      "stay": "Busca una base en Altamira si empiezas en Sabas Nieves y usa la misma entrada para volver. El teleférico sale por separado desde Maripérez.",
+      "faq": [
+        {
+          "question": "¿Uso el mismo punto del mapa para el sendero y el teleférico?",
+          "answer": "Para caminar, busca la entrada de Sabas Nieves. Para el teleférico, selecciona Estación Maripérez. Son recorridos distintos."
+        },
+        {
+          "question": "¿Qué veo sin subir mucho?",
+          "answer": "Mira hacia Caracas desde una parada habilitada al comienzo y observa cómo cambian la ladera y la vegetación cerca de la entrada."
+        }
+      ]
+    }
+  },
+  "parque-del-oeste": {
+    "zh": {
+      "about": "西部公园于 1983 年 12 月开放，后来以阿利·普里梅拉命名。湖岸给树荫步行留出了开口，露天声学舞台则将公园游憩与演出活动连在一起。",
+      "advice": "从 Gato Negro 一侧进门先看湖岸，一趟短访再从开放步道找露天舞台。遇节目时可按现场入口调整顺序。",
+      "before": "活动场地、湖边步道和草地各有使用方式。沿开放湖岸通行，遇围挡时留在已有步道上。",
+      "stay": "若西部公园与卡尔瓦里奥同日，可住 Capitolio 或 El Silencio 一带，先查地铁 1 号线运行，再去 Gato Negro。",
+      "faq": [
+        {
+          "question": "公园从 Gato Negro 地铁站哪边走？",
+          "answer": "出站后找 Avenida Sucre 一侧的 Parque Alí Primera 公园门，用标示的过街通道到入口。"
+        },
+        {
+          "question": "湖边和露天舞台适合一次看完吗？",
+          "answer": "先问门口哪些步道开放，能连通时先到湖岸，再沿允许通行的路径去露天舞台。"
+        }
+      ]
+    },
+    "en": {
+      "about": "The western park opened in December 1983 and now bears the name of Alí Primera. The lake opens a break in the trees, while an outdoor acoustic shell gives the grounds a place for performances as well as everyday recreation.",
+      "advice": "Enter on the Gato Negro side and start at the lake. Add the acoustic shell along the open path, or change the order around an event's entrance.",
+      "before": "The performance space, lakeside paths and planted areas each have designated uses. Use the open lakeside route and stay on the path near barriers.",
+      "stay": "For West Park and El Calvario on one day, look near Capitolio or El Silencio and check Line 1 service before heading to Gato Negro.",
+      "faq": [
+        {
+          "question": "Which way from Gato Negro metro?",
+          "answer": "Look for the Parque Alí Primera gate on Avenida Sucre and use the marked crossing to reach the entrance."
+        },
+        {
+          "question": "Can I see the lake and outdoor stage together?",
+          "answer": "Ask at the gate which paths are open. If they connect, start at the lake and then follow the marked way to the acoustic shell."
+        }
+      ]
+    },
+    "es": {
+      "about": "El parque del oeste abrió en diciembre de 1983 y actualmente lleva el nombre de Alí Primera. El lago abre un claro entre los árboles y la concha acústica incorpora espectáculos al paseo diario del parque.",
+      "advice": "Entra por Gato Negro y empieza por el lago. Añade la concha acústica por la caminería abierta, o cambia el orden según el ingreso a un evento.",
+      "before": "El área de eventos, la orilla y las zonas plantadas tienen usos distintos. Sigue el camino abierto del lago y mantente en la caminería ante una valla.",
+      "stay": "Para combinar el parque y El Calvario en un día, busca alojamiento cerca de Capitolio o El Silencio y revisa la línea 1 antes de ir a Gato Negro.",
+      "faq": [
+        {
+          "question": "¿Por dónde salgo desde el metro Gato Negro?",
+          "answer": "Busca la puerta del Parque Alí Primera en la avenida Sucre y cruza por el paso señalado."
+        },
+        {
+          "question": "¿Puedo ver el lago y la concha en una sola vuelta?",
+          "answer": "Consulta en la puerta qué caminerías están abiertas. Si conectan, empieza por el lago y sigue el paso indicado hacia la concha."
+        }
+      ]
+    }
+  },
+  "caracas-sacred-art-museum": {
+    "es": {
+      "before": "Desciende al antiguo cementerio solo por el paso habilitado por el museo.",
+      "stay": "Busca alojamiento cerca de Capitolio o Bellas Artes para enlazar el casco histórico a pie. Si también vas en teleférico, organiza un traslado aparte hasta Maripérez."
+    },
+    "en": {
+      "before": "Use the museum’s designated access when descending to the former burial area.",
+      "stay": "Base yourself near Capitolio or Bellas Artes for the old-town walk. Arrange a separate transfer to Maripérez for the cable car."
+    },
+    "zh": {
+      "before": "参观旧墓园时，走馆方开放的下行通道。",
+      "stay": "老城步行可住在 Capitolio 或 Bellas Artes 地铁站附近。还要搭缆车的话，另安排去马里佩雷斯站的接驳。"
+    }
+  },
+  "casa-amarilla-caracas": {
+    "es": {
+      "before": "Haz la visita exterior desde la plaza Bolívar y deja libre el acceso institucional.",
+      "stay": "Busca alojamiento cerca de Capitolio o Bellas Artes para enlazar el casco histórico a pie. Si también vas en teleférico, organiza un traslado aparte hasta Maripérez."
+    },
+    "en": {
+      "before": "View the exterior from Plaza Bolívar and leave the government entrance clear.",
+      "stay": "Base yourself near Capitolio or Bellas Artes for the old-town walk. Arrange a separate transfer to Maripérez for the cable car."
+    },
+    "zh": {
+      "before": "从玻利瓦尔广场一侧看建筑外观，给机关入口留出通道。",
+      "stay": "老城步行可住在 Capitolio 或 Bellas Artes 地铁站附近。还要搭缆车的话，另安排去马里佩雷斯站的接驳。"
+    }
+  },
+  "basilica-santa-teresa": {
+    "es": {
+      "before": "En Semana Santa, adapta el ritmo al flujo de fieles y reserva las fotos de la nave para después del oficio.",
+      "stay": "Busca alojamiento cerca de Capitolio o Bellas Artes para enlazar el casco histórico a pie. Si también vas en teleférico, organiza un traslado aparte hasta Maripérez."
+    },
+    "en": {
+      "before": "During Holy Week, follow the flow of worshippers and save nave photographs for after services.",
+      "stay": "Base yourself near Capitolio or Bellas Artes for the old-town walk. Arrange a separate transfer to Maripérez for the cable car."
+    },
+    "zh": {
+      "before": "圣周期间随礼拜人流通行，想拍中殿就等仪式结束。",
+      "stay": "老城步行可住在 Capitolio 或 Bellas Artes 地铁站附近。还要搭缆车的话，另安排去马里佩雷斯站的接驳。"
+    }
+  },
+  "santa-capilla-caracas": {
+    "es": {
+      "before": "La acera de Urdaneta es un punto de observación. Cruza por el paso peatonal para cambiar de ángulo.",
+      "stay": "Busca alojamiento cerca de Capitolio o Bellas Artes para enlazar el casco histórico a pie. Si también vas en teleférico, organiza un traslado aparte hasta Maripérez."
+    },
+    "en": {
+      "before": "Use the Avenida Urdaneta pavement as a viewing point and a marked crossing to change sides.",
+      "stay": "Base yourself near Capitolio or Bellas Artes for the old-town walk. Arrange a separate transfer to Maripérez for the cable car."
+    },
+    "zh": {
+      "before": "先从乌达内塔大道的人行道看外观，换角度时走人行横道。",
+      "stay": "老城步行可住在 Capitolio 或 Bellas Artes 地铁站附近。还要搭缆车的话，另安排去马里佩雷斯站的接驳。"
+    }
+  },
+  "cuartel-san-carlos": {
+    "es": {
+      "before": "Lleva a mano la convocatoria de la actividad para identificar la puerta y la hora de ingreso.",
+      "stay": "Busca alojamiento cerca de Capitolio o Bellas Artes para enlazar el casco histórico a pie. Si también vas en teleférico, organiza un traslado aparte hasta Maripérez."
+    },
+    "en": {
+      "before": "Keep the event announcement handy so you can identify the entrance and admission time.",
+      "stay": "Base yourself near Capitolio or Bellas Artes for the old-town walk. Arrange a separate transfer to Maripérez for the cable car."
+    },
+    "zh": {
+      "before": "参加活动时把主办方公告存好，到现场可直接核对入口和入场时间。",
+      "stay": "老城步行可住在 Capitolio 或 Bellas Artes 地铁站附近。还要搭缆车的话，另安排去马里佩雷斯站的接驳。"
+    }
+  },
+  "plaza-oleary": {
+    "es": {
+      "before": "Cambia de lado por los cruces señalizados. Las vías que bordean las fuentes llevan tráfico.",
+      "stay": "Busca alojamiento cerca de Capitolio o Bellas Artes para enlazar el casco histórico a pie. Si también vas en teleférico, organiza un traslado aparte hasta Maripérez."
+    },
+    "en": {
+      "before": "Use marked crossings between sides of the square. Vehicles use the streets around the fountains.",
+      "stay": "Base yourself near Capitolio or Bellas Artes for the old-town walk. Arrange a separate transfer to Maripérez for the cable car."
+    },
+    "zh": {
+      "before": "喷泉旁的道路有车流，换到广场另一侧时走标示的过街点。",
+      "stay": "老城步行可住在 Capitolio 或 Bellas Artes 地铁站附近。还要搭缆车的话，另安排去马里佩雷斯站的接驳。"
+    }
+  },
+  "villa-santa-ines": {
+    "es": {
+      "before": "Mantén el paseo exterior en la vía pública y toma como referencia la entrada del Instituto del Patrimonio Cultural.",
+      "stay": "Busca alojamiento cerca de Capitolio o Bellas Artes para enlazar el casco histórico a pie. Si también vas en teleférico, organiza un traslado aparte hasta Maripérez."
+    },
+    "en": {
+      "before": "Keep the exterior walk on the public street and use the Cultural Heritage Institute entrance as your landmark.",
+      "stay": "Base yourself near Capitolio or Bellas Artes for the old-town walk. Arrange a separate transfer to Maripérez for the cable car."
+    },
+    "zh": {
+      "before": "外观游览沿公共道路走，以文化遗产研究所入口为辨认地标。",
+      "stay": "老城步行可住在 Capitolio 或 Bellas Artes 地铁站附近。还要搭缆车的话，另安排去马里佩雷斯站的接驳。"
+    }
+  },
+  "casa-primeras-letras": {
+    "es": {
+      "before": "Al recorrer las salas, deja libres los pasos que rodean el patio para grupos escolares.",
+      "stay": "Busca alojamiento cerca de Capitolio o Bellas Artes para enlazar el casco histórico a pie. Si también vas en teleférico, organiza un traslado aparte hasta Maripérez."
+    },
+    "en": {
+      "before": "Keep the passage around the courtyard clear for school groups as you move between rooms.",
+      "stay": "Base yourself near Capitolio or Bellas Artes for the old-town walk. Arrange a separate transfer to Maripérez for the cable car."
+    },
+    "zh": {
+      "before": "在展室之间走动时，给学生团体留出庭院四周的通道。",
+      "stay": "老城步行可住在 Capitolio 或 Bellas Artes 地铁站附近。还要搭缆车的话，另安排去马里佩雷斯站的接驳。"
+    }
+  },
+  "candelaria-church-caracas": {
+    "es": {
+      "before": "Si llegas durante una misa o una fila devocional, deja libre el acceso principal y empieza en la plaza.",
+      "stay": "Busca alojamiento cerca de Capitolio o Bellas Artes para enlazar el casco histórico a pie. Si también vas en teleférico, organiza un traslado aparte hasta Maripérez."
+    },
+    "en": {
+      "before": "If Mass or a devotional queue is in progress, leave the main door clear and start in the square.",
+      "stay": "Base yourself near Capitolio or Bellas Artes for the old-town walk. Arrange a separate transfer to Maripérez for the cable car."
+    },
+    "zh": {
+      "before": "遇到弥撒或礼拜排队时，先到广场看外观，给正门留出通道。",
+      "stay": "老城步行可住在 Capitolio 或 Bellas Artes 地铁站附近。还要搭缆车的话，另安排去马里佩雷斯站的接驳。"
+    }
+  },
+  "museo-bolivariano-caracas": {
+    "es": {
+      "before": "Identifica el letrero del museo antes de entrar. La Casa Natal tiene su propia puerta.",
+      "stay": "Busca alojamiento cerca de Capitolio o Bellas Artes para enlazar el casco histórico a pie. Si también vas en teleférico, organiza un traslado aparte hasta Maripérez."
+    },
+    "en": {
+      "before": "Check the museum sign at the entrance. Bolívar’s birthplace has a separate door.",
+      "stay": "Base yourself near Capitolio or Bellas Artes for the old-town walk. Arrange a separate transfer to Maripérez for the cable car."
+    },
+    "zh": {
+      "before": "进门前看清博物馆招牌，玻利瓦尔故居另有入口。",
+      "stay": "老城步行可住在 Capitolio 或 Bellas Artes 地铁站附近。还要搭缆车的话，另安排去马里佩雷斯站的接驳。"
+    }
+  },
+  "plaza-el-venezolano": {
+    "es": {
+      "before": "Visita el reloj con sol directo para ver la sombra sobre su escala.",
+      "stay": "Busca alojamiento cerca de Capitolio o Bellas Artes para enlazar el casco histórico a pie. Si también vas en teleférico, organiza un traslado aparte hasta Maripérez."
+    },
+    "en": {
+      "before": "Visit the sundial in direct sunlight to see the shadow fall across its scale.",
+      "stay": "Base yourself near Capitolio or Bellas Artes for the old-town walk. Arrange a separate transfer to Maripérez for the cable car."
+    },
+    "zh": {
+      "before": "有直射阳光时去看日晷，可以看到影子落在刻度上。",
+      "stay": "老城步行可住在 Capitolio 或 Bellas Artes 地铁站附近。还要搭缆车的话，另安排去马里佩雷斯站的接驳。"
+    }
+  },
+  "bulevar-de-sabana-grande": {
+    "es": {
+      "before": "Para reunirte con alguien, fija una esquina o una salida del metro. El bulevar se extiende varias cuadras.",
+      "stay": "Busca alojamiento cerca de Plaza Venezuela o Sabana Grande para combinar el metro con un traslado corto a Maripérez."
+    },
+    "en": {
+      "before": "Choose a named corner or metro exit when meeting someone, since the boulevard runs for several blocks.",
+      "stay": "Choose a base near Plaza Venezuela or Sabana Grande to combine metro trips with a short transfer to Maripérez."
+    },
+    "zh": {
+      "before": "和人会合时约定具体路口或地铁出口，这条步行大道绵延多个街区。",
+      "stay": "可住在 Plaza Venezuela 或 Sabana Grande 地铁站附近，平时搭地铁，去马里佩雷斯时另接短程车。"
+    }
+  },
+  "iglesia-de-chiquinquira": {
+    "es": {
+      "before": "Desde avenida Andrés Bello, cruza por el paso peatonal y deja libre el acceso durante la misa.",
+      "stay": "Busca alojamiento cerca de Plaza Venezuela o Sabana Grande para combinar el metro con un traslado corto a Maripérez."
+    },
+    "en": {
+      "before": "Cross Avenida Andrés Bello at a marked crossing and keep the entrance clear during Mass.",
+      "stay": "Choose a base near Plaza Venezuela or Sabana Grande to combine metro trips with a short transfer to Maripérez."
+    },
+    "zh": {
+      "before": "从安德烈斯·贝略大道过街时走人行横道，弥撒期间不要堵住入口。",
+      "stay": "可住在 Plaza Venezuela 或 Sabana Grande 地铁站附近，平时搭地铁，去马里佩雷斯时另接短程车。"
+    }
+  },
+  "centro-comercial-el-recreo": {
+    "es": {
+      "before": "Al entrar, apunta el nivel y el acceso para reencontrarte con tu grupo entre plantas.",
+      "stay": "Busca alojamiento cerca de Plaza Venezuela o Sabana Grande para combinar el metro con un traslado corto a Maripérez."
+    },
+    "en": {
+      "before": "Note the level and entrance when you arrive so your group can meet again across floors.",
+      "stay": "Choose a base near Plaza Venezuela or Sabana Grande to combine metro trips with a short transfer to Maripérez."
+    },
+    "zh": {
+      "before": "进门先记住楼层和入口，分头逛时更容易会合。",
+      "stay": "可住在 Plaza Venezuela 或 Sabana Grande 地铁站附近，平时搭地铁，去马里佩雷斯时另接短程车。"
+    }
+  },
+  "biblioteca-nacional-de-venezuela": {
+    "es": {
+      "before": "Para una consulta, apunta título, autor y signatura antes de salir. El paseo exterior se hace desde el Foro Libertador.",
+      "stay": "Busca alojamiento cerca de Plaza Venezuela o Sabana Grande para combinar el metro con un traslado corto a Maripérez."
+    },
+    "en": {
+      "before": "For a research visit, note the title, author and call number in advance. Start the exterior walk at Foro Libertador.",
+      "stay": "Choose a base near Plaza Venezuela or Sabana Grande to combine metro trips with a short transfer to Maripérez."
+    },
+    "zh": {
+      "before": "查阅书刊前先记下题名、作者和索书号。只看建筑外观可从解放者广场开始。",
+      "stay": "可住在 Plaza Venezuela 或 Sabana Grande 地铁站附近，平时搭地铁，去马里佩雷斯时另接短程车。"
+    }
+  },
+  "museo-estampa-diseno-carlos-cruz-diez": {
+    "es": {
+      "before": "Mira las obras sobre papel a la distancia marcada y encuadra los detalles solo donde se permiten fotos.",
+      "stay": "Busca alojamiento cerca de Plaza Venezuela o Sabana Grande para combinar el metro con un traslado corto a Maripérez."
+    },
+    "en": {
+      "before": "View works on paper from the marked distance and frame details only where photography is permitted.",
+      "stay": "Choose a base near Plaza Venezuela or Sabana Grande to combine metro trips with a short transfer to Maripérez."
+    },
+    "zh": {
+      "before": "纸本作品按现场标线保持距离，在允许拍照的展区再取细节。",
+      "stay": "可住在 Plaza Venezuela 或 Sabana Grande 地铁站附近，平时搭地铁，去马里佩雷斯时另接短程车。"
+    }
+  },
+  "museo-de-los-ninos": {
+    "es": {
+      "before": "Al empezar, elige con los niños dos áreas interactivas y acuerda un punto de encuentro.",
+      "stay": "Busca alojamiento cerca de Plaza Venezuela o Sabana Grande para combinar el metro con un traslado corto a Maripérez.",
+      "hours": "Miércoles a viernes de 9:00 a 16:30, fines de semana y festivos de 10:00 a 16:30."
+    },
+    "en": {
+      "before": "Choose two hands-on areas with the children at the start and agree on a meeting point.",
+      "stay": "Choose a base near Plaza Venezuela or Sabana Grande to combine metro trips with a short transfer to Maripérez.",
+      "hours": "Wednesday to Friday 09:00–16:30, weekends and public holidays 10:00–16:30."
+    },
+    "zh": {
+      "before": "入馆先和孩子选出最想体验的两个互动展区，并约好集合点。",
+      "stay": "可住在 Plaza Venezuela 或 Sabana Grande 地铁站附近，平时搭地铁，去马里佩雷斯时另接短程车。",
+      "hours": "周三至周五 09:00–16:30，周末及法定节假日 10:00–16:30。"
+    }
+  },
+  "nuevo-circo-de-caracas": {
+    "es": {
+      "before": "La vista exterior funciona por sí sola. Si tienes entrada, usa la puerta indicada en la convocatoria.",
+      "stay": "Busca alojamiento cerca de Plaza Venezuela o Sabana Grande para combinar el metro con un traslado corto a Maripérez."
+    },
+    "en": {
+      "before": "The exterior is a visit in its own right. For a scheduled event, use the gate printed on the notice.",
+      "stay": "Choose a base near Plaza Venezuela or Sabana Grande to combine metro trips with a short transfer to Maripérez."
+    },
+    "zh": {
+      "before": "单看外观也值得一站。参加活动时走公告标明的入口。",
+      "stay": "可住在 Plaza Venezuela 或 Sabana Grande 地铁站附近，平时搭地铁，去马里佩雷斯时另接短程车。"
+    }
+  },
+  "parque-carabobo": {
+    "es": {
+      "before": "Baja del metro en Parque Carabobo y sitúate primero junto al conjunto escultórico antes de cruzar la avenida.",
+      "stay": "Busca alojamiento cerca de Plaza Venezuela o Sabana Grande para combinar el metro con un traslado corto a Maripérez."
+    },
+    "en": {
+      "before": "Get off at Parque Carabobo metro station and orient yourself at the sculpture group before crossing the avenue.",
+      "stay": "Choose a base near Plaza Venezuela or Sabana Grande to combine metro trips with a short transfer to Maripérez."
+    },
+    "zh": {
+      "before": "在 Parque Carabobo 地铁站出站，先以雕塑群辨认方位，再穿过大道。",
+      "stay": "可住在 Plaza Venezuela 或 Sabana Grande 地铁站附近，平时搭地铁，去马里佩雷斯时另接短程车。"
+    }
+  },
+  "estadio-olimpico-ucv": {
+    "es": {
+      "before": "Para un partido, conserva la sección y puerta de tu entrada. Las rutas exteriores del campus tienen otros accesos.",
+      "stay": "Busca alojamiento cerca de Plaza Venezuela o Sabana Grande para combinar el metro con un traslado corto a Maripérez."
+    },
+    "en": {
+      "before": "For a match, keep the section and gate on your ticket handy. The campus paths have separate entrances.",
+      "stay": "Choose a base near Plaza Venezuela or Sabana Grande to combine metro trips with a short transfer to Maripérez."
+    },
+    "zh": {
+      "before": "看比赛时把票面的看台分区和入口记好，校园外部步道另有出入口。",
+      "stay": "可住在 Plaza Venezuela 或 Sabana Grande 地铁站附近，平时搭地铁，去马里佩雷斯时另接短程车。"
+    }
+  },
+  "parque-aristides-rojas": {
+    "es": {
+      "before": "Usa las rampas y caminos abiertos. Para la zona recreativa inclusiva, consulta al personal del parque sobre el acceso.",
+      "stay": "Busca alojamiento cerca de Plaza Venezuela o Sabana Grande para combinar el metro con un traslado corto a Maripérez."
+    },
+    "en": {
+      "before": "Use the open ramps and paths. Ask park staff about access to the inclusive play area.",
+      "stay": "Choose a base near Plaza Venezuela or Sabana Grande to combine metro trips with a short transfer to Maripérez."
+    },
+    "zh": {
+      "before": "走已开放的坡道和路径，到无障碍游憩区可向公园工作人员询问入口。",
+      "stay": "可住在 Plaza Venezuela 或 Sabana Grande 地铁站附近，平时搭地铁，去马里佩雷斯时另接短程车。"
+    }
+  },
+  "sinagoga-tiferet-israel": {
+    "es": {
+      "before": "Observa la celosía desde la acera pública. Para una visita interior, concierta el acceso con la Asociación.",
+      "stay": "Busca alojamiento cerca de Plaza Venezuela o Sabana Grande para combinar el metro con un traslado corto a Maripérez."
+    },
+    "en": {
+      "before": "View the screen façade from the public pavement. Arrange interior visits with the Association.",
+      "stay": "Choose a base near Plaza Venezuela or Sabana Grande to combine metro trips with a short transfer to Maripérez."
+    },
+    "zh": {
+      "before": "从公共人行道看镂空立面。想入内参观，可先与协会约定。",
+      "stay": "可住在 Plaza Venezuela 或 Sabana Grande 地铁站附近，平时搭地铁，去马里佩雷斯时另接短程车。"
+    }
+  },
+  "parque-los-chorros": {
+    "es": {
+      "before": "En los peldaños húmedos, usa el pasamanos y toma la foto desde el puente o el sendero.",
+      "stay": "Altamira o Los Palos Grandes sirven de base para combinar el metro con las visitas del este. Si sigues hacia El Hatillo, deja margen para el trayecto por carretera."
+    },
+    "en": {
+      "before": "Use handrails on wet steps and take photos from the bridge or path.",
+      "stay": "Altamira or Los Palos Grandes make a base for pairing the metro with eastern Caracas stops. Allow time for the road journey if continuing to El Hatillo."
+    },
+    "zh": {
+      "before": "湿石阶上扶稳栏杆，在桥面或步道上拍照。",
+      "stay": "可住在 Altamira 或洛斯帕洛斯格兰德斯一带，兼顾东部景点和地铁。还要去埃尔阿蒂略时，另外留出公路车程。"
+    }
+  },
+  "hacienda-la-trinidad": {
+    "es": {
+      "before": "Antes de un recorrido histórico, señala en el plano la casa, el trapiche y los secaderos. Son paradas distintas dentro de la hacienda.",
+      "stay": "Busca alojamiento en Las Mercedes si también vas a una actividad nocturna. Si sales hacia Maripérez a la mañana siguiente, calcula el traslado por carretera por separado.",
+      "hours": "Martes a sábado de 10:00 a 18:00 y domingo de 10:00 a 17:00. Los lunes cierra por mantenimiento.",
+      "fees": "La entrada al parque cultural es gratuita. Los recorridos históricos y talleres siguen su propio programa."
+    },
+    "en": {
+      "before": "Before the history walk, mark the house, sugar mill and drying buildings on the map. They are separate stops within the estate.",
+      "stay": "Stay in Las Mercedes if you are also attending an evening event. Allow a separate road transfer if heading to Maripérez the following morning.",
+      "hours": "Tuesday to Saturday 10:00–18:00 and Sunday 10:00–17:00. Closed on Mondays for maintenance.",
+      "fees": "Admission to the cultural park is free. Heritage tours and workshops have their own programme."
+    },
+    "zh": {
+      "before": "参加历史导览前，在园区图上找出主屋、制糖工坊和干燥房，这三处各是独立看点。",
+      "stay": "如果晚上也安排了活动，住拉斯梅塞德斯一带更方便。隔天一早去马里佩雷斯时，单独预留公路接驳时间。",
+      "hours": "周二至周六 10:00–18:00，周日 10:00–17:00。周一闭园维护。",
+      "fees": "进入文化公园免费。历史导览和工作坊按各自的活动安排参加。"
+    }
+  },
+  "centro-de-arte-la-estancia": {
+    "es": {
+      "before": "Entra por avenida Santa Ana y consulta el programa antes de comprometerte con un concierto o un taller.",
+      "stay": "Altamira o Los Palos Grandes sirven de base para combinar el metro con las visitas del este. Si sigues hacia El Hatillo, deja margen para el trayecto por carretera."
+    },
+    "en": {
+      "before": "Use the Avenida Santa Ana entrance and check the programme before scheduling a concert or workshop.",
+      "stay": "Altamira or Los Palos Grandes make a base for pairing the metro with eastern Caracas stops. Allow time for the road journey if continuing to El Hatillo."
+    },
+    "zh": {
+      "before": "从圣安娜大道进场，想看演出或参加工作坊时先按场馆节目单安排时间。",
+      "stay": "可住在 Altamira 或洛斯帕洛斯格兰德斯一带，兼顾东部景点和地铁。还要去埃尔阿蒂略时，另外留出公路车程。"
+    }
+  },
+  "plaza-los-palos-grandes": {
+    "es": {
+      "before": "Al llegar, identifica la entrada de la biblioteca y el paso libre por la plaza para organizar ambas paradas.",
+      "stay": "Altamira o Los Palos Grandes sirven de base para combinar el metro con las visitas del este. Si sigues hacia El Hatillo, deja margen para el trayecto por carretera."
+    },
+    "en": {
+      "before": "Find the library door and the open pedestrian route across the square when you arrive.",
+      "stay": "Altamira or Los Palos Grandes make a base for pairing the metro with eastern Caracas stops. Allow time for the road journey if continuing to El Hatillo."
+    },
+    "zh": {
+      "before": "到场先认清图书馆入口和广场的公共通道，步行与室内参观就能分开安排。",
+      "stay": "可住在 Altamira 或洛斯帕洛斯格兰德斯一带，兼顾东部景点和地铁。还要去埃尔阿蒂略时，另外留出公路车程。"
+    }
+  },
+  "iglesia-san-jose-chacao": {
+    "es": {
+      "before": "Empieza desde la plaza. Si hay misa, espera fuera y deja despejado el acceso principal.",
+      "stay": "Altamira o Los Palos Grandes sirven de base para combinar el metro con las visitas del este. Si sigues hacia El Hatillo, deja margen para el trayecto por carretera."
+    },
+    "en": {
+      "before": "Start in the square. During Mass, wait outside and keep the main door clear.",
+      "stay": "Altamira or Los Palos Grandes make a base for pairing the metro with eastern Caracas stops. Allow time for the road journey if continuing to El Hatillo."
+    },
+    "zh": {
+      "before": "从广场开始看教堂。碰到弥撒，就在外面等并给正门留出通道。",
+      "stay": "可住在 Altamira 或洛斯帕洛斯格兰德斯一带，兼顾东部景点和地铁。还要去埃尔阿蒂略时，另外留出公路车程。"
+    }
+  },
+  "plaza-bolivar-chacao": {
+    "es": {
+      "before": "Usa el lado de la iglesia como punto de encuentro y libera el eje central si se celebra un acto.",
+      "stay": "Altamira o Los Palos Grandes sirven de base para combinar el metro con las visitas del este. Si sigues hacia El Hatillo, deja margen para el trayecto por carretera."
+    },
+    "en": {
+      "before": "Meet on the church side and keep the main axis clear during civic events.",
+      "stay": "Altamira or Los Palos Grandes make a base for pairing the metro with eastern Caracas stops. Allow time for the road journey if continuing to El Hatillo."
+    },
+    "zh": {
+      "before": "可以约在教堂一侧会合。举办活动时给广场中央主通道留出空间。",
+      "stay": "可住在 Altamira 或洛斯帕洛斯格兰德斯一带，兼顾东部景点和地铁。还要去埃尔阿蒂略时，另外留出公路车程。"
+    }
+  },
+  "museo-del-transporte-caracas": {
+    "es": {
+      "before": "Recorre coches y locomotoras desde el andén. Sube a los vehículos que el museo habilite para visitantes.",
+      "stay": "Altamira o Los Palos Grandes sirven de base para combinar el metro con las visitas del este. Si sigues hacia El Hatillo, deja margen para el trayecto por carretera."
+    },
+    "en": {
+      "before": "View carriages and locomotives from the platform. Board only vehicles the museum has opened to visitors.",
+      "stay": "Altamira or Los Palos Grandes make a base for pairing the metro with eastern Caracas stops. Allow time for the road journey if continuing to El Hatillo."
+    },
+    "zh": {
+      "before": "从站台看车厢和机车，只登上馆方开放参观的车辆。",
+      "stay": "可住在 Altamira 或洛斯帕洛斯格兰德斯一带，兼顾东部景点和地铁。还要去埃尔阿蒂略时，另外留出公路车程。"
+    }
+  },
+  "centro-cultural-el-hatillo": {
+    "es": {
+      "before": "En días de taller, confirma el acceso por el que entra tu grupo y deja libre la acera de la fachada.",
+      "stay": "Para seguir por el casco de El Hatillo al día siguiente, busca alojamiento en el pueblo o en La Boyera. Si vuelves a Caracas, acuerda antes el punto de recogida."
+    },
+    "en": {
+      "before": "On workshop days, confirm the door your group will use and leave the pavement by the façade clear.",
+      "stay": "For another morning in El Hatillo’s old town, look for lodging in the village or La Boyera. If returning to Caracas, arrange a pickup point ahead of time."
+    },
+    "zh": {
+      "before": "参加工作坊时先看清团体入场的门，等候时给建筑前的人行道留出通行空间。",
+      "stay": "第二天还想逛埃尔阿蒂略老城，可在镇内或拉博耶拉找住宿。当天回加拉加斯就先约好返程上车点。"
+    }
+  },
+  "iglesia-santa-rosalia-el-hatillo": {
+    "es": {
+      "before": "En misa, observa primero el frontón desde la plaza y guarda la visita interior para después de la celebración.",
+      "stay": "Para seguir por el casco de El Hatillo al día siguiente, busca alojamiento en el pueblo o en La Boyera. Si vuelves a Caracas, acuerda antes el punto de recogida."
+    },
+    "en": {
+      "before": "During Mass, start with the pediment from the square and save the interior for after the service.",
+      "stay": "For another morning in El Hatillo’s old town, look for lodging in the village or La Boyera. If returning to Caracas, arrange a pickup point ahead of time."
+    },
+    "zh": {
+      "before": "弥撒期间先隔广场看三角山墙，礼拜结束后再入内参观。",
+      "stay": "第二天还想逛埃尔阿蒂略老城，可在镇内或拉博耶拉找住宿。当天回加拉加斯就先约好返程上车点。"
+    }
+  },
+  "plaza-bolivar-el-hatillo": {
+    "es": {
+      "before": "Las calles del casco tienen pendientes. Empieza por el borde más cercano a tu punto de llegada y recorre la plaza antes de cambiar de calle.",
+      "stay": "Para seguir por el casco de El Hatillo al día siguiente, busca alojamiento en el pueblo o en La Boyera. Si vuelves a Caracas, acuerda antes el punto de recogida."
+    },
+    "en": {
+      "before": "The old town has sloping streets. Start at the edge nearest your drop-off and walk the square before choosing another street.",
+      "stay": "For another morning in El Hatillo’s old town, look for lodging in the village or La Boyera. If returning to Caracas, arrange a pickup point ahead of time."
+    },
+    "zh": {
+      "before": "老城街道有坡度，先从离下车点最近的一边进广场，走完再换街道。",
+      "stay": "第二天还想逛埃尔阿蒂略老城，可在镇内或拉博耶拉找住宿。当天回加拉加斯就先约好返程上车点。"
+    }
+  },
+  "plaza-alfredo-sadel": {
+    "es": {
+      "before": "Durante una feria o concierto, usa los pasos laterales indicados y acuerda un punto de encuentro fuera de la zona del escenario.",
+      "stay": "Busca alojamiento en Las Mercedes si también vas a una actividad nocturna. Si sales hacia Maripérez a la mañana siguiente, calcula el traslado por carretera por separado."
+    },
+    "en": {
+      "before": "During fairs or concerts, use the marked side paths and choose a meeting point outside the stage area.",
+      "stay": "Stay in Las Mercedes if you are also attending an evening event. Allow a separate road transfer if heading to Maripérez the following morning."
+    },
+    "zh": {
+      "before": "有市集或演出时走标示的侧边通道，把集合点约在舞台区以外。",
+      "stay": "如果晚上也安排了活动，住拉斯梅塞德斯一带更方便。隔天一早去马里佩雷斯时，单独预留公路接驳时间。"
+    }
+  }
+}

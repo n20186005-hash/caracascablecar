@@ -800,7 +800,7 @@
   {
     "slug": "los-caobos-park",
     "address": "Parque Los Caobos, Plaza de los Museos, Caracas, Venezuela",
-    "operator": "Parque Los Caobos",
+    "operator": "Gobierno del Distrito Capital",
     "category": "park",
     "image": "/nearby/los-caobos-park.jpg",
     "source": "https://es.wikipedia.org/wiki/Parque_Los_Caobos",
@@ -852,7 +852,9 @@
         "photo": "绕喷泉到侧面，从侧视角观察雕塑。",
         "highlight": "喷泉雕像以不同造型表现委内瑞拉各区域。"
       }
-    }
+    },
+    "publicAuthority": true,
+    "operatorUrl": "https://www.cideu.org/wp-content/uploads/AvancesdelPlan2020_web.pdf#page=101"
   },
   {
     "slug": "caracas-botanical-garden",
